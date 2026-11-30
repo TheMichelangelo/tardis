@@ -3590,16 +3590,17 @@
               "exercises": [
                 {
                   "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-1",
-                  "label": "Simple machines around us",
+                  "label": "Read and explain: six simple machines",
                   "type": "text",
                   "formats": [
                     "story"
                   ],
-                  "text": "Simple machines help change the size or direction of an applied force. A lever turns around a pivot; an inclined plane lifts a load along a longer path; a fixed pulley changes the pulling direction. A wedge separates material, a screw uses the inclined surface of its thread, and a wheel and axle help transmit rotation. Find everyday examples of these six machines and draw two of them. Mark where a person applies force and what moves as a result.",
+                  "text": "Simple machines are devices that change the size or direction of an applied force. They help us lift, move, split or fasten objects. There are six basic simple machines.\n\n1. A lever is a rigid object that turns around a pivot. Examples include a seesaw and a bottle opener. Applying force farther from the pivot than the load lets us lift the load with less force. The point where we apply force travels farther in return.\n\n2. An inclined plane is a sloping surface used to raise or lower a load. Examples include ramps and gangways. For the same height, a longer, gentler ramp requires less force for steady lifting if friction is ignored, but the load travels farther.\n\n3. A pulley is a grooved wheel with a rope running over it. A fixed pulley stays attached to a support: pulling the rope down raises the load. It changes the force direction but does not reduce its size in an ideal model. A movable pulley travels with the load; when two parallel rope sections support it, the ideal pulling force is halved, but twice as much rope must be pulled.\n\n4. A wedge has a sharp edge and sloping faces. Pushing it into a material makes its faces push the material apart. Examples include an axe blade and a chisel. A wedge moves into the material; an inclined plane usually stays still while a load moves along it.\n\n5. A screw has a thread shaped like an inclined plane wrapped around a cylinder. Turning it relative to a matching thread or the surrounding material produces movement along its length. Examples include a bolt with a nut and the screw in a vice. Each turn moves the screw a short distance, so many turns can produce a large squeezing force.\n\n6. A wheel and axle consists of a large wheel rigidly joined to a thinner axle so they turn together. Examples include a round door knob and a well windlass. When we turn the large wheel, its rim travels farther than the axle surface, giving a gain in force at the axle.\n\nSimple machines do not create energy. In an ideal model, a gain in force requires a longer input distance. In real devices, friction also turns some energy into heat. Compound machines combine simple machines: scissors, for example, have levers and wedge-shaped blades.",
                   "questions": [
-                    "Where is the pivot on a seesaw?",
-                    "Why is a ramp longer than the vertical height it reaches?",
-                    "How does changing a force’s direction differ from reducing its size?"
+                    "List all six simple machines and give one example of your own for each.",
+                    "What do an inclined plane, a wedge and a screw have in common? How do they differ?",
+                    "Why do fixed and movable pulleys not always give the same gain in force?",
+                    "Use a ramp to explain why a gain in force comes with a longer distance."
                   ]
                 },
                 {
@@ -3609,12 +3610,13 @@
                   "formats": [
                     "story"
                   ],
-                  "text": "Place a ruler on a stable low support and use identical light erasers as loads. First put one eraser on each side at equal distances from the pivot. Then put two erasers 5 cm from the pivot on one side and one eraser 10 cm away on the other. Compare the balance and record observations. In a simplified model where the ruler’s weight can be ignored, balance depends on force multiplied by lever arm. Do not use sharp supports or heavy loads.",
+                  "text": "Investigate how distance from a pivot affects a lever’s balance. You need a ruler, a stable low support and three identical light erasers.\n1. Put the support under the centre of the ruler and check that the empty ruler balances.\n2. Place one eraser 5 cm from the pivot on each side. Record what happens.\n3. Put two erasers 5 cm from the pivot on one side. Predict where one eraser should go on the other side to balance them. Test your prediction: try 5 cm, then 10 cm.\n4. Draw both arrangements and label the pivot, loads and distances. Complete the conclusion: “To balance a larger load with less force, we need to…”.\nFor forces at right angles to the ruler, the lever arm is the distance from the pivot to where the force acts. In a simplified model, balance occurs when force multiplied by lever arm is equal on both sides. Work on a table without sharp supports or heavy loads.",
                   "questions": [
                     "What is the lever arm in this model?",
                     "Why can one eraser farther from the pivot balance two closer ones?",
                     "What errors might the ruler’s own weight cause?"
-                  ]
+                  ],
+                  "solution": "Identical erasers balance at equal distances. Two erasers at 5 cm can be balanced by one at 10 cm: 2 × 5 = 1 × 10. This approximation assumes the empty ruler was balanced; inaccurate positioning of the support and loads affects the result."
                 },
                 {
                   "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-quiz",
@@ -3799,32 +3801,73 @@
                   "text": "Homework: draw a crane and label the mechanisms it uses."
                 },
                 {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-placeholder-7",
-                  "label": "",
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-observe",
+                  "label": "Explore the picture: identify every machine",
                   "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
+                  "formats": [
+                    "story",
+                    "competition"
+                  ],
+                  "text": "The picture shows six simple machines. Key: 1 — lever; 2 — inclined plane; 3 — fixed pulley; 4 — wedge; 5 — screw; 6 — wheel and axle. Cover the key first and try to identify the machines yourself. Then check your answers. Red arrows show the direction of force or movement. For each machine, record what a person moves, what moves in response and where the device is used.",
+                  "imageExt": "png",
+                  "imageAlt": "Six simple machines in two rows: 1 — a lever with a pivot between the load and the applied effort; 2 — a crate on an inclined plane; 3 — a fixed pulley attached above, with a load on the left rope end and a free rope end on the right; 4 — a wedge splitting wood; 5 — a threaded screw in a wooden block; 6 — a large wheel rigidly joined to a thinner axle with a rope and load wound around it.",
+                  "questions": [
+                    "In panel 1, find the pivot, load and point where force is applied. Which lever arm is longer?",
+                    "In panel 3, which way should you pull the free rope end to raise the load?",
+                    "Compare panels 2 and 4: where does the load move along a surface, and where does the wedge itself move?",
+                    "Find the rotating parts in panels 5 and 6. How does rotation help perform a useful action?"
+                  ],
+                  "solution": "1: the triangular support is the pivot, the load is on the left and effort is applied on the right; the right arm is longer. 3: pull the free end down to raise the load. 2: the crate moves along the fixed plane; 4: the wedge moves down and splits the wood. 5: turning the screw moves it along its length; 6: the wheel and axle turn together, winding or unwinding the rope."
                 },
                 {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-placeholder-8",
-                  "label": "",
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-ramp",
+                  "label": "Investigation: which ramp is easier?",
                   "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "You need two stiff cardboard strips of the same width and surface material but different lengths, a stable low support and a toy trolley. Secure the strips so both reach the same height. Predict which ramp will make lifting the trolley easier. Move it slowly and steadily up each ramp; repeat three times without changing the load. Compare how it feels and how far the trolley travels. If a force meter is available, measure the pull along each ramp. Without one, describe your conclusion about force as a qualitative observation. Keep hold of the trolley and use only light objects on a table.",
+                  "questions": [
+                    "What do we change, and what do we keep the same to make this a fair comparison?",
+                    "Which ramp is gentler? How do the travel distances differ?",
+                    "Did your prediction match the observations? Write a conclusion and explain how friction could affect the result."
+                  ],
+                  "solution": "Change the ramp length and slope; keep the height, trolley, load, surface material and approximate speed the same. The longer ramp is gentler; without friction, it requires less force but a longer travel distance. Friction and uneven surfaces also affect real results, so repeat the investigation."
                 },
                 {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-placeholder-9",
-                  "label": "",
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-correct",
+                  "label": "Find the mistake and explain",
                   "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Work in pairs. Decide which statements are true. Rewrite each false statement to make it correct. Support every answer with an example or sketch. Award 1 point for each correct decision and 1 more for its explanation, up to 12 points.",
+                  "questions": [
+                    "One fixed pulley always halves the required force.",
+                    "A lever can turn around a pivot.",
+                    "A longer ramp reaching the same height shortens the load’s path.",
+                    "A screw thread can be imagined as an inclined plane wrapped around a cylinder.",
+                    "Scissors combine levers and wedges.",
+                    "Simple machines create extra energy at no cost."
+                  ],
+                  "solution": "1 — false: a fixed pulley changes the force direction and gives no gain in force in an ideal model. 2 — true. 3 — false: a longer ramp increases travel distance; without friction it requires less force. 4 — true. 5 — true: the moving parts act as levers and the blades as wedges. 6 — false: machines do not create energy; a gain in force requires a longer input distance, while friction causes losses of mechanical energy."
                 },
                 {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-placeholder-10",
-                  "label": "",
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-design",
+                  "label": "Engineering challenge: deliver a load to a platform",
                   "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
+                  "formats": [
+                    "story",
+                    "competition"
+                  ],
+                  "text": "Imagine moving a small box from a table onto a low platform. In a team, propose two different ways using simple machines, for example an inclined plane or a pulley. Draw both designs: label the machines, supports, load and movement arrows. Compare the space each needs, where a person applies force and how far the load moves. Choose one design and explain your choice. If materials are available, test it with a model made from cardboard, string and a light empty box; make sure the supports are stable. Present your solution to the class in one minute.",
+                  "questions": [
+                    "What problem does each machine in your device solve?",
+                    "What changes if there is too little space for a long ramp?",
+                    "Does your design reduce the required force or only change the pulling direction? Explain.",
+                    "What would you change after testing the model, and why?"
+                  ],
+                  "solution": "Possible solutions: a gentle ramp requires less force over a longer distance and takes up more space; a fixed pulley above the platform allows a convenient downward pull but gives no ideal gain in force. Assess the suitability of the machines, clarity of the sketch, stability of the model and reasons for the choice; other workable solutions are welcome."
                 }
               ],
               "number": 13
