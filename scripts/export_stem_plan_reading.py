@@ -76,11 +76,11 @@ def export(total, grade=5):
         assert len({w['topic'] for w in weeks}) == 48
         assert sorted({w['week'] for w in weeks}) == list(range(1, 33))
     else:
-        assert [w['week'] for w in weeks] == list(range(1, 33))
-    assert sum(float(w['hours'].replace(',', '.')) for w in weeks) == total
+        assert [w['week'] for w in weeks] == list(range(1, 36))
+    assert sum(float(w['hours'].replace(',', '.')) for w in weeks) == (52.5 if total == '52_5' else total)
     key = 'lessons' if total == 48 else 'weeks'
-    assert len({w['week'] for w in sections[-2][key]}) == 15
-    assert len({w['week'] for w in sections[-1][key]}) == 17
+    assert len({w['week'] for w in sections[-2][key]}) == 16
+    assert len({w['week'] for w in sections[-1][key]}) == 19
     (directory / f'{stem}.json').write_text(
         json.dumps(dict(sections=sections), ensure_ascii=False, indent=2) + '\n'
     )
@@ -88,5 +88,5 @@ def export(total, grade=5):
 
 if __name__ == '__main__':
     for grade in (5, 6):
-        for total in (32, 48):
+        for total in (35, '52_5'):
             export(total, grade)

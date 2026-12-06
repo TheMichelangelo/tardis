@@ -42,37 +42,31 @@ void main() {
             await rootBundle.loadString(exercise.text('planAsset')),
           );
           final sections = document['sections'] as List;
-          final is48Hours = plan.id.contains('48-hours');
-          final scheduleKey = is48Hours ? 'lessons' : 'weeks';
-          final semesters = sections
-              .where((section) => section[scheduleKey] != null)
-              .toList();
-          final schedule = semesters
-              .expand((section) => section[scheduleKey] as List)
-              .toList();
+          final extended = exercise.text('planAsset').contains('52_5');
+          final semesters = sections.where((s) => s['weeks'] != null).toList();
+          final schedule = semesters.expand((s) => s['weeks'] as List).toList();
+          expect(semesters.map((s) => (s['weeks'] as List).length), [16, 19]);
           expect(
-            semesters.map((section) => (section[scheduleKey] as List)
-                .map((entry) => entry['week'])
-                .toSet()
-                .length),
-            [15, 17],
-          );
-          if (is48Hours) {
-            expect(
-                semesters.map((s) => (s['lessons'] as List).length), [22, 26]);
-            expect(schedule.map((entry) => entry['lesson']),
-                List.generate(48, (index) => index + 1));
-            expect(schedule.map((entry) => entry['topic']).toSet().length, 48);
-          } else {
-            expect(semesters.map((s) => (s['weeks'] as List).length), [15, 17]);
-            expect(schedule.map((entry) => entry['week']),
-                List.generate(32, (index) => index + 1));
+              schedule.map((e) => e['week']), List.generate(35, (i) => i + 1));
+          final total = schedule.fold<double>(0,
+              (sum, e) => sum + double.parse(e['hours'].replaceAll(',', '.')));
+          expect(total, extended ? 52.5 : 35);
+          final moduleHours = <String, double>{};
+          for (final entry in schedule) {
+            moduleHours.update(entry['module'],
+                (v) => v + double.parse(entry['hours'].replaceAll(',', '.')),
+                ifAbsent: () =>
+                    double.parse(entry['hours'].replaceAll(',', '.')));
           }
-          final total = schedule.fold<double>(
-              0,
-              (sum, entry) =>
-                  sum + double.parse(entry['hours'].replaceAll(',', '.')));
-          expect(total, is48Hours ? 48 : 32);
+          final expected =
+              grade == 5 ? [3, 7, 5, 5, 5, 5, 5] : [3, 7, 5, 6, 5, 5, 4];
+          expect(moduleHours.values,
+              expected.map((v) => v * (extended ? 1.5 : 1)));
+          final rows =
+              sections.singleWhere((s) => s['rows'] != null)['rows'] as List;
+          expect(
+              rows.take(7).map((r) => double.parse(r[3].replaceAll(',', '.'))),
+              moduleHours.values);
           if (grade == 6) {
             expect(
                 schedule
@@ -117,10 +111,9 @@ void main() {
             findsOneWidget);
         expect(
             find.text('STEM-фестиваль. Підсумкова рефлексія'), findsOneWidget);
-        final expectedLessons = plan.id.contains('48-hours') ? 48 : 32;
+        const expectedLessons = 35;
         expect(find.textContaining('Тиждень '), findsNWidgets(expectedLessons));
-        expect(find.textContaining('Урок '),
-            plan.id.contains('48-hours') ? findsNWidgets(48) : findsNothing);
+        expect(find.textContaining('Урок '), findsNothing);
         expect(find.textContaining(grade == 6 ? 'Програма: с.' : 'Зошит: с.'),
             findsNWidgets(expectedLessons));
         expect(find.textContaining('LaTeX'), findsNothing);

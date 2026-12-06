@@ -235,7 +235,7 @@
           "lessons": [
             {
               "id": "stem-6-plan-32-hours",
-              "title": "STEM teaching plan: 1 h/week (32 hours)",
+              "title": "STEM teaching plan: 1 h/week (35 hours)",
               "topic": "Teaching plans",
               "formats": [
                 "story"
@@ -243,16 +243,16 @@
               "exercises": [
                 {
                   "id": "stem-6-plan-32-download",
-                  "planAsset": "src/data/6_diagnostic/stem_6_plan_32_hours.json",
-                  "label": "STEM teaching plan: 1 h/week (32 hours)",
+                  "planAsset": "src/data/6_diagnostic/stem_6_plan_35_hours.json",
+                  "label": "STEM teaching plan: 1 h/week (35 hours)",
                   "type": "homework",
                   "formats": [
                     "story"
                   ],
-                  "text": "Grade 6. Semester 1: 15 weeks, 15 hours; semester 2: 17 weeks, 17 hours. Based on the model curriculum, with topics, practical activities, outcomes and curriculum page references. No workbook references. Read the Ukrainian plan below or download the PDF.",
+                  "text": "Grade 6. Base model-programme plan: 35 weeks × 1 h = 35 hours. Semesters: 16 and 19 hours. Adjust semester dates to the school calendar. Read the Ukrainian plan below or download the PDF.",
                   "attachments": [
                     {
-                      "path": "src/data/6_diagnostic/stem_6_plan_32_hours.pdf",
+                      "path": "src/data/6_diagnostic/stem_6_plan_35_hours.pdf",
                       "label": "Download"
                     }
                   ]
@@ -325,7 +325,7 @@
             },
             {
               "id": "stem-6-plan-48-hours",
-              "title": "STEM teaching plan: 1.5 h/week (48 hours)",
+              "title": "STEM teaching plan: 1.5 h/week (52.5 hours)",
               "topic": "Teaching plans",
               "formats": [
                 "story"
@@ -333,16 +333,16 @@
               "exercises": [
                 {
                   "id": "stem-6-plan-48-download",
-                  "planAsset": "src/data/6_diagnostic/stem_6_plan_48_hours.json",
-                  "label": "STEM teaching plan: 1.5 h/week (48 hours)",
+                  "planAsset": "src/data/6_diagnostic/stem_6_plan_52_5_hours.json",
+                  "label": "STEM teaching plan: 1.5 h/week (52.5 hours)",
                   "type": "homework",
                   "formats": [
                     "story"
                   ],
-                  "text": "Grade 6. Semester 1: 15 weeks, 22.5 hours; semester 2: 17 weeks, 25.5 hours. Based on the model curriculum, with topics, practical activities, outcomes and curriculum page references. No workbook references. Read the Ukrainian plan below or download the PDF.",
+                  "text": "Grade 6. Extended plan: 35 weeks × 1.5 h = 52.5 hours. Semesters: 24 and 28.5 hours. Each row is a weekly thematic block. Adjust semester dates to the school calendar. Read the Ukrainian plan below or download the PDF.",
                   "attachments": [
                     {
-                      "path": "src/data/6_diagnostic/stem_6_plan_48_hours.pdf",
+                      "path": "src/data/6_diagnostic/stem_6_plan_52_5_hours.pdf",
                       "label": "Download"
                     }
                   ]
