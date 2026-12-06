@@ -1,6 +1,779 @@
 {
   "modules": [
     {
+      "id": "module-t0",
+      "title": "Introduction",
+      "themes": [
+        {
+          "id": "theme-t0",
+          "color": "#F97316",
+          "lessons": [
+            {
+              "id": "lesson-1-shcho-take-stem-osvita-yaki-buvayut-prof",
+              "title": "Lesson 1. STEM education and professions",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "quiz",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "lesson-1-shcho-take-stem-osvita-yaki-buvayut-prof-ex-1",
+                  "label": "Що таке STEM-освіта",
+                  "formats": [
+                    "story"
+                  ],
+                  "type": "text",
+                  "text": "STEM-освіта поєднує науку, технології, інженерію та математику в цілісному навчанні. Учні не лише читають або слухають пояснення, а й спостерігають, досліджують, ставлять запитання, будують моделі, аналізують результати та знаходять практичне застосування знань. Такий підхід допомагає краще розуміти світ навколо, працювати в команді та розвивати навички, потрібні в сучасних професіях.",
+                  "questions": [
+                    "Які чотири напрями поєднує STEM?",
+                    "Чим STEM-урок відрізняється від звичайного лише читання теорії?",
+                    "Яка навичка зі STEM-підходу здається тобі найцікавішою?"
+                  ]
+                },
+                {
+                  "id": "lesson-1-shcho-take-stem-osvita-yaki-buvayut-prof-ex-2",
+                  "label": "Схема складників STEM",
+                  "formats": [
+                    "story"
+                  ],
+                  "type": "diagram",
+                  "imageExt": "png"
+                },
+                {
+                  "id": "lesson-1-shcho-take-stem-osvita-yaki-buvayut-prof-ex-3",
+                  "label": "Заповни таблицю: STEM-галузі та приклади професій",
+                  "formats": [
+                    "competition"
+                  ],
+                  "type": "table",
+                  "columns": [
+                    "Галузь",
+                    "Що вивчає або створює",
+                    "Приклад професії"
+                  ],
+                  "rows": [
+                    "Science",
+                    "Technology",
+                    "Engineering",
+                    "Mathematics"
+                  ],
+                  "dataToFill": [
+                    "Природні явища, живі організми, речовини",
+                    "Біолог або еколог",
+                    "Пристрої, програми, цифрові інструменти",
+                    "Програміст або розробник",
+                    "Конструкції, механізми, практичні рішення",
+                    "Інженер або архітектор",
+                    "Обчислення, вимірювання, закономірності",
+                    "Аналітик або вчитель математики"
+                  ]
+                },
+                {
+                  "id": "lesson-1-shcho-take-stem-osvita-yaki-buvayut-prof-ex-4",
+                  "label": "Установи відповідність між професією та галуззю",
+                  "formats": [
+                    "competition"
+                  ],
+                  "type": "connect",
+                  "text": "Поєднай професію з напрямом STEM, до якого вона найближча.",
+                  "column1Items": [
+                    "Біолог",
+                    "Програміст",
+                    "Інженер-конструктор",
+                    "Математик"
+                  ],
+                  "column2Items": [
+                    "Science",
+                    "Technology",
+                    "Engineering",
+                    "Mathematics"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-1-shcho-take-stem-osvita-yaki-buvayut-prof-ex-5",
+                  "label": "Швидкий тест про STEM",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "type": "interactive_quiz",
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "Що означає літера E у STEM?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Engineering",
+                          "Energy",
+                          "Ecology"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Engineering"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "Яка професія найбільше пов'язана з розробкою програм?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Програміст",
+                          "Лікар",
+                          "Актор"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Програміст"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "STEM поєднує знання з різних галузей для розв'язання практичних завдань.",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Так",
+                          "Ні",
+                          "Лише частково"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Так"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "Яка галузь STEM найбільше пов'язана з обчисленнями та закономірностями?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Mathematics",
+                          "Technology",
+                          "Science"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Mathematics"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-1-shcho-take-stem-osvita-yaki-buvayut-prof-ex-6",
+                  "label": "Домашнє завдання",
+                  "type": "homework",
+                  "text": "Створи невелике коло асоціацій за словом STEM і запиши 4 професії, які, на твою думку, належать до STEM-галузей."
+                },
+                {
+                  "id": "lesson-1-shcho-take-stem-osvita-yaki-buvayut-prof-ex-7",
+                  "label": "Приклади STEM навколо нас",
+                  "formats": [
+                    "story"
+                  ],
+                  "type": "text",
+                  "text": "STEM можна побачити в повсякденному житті. Коли ми користуємося смартфоном, працюють технології, математика й інженерія. Коли лікар досліджує причину хвороби, він спирається на науку й сучасні прилади. Коли будують міст, потрібні розрахунки, знання матеріалів і точний план. Саме тому STEM допомагає зрозуміти, як різні знання працюють разом.",
+                  "questions": [
+                    "Який приклад STEM із повсякденного життя ти можеш назвати?",
+                    "Чому для створення моста потрібні і математика, і інженерія?",
+                    "Який STEM-прилад ти використовуєш найчастіше?"
+                  ]
+                },
+                {
+                  "id": "lesson-1-shcho-take-stem-osvita-yaki-buvayut-prof-ex-8",
+                  "label": "Заповни таблицю: професія і користь для суспільства",
+                  "formats": [
+                    "competition"
+                  ],
+                  "type": "table",
+                  "columns": [
+                    "Професія",
+                    "Що робить",
+                    "Яку користь приносить"
+                  ],
+                  "rows": [
+                    "Еколог",
+                    "Програміст",
+                    "Інженер",
+                    "Математик"
+                  ],
+                  "dataToFill": [
+                    "Досліджує стан природи та довкілля",
+                    "Допомагає берегти природу і знаходити екологічні рішення",
+                    "Створює програми та цифрові сервіси",
+                    "Полегшує роботу людей і робить сервіси зручнішими",
+                    "Проєктує конструкції та технічні рішення",
+                    "Допомагає будувати безпечні й корисні об'єкти",
+                    "Працює з числами, моделями та обчисленнями",
+                    "Допомагає точно рахувати, аналізувати й прогнозувати"
+                  ]
+                },
+                {
+                  "id": "lesson-1-shcho-take-stem-osvita-yaki-buvayut-prof-ex-9",
+                  "label": "Додатковий тест про професії",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "type": "interactive_quiz",
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "Хто створює технічні конструкції та шукає практичні рішення?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Інженер",
+                          "Поет",
+                          "Кухар"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Інженер"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "Професія еколога пов'язана з дослідженням довкілля.",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Так",
+                          "Ні",
+                          "Лише інколи"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Так"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "Що об'єднує STEM-професії?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Вони допомагають досліджувати, створювати й розв'язувати практичні завдання",
+                          "Вони не пов'язані між собою",
+                          "Вони потрібні лише в школі"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Вони допомагають досліджувати, створювати й розв'язувати практичні завдання"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-1-shcho-take-stem-osvita-yaki-buvayut-prof-placeholder-10",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                }
+              ],
+              "number": 1,
+              "planWeek": 1,
+              "semester": 1
+            },
+            {
+              "id": "lesson-2-shcho-take-proyekt-oznaky-proyektu-rezyu",
+              "title": "Lesson 2. A project: from idea to plan",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "quiz",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "lesson-2-shcho-take-proyekt-oznaky-proyektu-rezyu-ex-1",
+                  "label": "Що таке проєкт",
+                  "formats": [
+                    "story"
+                  ],
+                  "type": "text",
+                  "text": "Проєкт - це задумана справа, яку виконують для досягнення певної мети за визначений час. У проєкту є проблема або ідея, план дій, учасники, потрібні матеріали та очікуваний результат. У STEM-проєктах важливо не лише придумати ідею, а й перевірити її на практиці: дослідити, спроєктувати, створити модель, зробити висновки та представити результат іншим.",
+                  "questions": [
+                    "Чим проєкт відрізняється від випадкової одноразової дії?",
+                    "Чому для проєкту важливий очікуваний результат?",
+                    "Який мініпроєкт ти хотів би спробувати виконати?"
+                  ]
+                },
+                {
+                  "id": "lesson-2-shcho-take-proyekt-oznaky-proyektu-rezyu-ex-2",
+                  "label": "Схема етапів проєкту",
+                  "formats": [
+                    "story"
+                  ],
+                  "type": "diagram",
+                  "imageExt": "png"
+                },
+                {
+                  "id": "lesson-2-shcho-take-proyekt-oznaky-proyektu-rezyu-ex-3",
+                  "label": "Заповни таблицю: елементи резюме проєкту",
+                  "formats": [
+                    "competition"
+                  ],
+                  "type": "table",
+                  "columns": [
+                    "Елемент",
+                    "Що записуємо",
+                    "Приклад"
+                  ],
+                  "rows": [
+                    "Назва",
+                    "Проблема",
+                    "Мета",
+                    "Результат"
+                  ],
+                  "dataToFill": [
+                    "Коротке й зрозуміле формулювання теми",
+                    "Зелений куточок у класі",
+                    "Що потрібно покращити або дослідити",
+                    "У класі мало рослин і затишку",
+                    "Чого хочемо досягти",
+                    "Створити зручний зелений куточок",
+                    "Що отримаємо наприкінці",
+                    "Оформлений простір із рослинами та планом догляду"
+                  ]
+                },
+                {
+                  "id": "lesson-2-shcho-take-proyekt-oznaky-proyektu-rezyu-ex-4",
+                  "label": "Установи відповідність між етапом і дією",
+                  "formats": [
+                    "competition"
+                  ],
+                  "type": "connect",
+                  "text": "Поєднай етап роботи над проєктом з відповідною дією.",
+                  "column1Items": [
+                    "Проблема",
+                    "Планування",
+                    "Виконання",
+                    "Презентація"
+                  ],
+                  "column2Items": [
+                    "Визначаємо, що хочемо змінити або дослідити",
+                    "Записуємо кроки, матеріали та ролі",
+                    "Створюємо модель або виконуємо задумане",
+                    "Пояснюємо результат іншим"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-2-shcho-take-proyekt-oznaky-proyektu-rezyu-ex-5",
+                  "label": "Тест про проєкт",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "type": "interactive_quiz",
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "Що обов'язково має бути у проєкту?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Мета і результат",
+                          "Лише назва",
+                          "Тільки малюнок"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Мета і результат"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "Чи потрібен план для виконання проєкту?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Так",
+                          "Ні",
+                          "Лише дорослим"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Так"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "Резюме проєкту допомагає коротко описати головну ідею роботи.",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Так",
+                          "Ні",
+                          "Лише після завершення"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Так"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "Який етап іде після планування?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Виконання",
+                          "Назва",
+                          "Перерва"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Виконання"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-2-shcho-take-proyekt-oznaky-proyektu-rezyu-ex-6",
+                  "label": "Домашнє завдання",
+                  "type": "homework",
+                  "text": "Запропонуй ідею власного мініпроєкту та запиши його назву, проблему, мету і очікуваний результат."
+                },
+                {
+                  "id": "lesson-2-shcho-take-proyekt-oznaky-proyektu-rezyu-ex-7",
+                  "label": "Для чого потрібен план",
+                  "formats": [
+                    "story"
+                  ],
+                  "type": "text",
+                  "text": "План у проєкті допомагає не загубитися в роботі. Якщо учні знають, що і в якій послідовності робити, вони краще розподіляють час, матеріали й ролі в команді. План не обов'язково має бути складним: іноді достатньо кількох чітких кроків. Але саме він допомагає рухатися від ідеї до результату спокійно й послідовно.",
+                  "questions": [
+                    "Чому без плану важче виконати проєкт?",
+                    "Що можна записати в простий план мініпроєкту?",
+                    "Як план допомагає командній роботі?"
+                  ]
+                },
+                {
+                  "id": "lesson-2-shcho-take-proyekt-oznaky-proyektu-rezyu-ex-8",
+                  "label": "Установи відповідність між частиною резюме і прикладом",
+                  "formats": [
+                    "competition"
+                  ],
+                  "type": "connect",
+                  "text": "Поєднай частину резюме проєкту з відповідним прикладом.",
+                  "column1Items": [
+                    "Назва",
+                    "Проблема",
+                    "Мета",
+                    "Результат"
+                  ],
+                  "column2Items": [
+                    "Зелений куточок у класі",
+                    "У класі бракує затишного простору з рослинами",
+                    "Створити зручне і красиве місце для рослин",
+                    "Оформлений куточок і план догляду"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-2-shcho-take-proyekt-oznaky-proyektu-rezyu-ex-9",
+                  "label": "Додатковий тест про етапи проєкту",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "type": "interactive_quiz",
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "Що найкраще робити після того, як визначили проблему?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Скласти план дій",
+                          "Одразу завершити роботу",
+                          "Нічого не записувати"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Скласти план дій"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "Чи може проєкт мати конкретний продукт або результат?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Так",
+                          "Ні",
+                          "Лише в дорослих"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Так"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "Що краще описує резюме проєкту?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Короткий запис головної ідеї, мети та результату",
+                          "Лише список імен учасників",
+                          "Тільки малюнок без пояснення"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Короткий запис головної ідеї, мети та результату"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-2-shcho-take-proyekt-oznaky-proyektu-rezyu-placeholder-10",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                }
+              ],
+              "number": 2,
+              "planWeek": 2,
+              "semester": 1
+            },
+            {
+              "id": "lesson-3-shlyakh-do-uspikhu-miy-nayvazhlyvishyy-p",
+              "title": "Lesson 3. My path to success",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "quiz",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "lesson-3-shlyakh-do-uspikhu-miy-nayvazhlyvishyy-p-ex-1",
+                  "label": "Шлях до успіху",
+                  "formats": [
+                    "story"
+                  ],
+                  "type": "text",
+                  "text": "Успіх рідко приходить одразу. Найчастіше він складається з маленьких кроків: поставити ціль, спланувати дії, не здаватися після помилки, вчитися на досвіді й помічати свій прогрес. У STEM-навчанні особливо важливо пробувати, аналізувати результат і вдосконалювати рішення. Тому особистість теж можна розглядати як важливий проєкт: людина навчається, змінюється, відкриває свої сильні сторони та вчиться співпрацювати з іншими.",
+                  "questions": [
+                    "Чому помилки можуть допомагати на шляху до успіху?",
+                    "Які свої сильні сторони ти вже помічаєш?",
+                    "Який крок до особистої цілі ти можеш зробити вже цього тижня?"
+                  ]
+                },
+                {
+                  "id": "lesson-3-shlyakh-do-uspikhu-miy-nayvazhlyvishyy-p-ex-2",
+                  "label": "Схема руху до успіху",
+                  "formats": [
+                    "story"
+                  ],
+                  "type": "diagram",
+                  "imageExt": "png"
+                },
+                {
+                  "id": "lesson-3-shlyakh-do-uspikhu-miy-nayvazhlyvishyy-p-ex-3",
+                  "label": "Заповни таблицю: сильна сторона і як її розвивати",
+                  "formats": [
+                    "competition"
+                  ],
+                  "type": "table",
+                  "columns": [
+                    "Сильна сторона",
+                    "Як вона допомагає",
+                    "Що можна зробити для розвитку"
+                  ],
+                  "rows": [
+                    "Допитливість",
+                    "Наполегливість",
+                    "Уміння працювати в команді",
+                    "Уважність"
+                  ],
+                  "dataToFill": [
+                    "Допомагає ставити запитання і шукати нові ідеї",
+                    "Щодня знаходити один новий факт або спостереження",
+                    "Допомагає не зупинятися після труднощів",
+                    "Доводити розпочате завдання до кінця",
+                    "Дає змогу краще виконувати спільні проєкти",
+                    "Домовлятися про ролі й слухати інших",
+                    "Допомагає помічати деталі в дослідах і моделях",
+                    "Перевіряти результат і виправляти неточності"
+                  ]
+                },
+                {
+                  "id": "lesson-3-shlyakh-do-uspikhu-miy-nayvazhlyvishyy-p-ex-4",
+                  "label": "Установи відповідність між кроком і результатом",
+                  "formats": [
+                    "competition"
+                  ],
+                  "type": "connect",
+                  "text": "Поєднай крок на шляху до успіху з його результатом.",
+                  "column1Items": [
+                    "Поставити ціль",
+                    "Скласти план",
+                    "Практикуватися",
+                    "Оцінити результат"
+                  ],
+                  "column2Items": [
+                    "Розумію, чого хочу досягти",
+                    "Знаю послідовність дій",
+                    "Поступово вдосконалюю вміння",
+                    "Бачу свої успіхи і наступні кроки"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-3-shlyakh-do-uspikhu-miy-nayvazhlyvishyy-p-ex-5",
+                  "label": "Тест про шлях до успіху",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "type": "interactive_quiz",
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "Що найкраще допомагає рухатися до успіху?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Маленькі регулярні кроки",
+                          "Випадкові дії без мети",
+                          "Очікування без роботи"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Маленькі регулярні кроки"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "Чи можуть помилки бути корисними для навчання?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Так",
+                          "Ні",
+                          "Лише у дорослих"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Так"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "Що означає розглядати особистість як проєкт?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Свідомо розвивати свої вміння та риси",
+                          "Лише оцінювати себе",
+                          "Порівнювати себе з усіма"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Свідомо розвивати свої вміння та риси"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "Яка риса допомагає не зупинятися після труднощів?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Наполегливість",
+                          "Байдужість",
+                          "Поспіх"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Наполегливість"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-3-shlyakh-do-uspikhu-miy-nayvazhlyvishyy-p-ex-6",
+                  "label": "Домашнє завдання",
+                  "type": "homework",
+                  "text": "Створи коротку карту «Мій шлях до успіху»: запиши свою мету, 3 кроки до неї та одну сильну сторону, яка допоможе її досягти."
+                },
+                {
+                  "id": "lesson-3-shlyakh-do-uspikhu-miy-nayvazhlyvishyy-p-ex-7",
+                  "label": "Успіх і наполегливість",
+                  "formats": [
+                    "story"
+                  ],
+                  "type": "text",
+                  "text": "Наполегливість означає не відмовлятися від мети після першої невдачі. Якщо щось не виходить, можна спробувати інший спосіб, попросити пораду, потренуватися ще раз або розбити складне завдання на менші частини. Саме так люди поступово зростають і досягають успіху. У навчанні важливий не лише результат, а й шлях, який допомагає стати впевненішим і досвідченішим.",
+                  "questions": [
+                    "Чому наполегливість важлива для успіху?",
+                    "Що можна зробити, якщо завдання не вдалося з першого разу?",
+                    "Який приклад власної наполегливості ти можеш пригадати?"
+                  ]
+                },
+                {
+                  "id": "lesson-3-shlyakh-do-uspikhu-miy-nayvazhlyvishyy-p-ex-8",
+                  "label": "Заповни таблицю: мета, перешкода, рішення",
+                  "formats": [
+                    "competition"
+                  ],
+                  "type": "table",
+                  "columns": [
+                    "Мета",
+                    "Можлива перешкода",
+                    "Що допоможе"
+                  ],
+                  "rows": [
+                    "Навчитися краще виступати",
+                    "Завершувати проєкти вчасно",
+                    "Працювати впевненіше в команді",
+                    "Бути уважнішим у дослідах"
+                  ],
+                  "dataToFill": [
+                    "Хвилювання перед класом",
+                    "Коротка підготовка і тренування виступу",
+                    "Не вистачає часу",
+                    "Планування кроків і розподіл часу",
+                    "Соромлюся висловлювати думку",
+                    "Домовлятися про ролі та говорити по черзі",
+                    "Пропускаю важливі деталі",
+                    "Перевіряти роботу за простим списком"
+                  ]
+                },
+                {
+                  "id": "lesson-3-shlyakh-do-uspikhu-miy-nayvazhlyvishyy-p-ex-9",
+                  "label": "Додатковий тест про особистий розвиток",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "type": "interactive_quiz",
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "Що допомагає подолати труднощі на шляху до мети?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Наполегливість і план дій",
+                          "Бажання все кинути",
+                          "Випадкові рішення без роздумів"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Наполегливість і план дій"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "Чи можна розвивати свої сильні сторони поступово?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Так",
+                          "Ні",
+                          "Лише дорослим"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Так"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "Що краще зробити після помилки?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Проаналізувати її і спробувати ще раз",
+                          "Більше не пробувати",
+                          "Ігнорувати результат"
+                        ],
+                        "trueFalse": "True",
+                        "shortText": "Проаналізувати її і спробувати ще раз"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-3-shlyakh-do-uspikhu-miy-nayvazhlyvishyy-p-placeholder-10",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                }
+              ],
+              "number": 3,
+              "planWeek": 3,
+              "semester": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "module-t1",
       "title": "Module 1. People and people. Me at school. My school. My class",
       "themes": [
@@ -10,7 +783,7 @@
           "lessons": [
             {
               "id": "lesson-4-ya-u-zakladi-osvity-ta-klasi-moya-shkola",
-              "title": "Me at school and in class. My school is the people around me. Professions in a modern school",
+              "title": "Lesson 4. My school: people and professions",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -257,262 +1030,13 @@
                   "isPlaceholder": true
                 }
               ],
-              "number": 4
-            },
-            {
-              "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts",
-              "title": "Learning conditions and tools: how they have changed. School energy efficiency",
-              "topic": "STEM",
-              "formats": [
-                "story",
-                "quiz",
-                "competition"
-              ],
-              "exercises": [
-                {
-                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-1",
-                  "label": "How learning tools have changed",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "People recorded knowledge on different materials, later made wide use of printed books, and now supplement them with digital tools. A printed textbook can be read without electricity; a digital one makes it easy to search for words, enlarge text and play videos. A digital device needs energy, so using it does not automatically save energy. Choose one learning task and explain how to do it with a book and with a tablet. Compare convenience, accessibility and electricity use.",
-                  "questions": [
-                    "Give two advantages of a printed textbook.",
-                    "For which task is searching a digital text useful?",
-                    "Why should pupils’ needs guide the choice of learning tools?"
-                  ]
-                },
-                {
-                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-2",
-                  "label": "How much energy does lighting use?",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "Imagine two lamps that provide the same useful lighting: lamp A has a power of 60 W and lamp B a power of 10 W. In 5 hours they use 300 Wh and 50 Wh respectively, because energy equals power multiplied by operating time. For six identical lamps, multiply each result by six. Calculate the figures in your notebook, compare the totals and explain the difference. These are practice data: adults with suitable expertise choose and replace real classroom lighting.",
-                  "questions": [
-                    "How many Wh do six A lamps use in 5 hours?",
-                    "How many Wh do six B lamps use in the same time?",
-                    "What is the difference, and why must saving energy not reduce lighting quality?"
-                  ]
-                },
-                {
-                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-quiz",
-                  "label": "Quiz: Learning conditions and tools: how they have changed. School energy efficiency",
-                  "type": "interactive_quiz",
-                  "formats": [
-                    "quiz"
-                  ],
-                  "questions": [
-                    {
-                      "id": "q1",
-                      "question": "Which tool can you read without a battery or socket?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "A printed textbook",
-                          "A tablet",
-                          "An interactive display",
-                          "A projector"
-                        ],
-                        "shortText": "A printed textbook"
-                      }
-                    },
-                    {
-                      "id": "q2",
-                      "question": "What is convenient to do in a digital textbook?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Measure room temperature",
-                          "Always read without any power source",
-                          "Search for a word in the text",
-                          "Light the whole classroom"
-                        ],
-                        "shortText": "Search for a word in the text"
-                      }
-                    },
-                    {
-                      "id": "q3",
-                      "question": "What unit measures a lamp’s power?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Litres",
-                          "Minutes",
-                          "Watts",
-                          "Metres"
-                        ],
-                        "shortText": "Watts"
-                      }
-                    },
-                    {
-                      "id": "q4",
-                      "question": "How much energy does a 10 W lamp use in 5 hours?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "50 Wh",
-                          "2 Wh",
-                          "15 Wh",
-                          "500 Wh"
-                        ],
-                        "shortText": "50 Wh"
-                      }
-                    },
-                    {
-                      "id": "q5",
-                      "question": "How much energy do six 60 W lamps use in 5 hours?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "1800 Wh",
-                          "360 Wh",
-                          "30 Wh",
-                          "300 Wh"
-                        ],
-                        "shortText": "1800 Wh"
-                      }
-                    },
-                    {
-                      "id": "q6",
-                      "question": "What does energy-efficient lighting mean?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "The required lighting quality with less energy use",
-                          "All lamps operating day and night",
-                          "Complete darkness while reading",
-                          "The highest possible power"
-                        ],
-                        "shortText": "The required lighting quality with less energy use"
-                      }
-                    },
-                    {
-                      "id": "q7",
-                      "question": "Who should replace school light fittings?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Pupils during a break",
-                          "A qualified adult",
-                          "Any passer-by",
-                          "A first-year pupil"
-                        ],
-                        "shortText": "A qualified adult"
-                      }
-                    },
-                    {
-                      "id": "q8",
-                      "question": "What should guide the choice of a learning tool?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Only how new its advertisement is",
-                          "The task and pupils’ access needs",
-                          "Only the colour of its case",
-                          "Only the size of its packaging"
-                        ],
-                        "shortText": "The task and pupils’ access needs"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-connect",
-                  "label": "Match the values: 6 pairs and one extra option",
-                  "type": "connect",
-                  "formats": [
-                    "competition"
-                  ],
-                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
-                  "column1Items": [
-                    "Printed textbook",
-                    "Digital textbook",
-                    "Projector",
-                    "Desk lamp",
-                    "Watt",
-                    "Watt-hour"
-                  ],
-                  "column2Items": [
-                    "Reading without electrical power",
-                    "Searching for a word in digital text",
-                    "Showing an image on a large screen",
-                    "Lighting a workspace",
-                    "Unit of power",
-                    "Unit of energy used",
-                    "Unit of route length"
-                  ],
-                  "display": "horizontal"
-                },
-                {
-                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-table",
-                  "label": "Fill 12 cells: learning tools and their use",
-                  "type": "table",
-                  "formats": [
-                    "competition"
-                  ],
-                  "columns": [
-                    "Tool",
-                    "Learning task",
-                    "Responsible use"
-                  ],
-                  "rows": [
-                    "Printed textbook",
-                    "Tablet",
-                    "Projector",
-                    "Lamp",
-                    "Printer",
-                    "Computer"
-                  ],
-                  "dataToFill": [
-                    "Reading a printed section",
-                    "Keep pages in good condition for reuse",
-                    "Viewing a digital model",
-                    "Turn off the screen when finished",
-                    "Showing slides to the class",
-                    "Switch it off after the presentation",
-                    "Lighting a desk",
-                    "Use it only when needed",
-                    "Printing worksheets",
-                    "Print on both sides of the paper",
-                    "Creating a learning presentation",
-                    "Use sleep mode during breaks"
-                  ]
-                },
-                {
-                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-homework",
-                  "label": "Homework",
-                  "type": "homework",
-                  "text": "Homework: solve two problems about energy-efficient lighting."
-                },
-                {
-                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-placeholder-7",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-placeholder-8",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-placeholder-9",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-placeholder-10",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                }
-              ],
-              "number": 5
+              "number": 4,
+              "planWeek": 4,
+              "semester": 1
             },
             {
               "id": "lesson-6-moya-shkola-terytoriya-ta-budivlya-massh",
-              "title": "My school: grounds and building. Scale, plans, maps, Google Maps and models",
+              "title": "Lesson 5. School grounds: scale and plan",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -759,11 +1283,13 @@
                   "isPlaceholder": true
                 }
               ],
-              "number": 6
+              "number": 6,
+              "planWeek": 5,
+              "semester": 1
             },
             {
-              "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya",
-              "title": "Investigating learning conditions and tools",
+              "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts",
+              "title": "Lesson 6. Learning conditions and tools",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -772,7 +1298,217 @@
               ],
               "exercises": [
                 {
-                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-1",
+                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-1",
+                  "label": "How learning tools have changed",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "People recorded knowledge on different materials, later made wide use of printed books, and now supplement them with digital tools. A printed textbook can be read without electricity; a digital one makes it easy to search for words, enlarge text and play videos. A digital device needs energy, so using it does not automatically save energy. Choose one learning task and explain how to do it with a book and with a tablet. Compare convenience, accessibility and electricity use.",
+                  "questions": [
+                    "Give two advantages of a printed textbook.",
+                    "For which task is searching a digital text useful?",
+                    "Why should pupils’ needs guide the choice of learning tools?"
+                  ]
+                },
+                {
+                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-2",
+                  "label": "How much energy does lighting use?",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Imagine two lamps that provide the same useful lighting: lamp A has a power of 60 W and lamp B a power of 10 W. In 5 hours they use 300 Wh and 50 Wh respectively, because energy equals power multiplied by operating time. For six identical lamps, multiply each result by six. Calculate the figures in your notebook, compare the totals and explain the difference. These are practice data: adults with suitable expertise choose and replace real classroom lighting.",
+                  "questions": [
+                    "How many Wh do six A lamps use in 5 hours?",
+                    "How many Wh do six B lamps use in the same time?",
+                    "What is the difference, and why must saving energy not reduce lighting quality?"
+                  ]
+                },
+                {
+                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-quiz",
+                  "label": "Quiz: Learning conditions and tools: how they have changed. School energy efficiency",
+                  "type": "interactive_quiz",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "Which tool can you read without a battery or socket?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "A printed textbook",
+                          "A tablet",
+                          "An interactive display",
+                          "A projector"
+                        ],
+                        "shortText": "A printed textbook"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "What is convenient to do in a digital textbook?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Measure room temperature",
+                          "Always read without any power source",
+                          "Search for a word in the text",
+                          "Light the whole classroom"
+                        ],
+                        "shortText": "Search for a word in the text"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "What unit measures a lamp’s power?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Litres",
+                          "Minutes",
+                          "Watts",
+                          "Metres"
+                        ],
+                        "shortText": "Watts"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "How much energy does a 10 W lamp use in 5 hours?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "50 Wh",
+                          "2 Wh",
+                          "15 Wh",
+                          "500 Wh"
+                        ],
+                        "shortText": "50 Wh"
+                      }
+                    },
+                    {
+                      "id": "q5",
+                      "question": "How much energy do six 60 W lamps use in 5 hours?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "1800 Wh",
+                          "360 Wh",
+                          "30 Wh",
+                          "300 Wh"
+                        ],
+                        "shortText": "1800 Wh"
+                      }
+                    },
+                    {
+                      "id": "q6",
+                      "question": "What does energy-efficient lighting mean?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "The required lighting quality with less energy use",
+                          "All lamps operating day and night",
+                          "Complete darkness while reading",
+                          "The highest possible power"
+                        ],
+                        "shortText": "The required lighting quality with less energy use"
+                      }
+                    },
+                    {
+                      "id": "q7",
+                      "question": "Who should replace school light fittings?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Pupils during a break",
+                          "A qualified adult",
+                          "Any passer-by",
+                          "A first-year pupil"
+                        ],
+                        "shortText": "A qualified adult"
+                      }
+                    },
+                    {
+                      "id": "q8",
+                      "question": "What should guide the choice of a learning tool?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Only how new its advertisement is",
+                          "The task and pupils’ access needs",
+                          "Only the colour of its case",
+                          "Only the size of its packaging"
+                        ],
+                        "shortText": "The task and pupils’ access needs"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-connect",
+                  "label": "Match the values: 6 pairs and one extra option",
+                  "type": "connect",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
+                  "column1Items": [
+                    "Printed textbook",
+                    "Digital textbook",
+                    "Projector",
+                    "Desk lamp",
+                    "Watt",
+                    "Watt-hour"
+                  ],
+                  "column2Items": [
+                    "Reading without electrical power",
+                    "Searching for a word in digital text",
+                    "Showing an image on a large screen",
+                    "Lighting a workspace",
+                    "Unit of power",
+                    "Unit of energy used",
+                    "Unit of route length"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-table",
+                  "label": "Fill 12 cells: learning tools and their use",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "columns": [
+                    "Tool",
+                    "Learning task",
+                    "Responsible use"
+                  ],
+                  "rows": [
+                    "Printed textbook",
+                    "Tablet",
+                    "Projector",
+                    "Lamp",
+                    "Printer",
+                    "Computer"
+                  ],
+                  "dataToFill": [
+                    "Reading a printed section",
+                    "Keep pages in good condition for reuse",
+                    "Viewing a digital model",
+                    "Turn off the screen when finished",
+                    "Showing slides to the class",
+                    "Switch it off after the presentation",
+                    "Lighting a desk",
+                    "Use it only when needed",
+                    "Printing worksheets",
+                    "Print on both sides of the paper",
+                    "Creating a learning presentation",
+                    "Use sleep mode during breaks"
+                  ]
+                },
+                {
+                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-ex-homework",
+                  "label": "Homework",
+                  "type": "homework",
+                  "text": "Homework: solve two problems about energy-efficient lighting."
+                },
+                {
+                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-placeholder-7",
                   "label": "Investigating the learning space",
                   "type": "text",
                   "formats": [
@@ -786,7 +1522,7 @@
                   ]
                 },
                 {
-                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-2",
+                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-placeholder-8",
                   "label": "From evidence to a proposal",
                   "type": "text",
                   "formats": [
@@ -800,7 +1536,42 @@
                   ]
                 },
                 {
-                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-quiz",
+                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-placeholder-9",
+                  "label": "Fill 12 cells: a classroom investigation plan",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "columns": [
+                    "What to check",
+                    "How to collect evidence",
+                    "Suggested improvement"
+                  ],
+                  "rows": [
+                    "Walkways between desks",
+                    "Visibility of the board",
+                    "Finding materials",
+                    "Screen reflections",
+                    "Group work",
+                    "Paper storage"
+                  ],
+                  "dataToFill": [
+                    "Record backpacks in the way",
+                    "Set aside a place for backpacks",
+                    "Read the same text from different seats",
+                    "Agree on suitable seating",
+                    "Time the search for a box",
+                    "Add large labels",
+                    "Observe reflections from different seats",
+                    "Agree on the position of blinds",
+                    "Record difficulties during discussion",
+                    "Introduce speaking turns",
+                    "Count sheets with a blank reverse side",
+                    "Create a tray for scrap paper"
+                  ]
+                },
+                {
+                  "id": "lesson-5-umovy-ta-zasoby-navchannya-yikh-evolyuts-placeholder-10",
                   "label": "Quiz: Investigating learning conditions and tools",
                   "type": "interactive_quiz",
                   "formats": [
@@ -912,109 +1683,15 @@
                       }
                     }
                   ]
-                },
-                {
-                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-connect",
-                  "label": "Match the values: 6 pairs and one extra option",
-                  "type": "connect",
-                  "formats": [
-                    "competition"
-                  ],
-                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
-                  "column1Items": [
-                    "Criterion",
-                    "Observation",
-                    "Measurement",
-                    "Survey",
-                    "Proposal",
-                    "Evaluation"
-                  ],
-                  "column2Items": [
-                    "A feature used to assess conditions",
-                    "A record of something noticed",
-                    "Finding a numerical value",
-                    "Collecting people’s answers",
-                    "An idea for a specific improvement",
-                    "Comparing an outcome with the goal",
-                    "A random answer without observation"
-                  ],
-                  "display": "horizontal"
-                },
-                {
-                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-table",
-                  "label": "Fill 12 cells: a classroom investigation plan",
-                  "type": "table",
-                  "formats": [
-                    "competition"
-                  ],
-                  "columns": [
-                    "What to check",
-                    "How to collect evidence",
-                    "Suggested improvement"
-                  ],
-                  "rows": [
-                    "Walkways between desks",
-                    "Visibility of the board",
-                    "Finding materials",
-                    "Screen reflections",
-                    "Group work",
-                    "Paper storage"
-                  ],
-                  "dataToFill": [
-                    "Record backpacks in the way",
-                    "Set aside a place for backpacks",
-                    "Read the same text from different seats",
-                    "Agree on suitable seating",
-                    "Time the search for a box",
-                    "Add large labels",
-                    "Observe reflections from different seats",
-                    "Agree on the position of blinds",
-                    "Record difficulties during discussion",
-                    "Introduce speaking turns",
-                    "Count sheets with a blank reverse side",
-                    "Create a tray for scrap paper"
-                  ]
-                },
-                {
-                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-homework",
-                  "label": "Homework",
-                  "type": "homework",
-                  "text": "Homework: create a 3D model of the school building."
-                },
-                {
-                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-placeholder-7",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-placeholder-8",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-placeholder-9",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-placeholder-10",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
                 }
               ],
-              "number": 7
+              "number": 5,
+              "planWeek": 6,
+              "semester": 1
             },
             {
               "id": "lesson-8-chomu-enerhoefektyvnist-vazhlyva",
-              "title": "Why energy efficiency matters",
+              "title": "Lesson 7. Why energy efficiency matters",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -1261,11 +1938,13 @@
                   "isPlaceholder": true
                 }
               ],
-              "number": 8
+              "number": 8,
+              "planWeek": 7,
+              "semester": 1
             },
             {
               "id": "lesson-9-enerhoefektyvna-syhnalna-systema",
-              "title": "An energy-efficient signalling system",
+              "title": "Lesson 8. An energy-efficient signalling system",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -1512,11 +2191,141 @@
                   "isPlaceholder": true
                 }
               ],
-              "number": 9
+              "number": 9,
+              "planWeek": 8,
+              "semester": 1
+            },
+            {
+              "id": "stem-5-school-model-testing",
+              "number": 40,
+              "title": "Lesson 9. School of the future: testing a model",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "stem-5-school-model-testing-ex-1",
+                  "label": "Макет перевіряють за критеріями",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Макет школи показує задум, але його якість треба перевірити. Оберіть три критерії: правильний масштаб, зручний прохід і зрозумілі позначення. Для кожного запишіть, як саме його перевірити.",
+                  "solution": "Масштаб перевіряють вимірюванням, проходи — порівнянням розмірів, позначення — читанням іншою групою."
+                },
+                {
+                  "id": "stem-5-school-model-testing-ex-2",
+                  "label": "Масштаб без плутанини",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Довжина стіни класу — 8 м. На плані масштабу 1:100 вона має довжину 8 см. На макеті отримали 10 см. Обчисли довжину стіни, яку зображує цей макет, і запропонуй виправлення.",
+                  "solution": "10 см відповідають 10 м. Для стіни 8 м потрібно 8 см; скоротити модель на 2 см."
+                },
+                {
+                  "id": "stem-5-school-model-testing-ex-3",
+                  "label": "План перевірки",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Добери спосіб перевірки до кожного критерію.",
+                  "solution": "Критерій має перевірятися конкретною дією.",
+                  "columns": [
+                    "Критерій",
+                    "Спосіб"
+                  ],
+                  "rows": [
+                    "Масштаб",
+                    "Прохід",
+                    "Позначення"
+                  ],
+                  "dataToFill": [
+                    "Виміряти стіну та порівняти з планом",
+                    "Перевірити відстань між меблями на моделі",
+                    "Запропонувати іншій групі знайти об’єкт за легендою"
+                  ]
+                },
+                {
+                  "id": "stem-5-school-model-testing-ex-4",
+                  "label": "Відгук за доказом",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Заміни відгук «Макет поганий» на корисне повідомлення: назви спостереження, поясни наслідок і запропонуй зміну. Використай приклад: умовний прохід має ширину 30 см у перерахунку на справжні розміри.",
+                  "solution": "Наприклад: прохід дуже вузький; пересування буде незручним; потрібно змінити розташування меблів. Це навчальна оцінка, не будівельна експертиза."
+                },
+                {
+                  "id": "stem-5-school-model-testing-ex-5",
+                  "label": "Ресурси на виправлення",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Для трьох перегородок потрібно по 12 см картонної смужки. Є смужка 50 см. Скільки потрібно і скільки залишиться?",
+                  "solution": "3 × 12 = 36 см; 50 − 36 = 14 см."
+                },
+                {
+                  "id": "stem-5-school-model-testing-ex-6",
+                  "label": "Перше випробування",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Покажіть макет іншій групі. За одну хвилину вона має знайти вхід, навчальне місце й джерело світла. Запишіть, що вдалося знайти без пояснень, а що довелося уточнювати.",
+                  "solution": "Записують фактичні результати трьох пошуків; невдалі позначення уточнюють."
+                },
+                {
+                  "id": "stem-5-school-model-testing-ex-7",
+                  "label": "Виправлення за відгуком",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Змініть одну деталь макета за результатами перевірки. Збережіть початковий ескіз. Підпишіть: було → змінили → чому.",
+                  "solution": "Зміна має відповідати виявленій проблемі, а не лише прикрашати макет."
+                },
+                {
+                  "id": "stem-5-school-model-testing-ex-8",
+                  "label": "Друге випробування",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Повторіть пошук тих самих трьох об’єктів із новими учасниками. Порівняйте результати до й після зміни.",
+                  "solution": "Однакове завдання та нові учасники зменшують вплив запам’ятовування; не роблять висновків без даних."
+                },
+                {
+                  "id": "stem-5-school-model-testing-ex-9",
+                  "label": "Підготовка захисту",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Складіть три речення: яку проблему школи вирішує макет; яким вимірюванням ви перевірили рішення; що змінили після відгуку.",
+                  "solution": "Названо проблему, доказ і обґрунтоване вдосконалення."
+                },
+                {
+                  "id": "stem-5-school-model-testing-ex-10",
+                  "label": "Сторінка портфоліо",
+                  "type": "homework",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Намалюй або сфотографуй дозволену вчителем частину макета. Додай масштаб, один результат перевірки та власний внесок.",
+                  "solution": "Є масштаб, фактичний результат і конкретна виконана дія."
+                }
+              ],
+              "planWeek": 9,
+              "semester": 1
             },
             {
               "id": "lesson-10-shkola-moyeyi-mriyi",
-              "title": "The school of my dreams",
+              "title": "Lesson 10. My dream school: project presentation",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -1763,7 +2572,9 @@
                   "isPlaceholder": true
                 }
               ],
-              "number": 10
+              "number": 10,
+              "planWeek": 10,
+              "semester": 1
             }
           ]
         }
@@ -1779,7 +2590,7 @@
           "lessons": [
             {
               "id": "lesson-17-ob-yekty-vsesvitu-optychni-prylady-dlya-",
-              "title": "Objects in the Universe. Optical instruments for observing the sky",
+              "title": "Lesson 11. Objects in the Universe and the Solar System",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -1993,10 +2804,13 @@
                 },
                 {
                   "id": "lesson-17-ob-yekty-vsesvitu-optychni-prylady-dlya--placeholder-6",
-                  "label": "",
+                  "label": "A comparison model of planets",
                   "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Build a comparison model using paper circles. Model diameters: Earth 1 cm, Neptune 4 cm, Jupiter 11 cm. Compare and label the circles. This model does not represent distances between planets.",
+                  "solution": "Model diameter ratios are about 11:1 and 4:1. Values are rounded; distances are not represented."
                 },
                 {
                   "id": "lesson-17-ob-yekty-vsesvitu-optychni-prylady-dlya--placeholder-7",
@@ -2027,11 +2841,141 @@
                   "isPlaceholder": true
                 }
               ],
-              "number": 17
+              "number": 17,
+              "planWeek": 11,
+              "semester": 1
+            },
+            {
+              "id": "stem-5-night-sky-optics",
+              "number": 41,
+              "title": "Lesson 12. The night sky and optical instruments",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "stem-5-night-sky-optics-ex-1",
+                  "label": "Спостерігати та будувати модель",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Сузір’я — ділянки зоряного неба; звичний малюнок із зір є умовним зображенням. Зорі на одному малюнку можуть перебувати на різних відстанях від Землі. Поясни, чого не показує паперова схема сузір’я.",
+                  "solution": "Схема не показує справжніх відстаней між зорями та їх просторового розміщення."
+                },
+                {
+                  "id": "stem-5-night-sky-optics-ex-2",
+                  "label": "Який прилад обрати",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Бінокль і телескоп допомагають розглядати віддалені об’єкти; зоряна карта допомагає знайти їх, а проектор створює модель зображення на екрані. Не дивіться на Сонце через оптичні прилади.",
+                  "solution": "Карта — орієнтування; бінокль і телескоп — спостереження; проектор — демонстрація моделі."
+                },
+                {
+                  "id": "stem-5-night-sky-optics-ex-3",
+                  "label": "Прилад і призначення",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Зістав призначення з назвою.",
+                  "solution": "Проектор не є приладом для дослідження справжніх зір.",
+                  "columns": [
+                    "Засіб",
+                    "Призначення"
+                  ],
+                  "rows": [
+                    "Зоряна карта",
+                    "Телескоп",
+                    "Зоряний проектор"
+                  ],
+                  "dataToFill": [
+                    "Знайти ділянку неба за умовними позначеннями",
+                    "Зібрати світло для спостереження віддалених об’єктів",
+                    "Створити світлову модель на екрані"
+                  ]
+                },
+                {
+                  "id": "stem-5-night-sky-optics-ex-4",
+                  "label": "Ескіз зоряного ліхтарика",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Намалюй ліхтарик, картонний шаблон з отворами та екран. Стрілками покажи хід світла. Підготовку отворів виконує вчитель; світло спрямовують лише на екран.",
+                  "solution": "Ліхтарик → отвори шаблону → світлові плями на екрані."
+                },
+                {
+                  "id": "stem-5-night-sky-optics-ex-5",
+                  "label": "Вимірювання зображення",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "На відстані 50 см від шаблону ширина зображення — 10 см, на відстані 100 см — 20 см. У скільки разів змінилися відстань і ширина в цих навчальних даних?",
+                  "solution": "100 : 50 = 2; 20 : 10 = 2. Обидві величини збільшилися у 2 рази; це висновок про наведені дані."
+                },
+                {
+                  "id": "stem-5-night-sky-optics-ex-6",
+                  "label": "Чесний дослід",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Порівняй зображення на двох відстанях від екрана. Залиши ті самі шаблон, ліхтарик і освітлення кімнати. Виміряй ширину зображення лінійкою.",
+                  "solution": "Змінюється лише відстань; записують відстань до екрана та ширину зображення в сантиметрах."
+                },
+                {
+                  "id": "stem-5-night-sky-optics-ex-7",
+                  "label": "Знайди помилку",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Учень говорить: «Дві світлові плями близько на екрані, тому відповідні зорі обов’язково розташовані поруч у космосі». Поясни помилку.",
+                  "solution": "Близькість на плоскому зображенні не доводить близькості у просторі."
+                },
+                {
+                  "id": "stem-5-night-sky-optics-ex-8",
+                  "label": "Представлення моделі",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Покажи зоряний проектор або його паперовий ескіз. Поясни, що зображує модель і які її обмеження.",
+                  "solution": "Модель показує умовний вигляд ділянки неба, але не справжні відстані, розміри чи яскравості зір."
+                },
+                {
+                  "id": "stem-5-night-sky-optics-ex-9",
+                  "label": "Професії оптики",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Порівняй завдання астронома й інженера-оптика. Який результат спільної роботи допомагає досліджувати небо?",
+                  "solution": "Астроном досліджує небесні об’єкти; інженер створює оптичні прилади; спільний результат — придатний для спостережень інструмент і дані."
+                },
+                {
+                  "id": "stem-5-night-sky-optics-ex-10",
+                  "label": "План спостереження",
+                  "type": "homework",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "За наданою вчителем зоряною картою склади план можливого спостереження: об’єкт, час, місце з дорослим, потрібний засіб. Якщо спостереження неможливе, досліди карту в класі.",
+                  "solution": "План має містити об’єкт, умови та спосіб фіксації; фактичне нічне спостереження не є обов’язковим."
+                }
+              ],
+              "planWeek": 12,
+              "semester": 1
             },
             {
               "id": "lesson-18-istoriya-osvoyennya-kosmosu-kosmichni-ap",
-              "title": "The history of space exploration. Spacecraft and space stations",
+              "title": "Lesson 13. From a balloon to a space station",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -2279,11 +3223,13 @@
                   "isPlaceholder": true
                 }
               ],
-              "number": 18
+              "number": 18,
+              "planWeek": 13,
+              "semester": 1
             },
             {
               "id": "lesson-19-nebezpechni-faktory-kosmosu-zakhyst-kosm",
-              "title": "Space hazards and astronaut protection",
+              "title": "Lesson 14. People in outer space",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -2531,11 +3477,13 @@
                   "isPlaceholder": true
                 }
               ],
-              "number": 19
+              "number": 19,
+              "planWeek": 14,
+              "semester": 1
             },
             {
               "id": "lesson-20-profesiyi-kosmosu-sohodni-i-v-maybutnomu",
-              "title": "Space professions today and in the future",
+              "title": "Lesson 15. Space careers, Ukraine in space and project presentations",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -2749,54 +3697,6 @@
                 },
                 {
                   "id": "lesson-20-profesiyi-kosmosu-sohodni-i-v-maybutnomu-placeholder-6",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-20-profesiyi-kosmosu-sohodni-i-v-maybutnomu-placeholder-7",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-20-profesiyi-kosmosu-sohodni-i-v-maybutnomu-placeholder-8",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-20-profesiyi-kosmosu-sohodni-i-v-maybutnomu-placeholder-9",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-20-profesiyi-kosmosu-sohodni-i-v-maybutnomu-placeholder-10",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                }
-              ],
-              "number": 20
-            },
-            {
-              "id": "lesson-21-ukrayina-kosmichna",
-              "title": "Ukraine and space",
-              "topic": "STEM",
-              "formats": [
-                "story",
-                "quiz",
-                "competition"
-              ],
-              "exercises": [
-                {
-                  "id": "lesson-21-ukrayina-kosmichna-ex-1",
                   "label": "Leonid Kadenyuk and a scientific experiment",
                   "type": "text",
                   "formats": [
@@ -2810,7 +3710,7 @@
                   ]
                 },
                 {
-                  "id": "lesson-21-ukrayina-kosmichna-ex-2",
+                  "id": "lesson-20-profesiyi-kosmosu-sohodni-i-v-maybutnomu-placeholder-7",
                   "label": "Space research and its benefits for Ukraine",
                   "type": "text",
                   "formats": [
@@ -2824,7 +3724,7 @@
                   ]
                 },
                 {
-                  "id": "lesson-21-ukrayina-kosmichna-ex-quiz",
+                  "id": "lesson-20-profesiyi-kosmosu-sohodni-i-v-maybutnomu-placeholder-8",
                   "label": "Quiz: Ukraine and space",
                   "type": "interactive_quiz",
                   "formats": [
@@ -2938,7 +3838,7 @@
                   ]
                 },
                 {
-                  "id": "lesson-21-ukrayina-kosmichna-ex-connect",
+                  "id": "lesson-20-profesiyi-kosmosu-sohodni-i-v-maybutnomu-placeholder-9",
                   "label": "Match the values: 6 pairs and one extra option",
                   "type": "connect",
                   "formats": [
@@ -2965,7 +3865,7 @@
                   "display": "horizontal"
                 },
                 {
-                  "id": "lesson-21-ukrayina-kosmichna-ex-table",
+                  "id": "lesson-20-profesiyi-kosmosu-sohodni-i-v-maybutnomu-placeholder-10",
                   "label": "Fill 12 cells: from space data to a conclusion",
                   "type": "table",
                   "formats": [
@@ -2998,44 +3898,11 @@
                     "The official flight description",
                     "Who worked on the spacecraft and when"
                   ]
-                },
-                {
-                  "id": "lesson-21-ukrayina-kosmichna-placeholder-6",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-21-ukrayina-kosmichna-placeholder-7",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-21-ukrayina-kosmichna-placeholder-8",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-21-ukrayina-kosmichna-placeholder-9",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-21-ukrayina-kosmichna-placeholder-10",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
                 }
               ],
-              "number": 21
+              "number": 20,
+              "planWeek": 15,
+              "semester": 1
             }
           ]
         }
@@ -3051,7 +3918,7 @@
           "lessons": [
             {
               "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi",
-              "title": "The history of flight. Forces in nature and technology",
+              "title": "Lesson 16. Forces in nature and the history of flight",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -3298,7 +4165,9 @@
                   "isPlaceholder": true
                 }
               ],
-              "number": 11
+              "number": 11,
+              "planWeek": 16,
+              "semester": 1
             },
             {
               "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von",
@@ -5409,6 +6278,509 @@
                 }
               ],
               "number": 35
+            },
+            {
+              "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya",
+              "title": "Supplementary material: Researching learning conditions and tools",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "quiz",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-1",
+                  "label": "Investigating the learning space",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "A classroom audit is a systematic check using criteria chosen in advance. In a group, investigate one room: is there enough space to walk, can pupils see the board from different seats, are there reflections on the screen, and are materials easy to reach? Do not move heavy furniture or touch electrical equipment. Record factual observations separately from judgements. For example, “a backpack lies between the desks” is an observation, while “it is inconvenient here” is a judgement that needs explaining.",
+                  "questions": [
+                    "Write four criteria for checking a classroom.",
+                    "Give an observation without judgement words.",
+                    "How can you check whether pupils in different seats notice the problem?"
+                  ]
+                },
+                {
+                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-2",
+                  "label": "From evidence to a proposal",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "After the audit, choose one problem and suggest an achievable improvement. For each idea, identify evidence, resources and a way to test it. For example, if boxes cover shelf labels, suggest a new arrangement and larger labels. Agree on the change with the teacher, draw a sketch and compare the time needed to find an item before and after. Create a short infographic with three sections: “What we noticed”, “What we suggest” and “How we will test it”.",
+                  "questions": [
+                    "What evidence supports your chosen problem?",
+                    "What improvement can you make with available materials?",
+                    "Which measure will you compare before and after the change?"
+                  ]
+                },
+                {
+                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-quiz",
+                  "label": "Quiz: Investigating learning conditions and tools",
+                  "type": "interactive_quiz",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "What should come first in a classroom audit?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Announcing a conclusion immediately",
+                          "Choosing observation criteria",
+                          "Buying new furniture",
+                          "Moving every cupboard"
+                        ],
+                        "shortText": "Choosing observation criteria"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "Which statement is a factual observation?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "The classroom is terrible",
+                          "Everything needs replacing",
+                          "Everyone is always uncomfortable here",
+                          "A backpack blocks the space between desks"
+                        ],
+                        "shortText": "A backpack blocks the space between desks"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "What helps compare conditions in different seats?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Judging only the wall colour",
+                          "Making a random guess",
+                          "Asking only one friend",
+                          "Using the same checking criteria"
+                        ],
+                        "shortText": "Using the same checking criteria"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "What should you do before rearranging materials?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Agree on it with the teacher",
+                          "Hide the plan",
+                          "Throw away all labels",
+                          "Dismantle a cupboard yourself"
+                        ],
+                        "shortText": "Agree on it with the teacher"
+                      }
+                    },
+                    {
+                      "id": "q5",
+                      "question": "Which is a measurable indicator?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "The team’s name",
+                          "Classroom beauty without an explanation",
+                          "Time needed to find a particular box",
+                          "The poster author’s mood"
+                        ],
+                        "shortText": "Time needed to find a particular box"
+                      }
+                    },
+                    {
+                      "id": "q6",
+                      "question": "Why check the outcome after an improvement?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "To find out whether the problem was solved",
+                          "To avoid drawing conclusions",
+                          "To avoid listening to users",
+                          "To replace all evidence with opinion"
+                        ],
+                        "shortText": "To find out whether the problem was solved"
+                      }
+                    },
+                    {
+                      "id": "q7",
+                      "question": "Which action is safe during a pupil audit?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Standing on a windowsill",
+                          "Taking a socket apart",
+                          "Moving a heavy cupboard alone",
+                          "Recording visible obstacles in the walkway"
+                        ],
+                        "shortText": "Recording visible obstacles in the walkway"
+                      }
+                    },
+                    {
+                      "id": "q8",
+                      "question": "What should a justified proposal include?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Only a wish without explanation",
+                          "Only a bright title",
+                          "Only a list of friends",
+                          "A problem, evidence and a way to test it"
+                        ],
+                        "shortText": "A problem, evidence and a way to test it"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-connect",
+                  "label": "Match the values: 6 pairs and one extra option",
+                  "type": "connect",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
+                  "column1Items": [
+                    "Criterion",
+                    "Observation",
+                    "Measurement",
+                    "Survey",
+                    "Proposal",
+                    "Evaluation"
+                  ],
+                  "column2Items": [
+                    "A feature used to assess conditions",
+                    "A record of something noticed",
+                    "Finding a numerical value",
+                    "Collecting people’s answers",
+                    "An idea for a specific improvement",
+                    "Comparing an outcome with the goal",
+                    "A random answer without observation"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-table",
+                  "label": "Fill 12 cells: a classroom investigation plan",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "columns": [
+                    "What to check",
+                    "How to collect evidence",
+                    "Suggested improvement"
+                  ],
+                  "rows": [
+                    "Walkways between desks",
+                    "Visibility of the board",
+                    "Finding materials",
+                    "Screen reflections",
+                    "Group work",
+                    "Paper storage"
+                  ],
+                  "dataToFill": [
+                    "Record backpacks in the way",
+                    "Set aside a place for backpacks",
+                    "Read the same text from different seats",
+                    "Agree on suitable seating",
+                    "Time the search for a box",
+                    "Add large labels",
+                    "Observe reflections from different seats",
+                    "Agree on the position of blinds",
+                    "Record difficulties during discussion",
+                    "Introduce speaking turns",
+                    "Count sheets with a blank reverse side",
+                    "Create a tray for scrap paper"
+                  ]
+                },
+                {
+                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-ex-homework",
+                  "label": "Homework",
+                  "type": "homework",
+                  "text": "Homework: create a 3D model of the school building."
+                },
+                {
+                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-placeholder-7",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-placeholder-8",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-placeholder-9",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya-placeholder-10",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                }
+              ],
+              "number": 7
+            },
+            {
+              "id": "lesson-21-ukrayina-kosmichna",
+              "title": "Supplementary material: Ukraine in space",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "quiz",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "lesson-21-ukrayina-kosmichna-ex-1",
+                  "label": "Leonid Kadenyuk and a scientific experiment",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "In 1997 Leonid Kadenyuk flew into space aboard Columbia as part of mission STS-87. He became the first astronaut of independent Ukraine. Ukrainian-American research on plants in microgravity took place on board. Read the description and prepare an information card: the researcher’s name, flight year, spacecraft name and research subject. Add your own question about growing plants in space. You can check mission information in NASA’s official STS-87 description.",
+                  "questions": [
+                    "What did the Ukrainian-American experiment investigate?",
+                    "Why does plant research matter for long spaceflights?",
+                    "Which fields will help a reader check a fact about the mission?"
+                  ]
+                },
+                {
+                  "id": "lesson-21-ukrayina-kosmichna-ex-2",
+                  "label": "Space research and its benefits for Ukraine",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Space activity includes developing technology, conducting scientific research and using satellite data. Images of Earth help investigate forests, waterways and fields, observe clouds and compare changes in land areas. Imagine a team studying the school neighbourhood: choose a problem, such as shrinking green spaces, and explain which images and ground observations you need. Create a poster called “Ukraine and space”, distinguishing verified historical facts from your ideas for future investigations.",
+                  "questions": [
+                    "Which local problem could you investigate using Earth images?",
+                    "Why should images being compared ideally come from similar seasonal conditions?",
+                    "How will you label a fact, a source and your own proposal on the poster?"
+                  ]
+                },
+                {
+                  "id": "lesson-21-ukrayina-kosmichna-ex-quiz",
+                  "label": "Quiz: Ukraine and space",
+                  "type": "interactive_quiz",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "Who became the first astronaut of independent Ukraine?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Neil Armstrong",
+                          "Leonid Kadenyuk",
+                          "Galileo Galilei",
+                          "Yuri Gagarin"
+                        ],
+                        "shortText": "Leonid Kadenyuk"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "In which year did Leonid Kadenyuk’s flight take place?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "1957",
+                          "1997",
+                          "1969",
+                          "1961"
+                        ],
+                        "shortText": "1997"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "Which spacecraft carried him on that flight?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "A Mars rover",
+                          "Apollo 11",
+                          "Vostok 1",
+                          "Columbia"
+                        ],
+                        "shortText": "Columbia"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "What did the Ukrainian-American experiment on STS-87 investigate?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Only road traffic",
+                          "Plants under spaceflight conditions",
+                          "Sea waves inside the spacecraft",
+                          "Only building paints"
+                        ],
+                        "shortText": "Plants under spaceflight conditions"
+                      }
+                    },
+                    {
+                      "id": "q5",
+                      "question": "Where should you check the STS-87 crew list?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "NASA’s official mission description",
+                          "Advertising packaging",
+                          "An invented story",
+                          "A random comment without a source"
+                        ],
+                        "shortText": "NASA’s official mission description"
+                      }
+                    },
+                    {
+                      "id": "q6",
+                      "question": "Why are satellite images of forests useful?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "For finding out everyone’s thoughts",
+                          "For observing changes in green cover",
+                          "For reading every book inside a house",
+                          "For replacing all ground checks"
+                        ],
+                        "shortText": "For observing changes in green cover"
+                      }
+                    },
+                    {
+                      "id": "q7",
+                      "question": "What should accompany a historical fact on a poster?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Only a bright border",
+                          "An unrelated photograph",
+                          "A random date",
+                          "A source that allows it to be checked"
+                        ],
+                        "shortText": "A source that allows it to be checked"
+                      }
+                    },
+                    {
+                      "id": "q8",
+                      "question": "Why label a future mission idea as a proposal?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "To avoid explaining its goal",
+                          "To declare it completed",
+                          "To distinguish your idea from an event that has already happened",
+                          "To hide its author"
+                        ],
+                        "shortText": "To distinguish your idea from an event that has already happened"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-21-ukrayina-kosmichna-ex-connect",
+                  "label": "Match the values: 6 pairs and one extra option",
+                  "type": "connect",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
+                  "column1Items": [
+                    "Leonid Kadenyuk",
+                    "1997",
+                    "Columbia",
+                    "Space biology",
+                    "Earth observation",
+                    "Official source"
+                  ],
+                  "column2Items": [
+                    "The first astronaut of independent Ukraine",
+                    "The year of Kadenyuk’s spaceflight",
+                    "The spacecraft used for STS-87",
+                    "The study of living things in space conditions",
+                    "Collecting data about the surface and atmosphere",
+                    "A place to verify mission information",
+                    "The name of the first human landing on Mars"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-21-ukrayina-kosmichna-ex-table",
+                  "label": "Fill 12 cells: from space data to a conclusion",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "columns": [
+                    "Research area",
+                    "Data to collect",
+                    "What we can find out"
+                  ],
+                  "rows": [
+                    "Plants during spaceflight",
+                    "Forests",
+                    "Bodies of water",
+                    "Fields",
+                    "Cloud cover",
+                    "STS-87 mission history"
+                  ],
+                  "dataToFill": [
+                    "Records of seedling development",
+                    "How flight conditions affect growth",
+                    "Images of green cover from different years",
+                    "Where forest area has changed",
+                    "Images of shorelines",
+                    "How water boundaries have changed",
+                    "Images showing crop conditions",
+                    "Which areas need inspection",
+                    "A sequence of cloud images",
+                    "The direction in which clouds are moving",
+                    "The official flight description",
+                    "Who worked on the spacecraft and when"
+                  ]
+                },
+                {
+                  "id": "lesson-21-ukrayina-kosmichna-placeholder-6",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-21-ukrayina-kosmichna-placeholder-7",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-21-ukrayina-kosmichna-placeholder-8",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-21-ukrayina-kosmichna-placeholder-9",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-21-ukrayina-kosmichna-placeholder-10",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                }
+              ],
+              "number": 21
             }
           ]
         }

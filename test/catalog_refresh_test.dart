@@ -66,14 +66,19 @@ void main() {
 
     final repository = LessonRepository(storage: storage);
     final data = await repository.load(6);
-    expect(data.modules.map((m) => m.id),
-        ['1', '2', 'module-human-nature', 'module-diagnostic']);
+    expect(data.modules.map((m) => m.id), [
+      '1',
+      '2',
+      'module-human-nature',
+      'module-human-technique',
+      'module-diagnostic'
+    ]);
     final course = data.modules
         .where((m) => m.id != 'module-diagnostic')
         .expand((m) => m.themes)
         .expand((t) => t.lessons)
         .toList();
-    expect(course, hasLength(15));
+    expect(course, hasLength(16));
     for (final lesson in course) {
       expect(lesson.visibleExercises, hasLength(10), reason: lesson.title);
       expect(lesson.topic, 'STEM');
@@ -81,7 +86,8 @@ void main() {
     expect(data.generatedLessons, legacy['lessons']);
     final selected =
         await repository.loadShared(LessonCode.tryParse('6041023')!);
-    expect(selected.lesson.title, 'Урок 4. Я, мої таланти і захоплення');
+    expect(
+        selected.lesson.title, 'Урок 4. Я у світі людей: таланти та здібності');
     expect(selected.lesson.visibleExercises, hasLength(10));
     final garden = await repository.loadShared(LessonCode.tryParse('6151023')!);
     expect(garden.lesson.id, 'garden-on-windowsill');
@@ -157,7 +163,8 @@ void main() {
     expect(find.text('Людина — природа'), findsOneWidget);
     await tester.tap(find.widgetWithText(FilledButton, 'Людина – людина'));
     await tester.pumpAndSettle();
-    expect(find.text('Урок 4. Я, мої таланти і захоплення'), findsOneWidget);
+    expect(find.text('Урок 4. Я у світі людей: таланти та здібності'),
+        findsOneWidget);
     expect(find.text('Тема уроку: Engineering'), findsNothing);
     expect(find.text('Вправи: 2'), findsNothing);
     expect(find.text('Вправи: 10'), findsWidgets);

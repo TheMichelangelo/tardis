@@ -136,6 +136,8 @@ class StemLesson {
     required this.formats,
     required this.exercises,
     this.number,
+    this.planWeek,
+    this.semester,
   });
 
   final String id;
@@ -144,6 +146,9 @@ class StemLesson {
   final List<LessonFormat> formats;
   final List<StemExercise> exercises;
   final int? number;
+  // Chronological position in the teaching plan; number stays stable for codes.
+  final int? planWeek;
+  final int? semester;
 
   factory StemLesson.fromJson(Map<String, dynamic> json) {
     final exercises = json['exercises'] ?? json['exersices'];
@@ -151,6 +156,8 @@ class StemLesson {
     return StemLesson(
       id: id,
       number: int.tryParse('${json['number'] ?? ''}'),
+      planWeek: int.tryParse('${json['planWeek'] ?? ''}'),
+      semester: int.tryParse('${json['semester'] ?? ''}'),
       title: _string(json['title']),
       topic: _string(json['topic']),
       formats: _values(json['formats']).map(LessonFormat.fromJson).toList(),
@@ -190,6 +197,8 @@ class StemLesson {
   Map<String, dynamic> toJson() => {
         'id': id,
         if (number != null) 'number': number,
+        if (planWeek != null) 'planWeek': planWeek,
+        if (semester != null) 'semester': semester,
         'title': title,
         'topic': topic,
         'formats': formats.map((format) => format.jsonValue).toList(),
@@ -202,6 +211,8 @@ class StemLesson {
     return StemLesson(
       id: id,
       number: number ?? this.number,
+      planWeek: planWeek,
+      semester: semester,
       title: title,
       topic: topic,
       formats: formats,

@@ -35,6 +35,7 @@ class LessonCard extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 4),
+              if (lesson.semester == 1) Text(AppStrings.get('firstSemester')),
               Text('${AppStrings.get('topic')}: ${lesson.topic}'),
               Text(
                 '${AppStrings.get('exercises')}: ${lesson.visibleExercises.length}',
