@@ -35,13 +35,15 @@ def export(total, grade=5):
                 if not re.match(r'^\d+ / ', line):
                     continue
                 cells = [cell.strip() for cell in line.split(r'\\')[0].split('&')]
-                assert len(cells) == 6
+                assert len(cells) == (5 if grade == 5 else 6)
                 number, hours = cells[0].split(' / ')
                 module, topic = cells[2].split(r'\par ', 1)
+                activity_index = 3 if grade == 5 else 4
                 entry = dict(week=int(number), hours=hours, module=plain(module),
-                             topic=plain(topic), pages=plain(cells[3]),
-                             activity=plain(cells[4]), outcome=plain(cells[5]))
+                             topic=plain(topic), activity=plain(cells[activity_index]),
+                             outcome=plain(cells[activity_index + 1]))
                 if grade == 6:
+                    entry['pages'] = plain(cells[3])
                     entry['referenceLabel'] = 'Програма'
                 if entry['topic'].startswith('Додаткова тема: '):
                     assert extended and entries and entries[-1]['week'] == entry['week']

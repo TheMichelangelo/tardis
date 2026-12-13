@@ -195,8 +195,8 @@ class _TeachingPlanPageState extends State<TeachingPlanPage> {
               for (final entry in schedule) ...[
                 Text(
                   '${entry['lesson'] == null ? '' : 'Урок ${entry['lesson']} • '}'
-                  'Тиждень ${entry['week']} • ${entry['baseHours'] ?? entry['hours']} год • '
-                  '${entry['referenceLabel'] ?? 'Зошит'}: с. ${entry['pages']}',
+                  'Тиждень ${entry['week']} • ${entry['baseHours'] ?? entry['hours']} год'
+                  '${entry['pages'] == null ? '' : ' • ${entry['referenceLabel']}: с. ${entry['pages']}'}',
                   style: Theme.of(context).textTheme.labelLarge,
                 ),
                 const SizedBox(height: 6),

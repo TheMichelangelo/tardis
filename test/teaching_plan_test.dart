@@ -140,8 +140,9 @@ void main() {
         expect(find.textContaining('Додаткова тема • 0,5 год'),
             plan.id.contains('48-hours') ? findsNWidgets(35) : findsNothing);
         expect(find.textContaining('Урок '), findsNothing);
-        expect(find.textContaining(grade == 6 ? 'Програма: с.' : 'Зошит: с.'),
-            findsNWidgets(expectedLessons));
+        expect(find.textContaining('Зошит: с.'), findsNothing);
+        expect(find.textContaining('Програма: с.'),
+            grade == 6 ? findsNWidgets(expectedLessons) : findsNothing);
         expect(find.textContaining('LaTeX'), findsNothing);
         expect(find.byType(SegmentedButton<ExerciseViewMode>), findsNothing);
         expect(tester.takeException(), isNull);
