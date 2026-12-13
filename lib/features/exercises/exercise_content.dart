@@ -50,11 +50,20 @@ class ExerciseContent extends StatelessWidget {
           url: exercise.text('youtubeUrl'),
           questions: exercise.stringList('questions'),
         ),
-      ExerciseType.table => TableExercise(
-          key: ValueKey('$lessonId/${exercise.id}'),
-          columns: exercise.stringList('columns'),
-          rows: exercise.stringList('rows'),
-          values: exercise.stringList('dataToFill'),
+      ExerciseType.table => Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            if (exercise.text('text').isNotEmpty) ...[
+              Text(exercise.text('text')),
+              const SizedBox(height: 12),
+            ],
+            TableExercise(
+              key: ValueKey('$lessonId/${exercise.id}'),
+              columns: exercise.stringList('columns'),
+              rows: exercise.stringList('rows'),
+              values: exercise.stringList('dataToFill'),
+            ),
+          ],
         ),
       ExerciseType.interactiveQuiz => _QuizExercise(
           questions: exercise.objectList('questions'),

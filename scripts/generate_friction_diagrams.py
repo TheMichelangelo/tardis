@@ -2,6 +2,7 @@
 
 from pathlib import Path
 import textwrap
+import json
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -189,8 +190,42 @@ def rebus(lang):
     image.save(OUT / f'{LESSON}-ex-rebus{suffix(lang)}.png')
 
 
+def crossword(lang):
+    catalog = json.loads((ROOT / 'src/data' / f'5_class_stem_lesson_{lang}.json').read_text())
+    lesson = next(lesson for module in catalog['modules']
+                  for theme in module['themes'] for lesson in theme['lessons']
+                  if lesson['id'] == LESSON)
+    exercise = lesson['exercises'][9]
+    entries = exercise['crosswordEntries']
+    rows, cols = exercise['crosswordSize']
+    cells, starts = {}, {}
+    for entry in entries:
+        r, c = entry['row'], entry['column']
+        starts[(r, c)] = entry['number']
+        for i, letter in enumerate(entry['word']):
+            cell = (r + i * entry['dr'], c + i * entry['dc'])
+            assert cell not in cells or cells[cell] == letter
+            cells[cell] = letter
+    step = min(76, 1240 // cols)
+    width, height = 1400, rows * step + 200
+    canvas = Image.new('RGB', (width, height), 'white')
+    draw = ImageDraw.Draw(canvas)
+    label(draw, (65, 25), exercise['label'], 38, color='black', bold=True)
+    left = (width - cols * step) // 2
+    for r in range(rows):
+        for c in range(cols):
+            x, y = left + c * step, 110 + r * step
+            draw.rectangle((x, y, x + step, y + step),
+                           fill='white' if (r, c) in cells else '#dddddd',
+                           outline='#777777', width=2)
+            if (r, c) in starts:
+                label(draw, (x + 6, y + 3), str(starts[(r, c)]), 23, color='black')
+    canvas.save(OUT / f'{LESSON}-ex-crossword{suffix(lang)}.png')
+
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     for language in ['ua', 'en']:
         diagram(language)
         rebus(language)
+        crossword(language)

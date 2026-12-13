@@ -2581,8 +2581,1476 @@
       ]
     },
     {
+      "id": "module-t3",
+      "title": "Module 2. People and technology. The power of forces",
+      "themes": [
+        {
+          "id": "theme-t3",
+          "color": "#0EA5E9",
+          "lessons": [
+            {
+              "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi",
+              "title": "Lesson 11. Forces in nature and the history of flight",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "quiz",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-1",
+                  "label": "From balloons to aeroplanes",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Balloons, gliders and powered aeroplanes use different technical solutions to rise and move. A balloon is supported by the buoyant force of air; in a hot-air balloon, the gas inside is less dense than the surrounding air. A glider’s wing produces lift while moving relative to air. A powered aeroplane has an engine that provides thrust. Make a short timeline of flight ideas: balloon, glider, aeroplane. For each one, write what supports it in the air and whether an engine is needed for thrust.",
+                  "questions": [
+                    "Why does an ordinary heavy cardboard box not rise like a hot-air balloon?",
+                    "How does a glider differ from a powered aeroplane?",
+                    "What shared problem did inventors of different flying machines try to solve?"
+                  ]
+                },
+                {
+                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-2",
+                  "label": "Four forces during flight",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "An aeroplane in flight experiences gravity downwards, lift from its wings, engine thrust and air resistance. In the simple case of straight, level flight at constant speed, lift balances gravity and thrust balances air resistance. Draw an aeroplane from the side and label four force arrows. Then describe what might change if air resistance increases while thrust stays the same. The arrows model interactions; they are not parts of the aeroplane’s structure.",
+                  "questions": [
+                    "Which forces act in opposite directions in this model?",
+                    "Does constant-speed flight mean no forces are acting?",
+                    "Which forces act on a paper glider without an engine?"
+                  ]
+                },
+                {
+                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-quiz",
+                  "label": "Quiz: The history of flight. Forces in nature and technology",
+                  "type": "interactive_quiz",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "What supports a balloon in the air?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "The buoyant force of air",
+                          "The basket’s weight alone",
+                          "Only friction with the ground",
+                          "The magnetic force of asphalt"
+                        ],
+                        "shortText": "The buoyant force of air"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "How does a glider differ from an ordinary powered aeroplane?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "It only flies in a vacuum",
+                          "It has no wings",
+                          "It can fly without thrust from its own engine",
+                          "Gravity does not act on it"
+                        ],
+                        "shortText": "It can fly without thrust from its own engine"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "Which way does gravity act near Earth’s surface?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Towards Earth’s centre",
+                          "Always forwards",
+                          "Always downwind",
+                          "Always along the wing"
+                        ],
+                        "shortText": "Towards Earth’s centre"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "Which force opposes an aeroplane’s motion through air?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Air resistance",
+                          "Water buoyancy",
+                          "Engine thrust",
+                          "Lift always acting forwards"
+                        ],
+                        "shortText": "Air resistance"
+                      }
+                    },
+                    {
+                      "id": "q5",
+                      "question": "What creates thrust in this aeroplane model?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "The pilot’s seat itself",
+                          "Only the paint on the body",
+                          "Only the altimeter",
+                          "The engine and its propulsive system"
+                        ],
+                        "shortText": "The engine and its propulsive system"
+                      }
+                    },
+                    {
+                      "id": "q6",
+                      "question": "What balances gravity during straight, level flight at constant speed?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Lift",
+                          "Only forward thrust",
+                          "Only air resistance",
+                          "No force"
+                        ],
+                        "shortText": "Lift"
+                      }
+                    },
+                    {
+                      "id": "q7",
+                      "question": "What do arrows on a force diagram show?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "The directions in which forces act",
+                          "Always the passengers’ routes",
+                          "The shape of windows",
+                          "Only the colour of parts"
+                        ],
+                        "shortText": "The directions in which forces act"
+                      }
+                    },
+                    {
+                      "id": "q8",
+                      "question": "What happens to speed if air resistance becomes greater than thrust?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "It starts to decrease",
+                          "It instantly becomes infinite",
+                          "It always stays unchanged",
+                          "It must increase"
+                        ],
+                        "shortText": "It starts to decrease"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-connect",
+                  "label": "Match the values: 6 pairs and one extra option",
+                  "type": "connect",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
+                  "column1Items": [
+                    "Gravity",
+                    "Lift",
+                    "Thrust",
+                    "Air resistance",
+                    "Buoyant force",
+                    "Glider"
+                  ],
+                  "column2Items": [
+                    "Pulls the aircraft towards Earth",
+                    "Supports a wing as air flows around it",
+                    "The driving force from an engine",
+                    "Opposes motion through air",
+                    "Supports a balloon",
+                    "An aircraft that flies without thrust from its own engine",
+                    "A device for storing school books"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-table",
+                  "label": "Fill 12 cells: forces and their effects",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "columns": [
+                    "Example",
+                    "Force or effect",
+                    "What we observe"
+                  ],
+                  "rows": [
+                    "A paper ball released from a hand",
+                    "A hot-air balloon",
+                    "An aircraft wing in an airflow",
+                    "A working propeller",
+                    "A wide parachute",
+                    "Straight, level flight at constant speed"
+                  ],
+                  "dataToFill": [
+                    "Earth’s gravity",
+                    "Falling towards the floor",
+                    "Buoyant action of air",
+                    "Support for the balloon in the atmosphere",
+                    "Lift from the wing",
+                    "The ability to sustain flight",
+                    "Production of thrust",
+                    "A driving effect on the aircraft",
+                    "Air resistance",
+                    "A slower fall",
+                    "Balance of the main forces",
+                    "Constant speed and height"
+                  ]
+                },
+                {
+                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-homework",
+                  "label": "Homework",
+                  "type": "homework",
+                  "text": "Homework: write 8–10 sentences answering “Why do hot-air balloons rise?”."
+                },
+                {
+                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-placeholder-7",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-placeholder-8",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-placeholder-9",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-placeholder-10",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                }
+              ],
+              "number": 11,
+              "planWeek": 11,
+              "semester": 1
+            },
+            {
+              "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von",
+              "title": "Lesson 12. Friction",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "quiz",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-1",
+                  "imageExt": "png",
+                  "imageAlt": "A treaded shoe grips a path; a graphite pencil leaves a mark on paper.",
+                  "label": "Friction helps and hinders",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Friction arises when surfaces interact and opposes their relative sliding or tendency to slide. Friction between shoes and the floor lets us push off while walking, and brakes slow a wheel. However, friction also causes wear and heating. Find six everyday examples: three where friction is useful and three where it is reduced. Explain the desired result for each. Imagine friction disappearing and describe how walking, writing with a pencil and braking would change. Force is measured with a dynamometer in newtons (N). Friction depends on the materials, the condition of the surfaces and how strongly they are pressed together.",
+                  "questions": [
+                    "Why is it harder to start moving and stop on smooth ice?",
+                    "Why do shoe soles have tread?",
+                    "Why is lubricant useful for some parts but undesirable on braking surfaces?"
+                  ]
+                },
+                {
+                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-2",
+                  "imageExt": "png",
+                  "imageAlt": "The same box is pulled across a tabletop directly and on round pencil rollers.",
+                  "label": "Compare sliding and rolling",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Place a light box on a table and pull it gently. Then place several identical round pencils underneath as rollers and repeat the movement. Do not use heavy objects or put your hands in front of the table edge. Compare the effort and describe what you notice: in many everyday situations, replacing sliding with rolling makes movement easier. For a fair comparison, keep the box, load, surface and distance the same. Repeat each version three times and do not treat guesses as measurements.\n\nCalculation activity. A box is pulled horizontally at constant speed. The dynamometer reads 8 N without rollers and 2 N with rollers. At constant speed the pulling force balances resistance, so the reading equals the resisting force. Ignore air resistance and other losses.\nStep 1. Record the readings: 8 N without rollers and 2 N with rollers.\nStep 2. To find how many newtons the force decreased by, subtract the smaller value from the larger: 8 N - 2 N = 6 N.\nStep 3. To find the reduction factor, divide the larger value by the smaller: 8 N / 2 N = 4. Dividing equal units gives a dimensionless result.\nAnswer: the force decreased by 6 N, becoming four times smaller.\nNow solve independently: another box is pulled at constant speed under matching conditions. The reading is 12 N without rollers and 3 N with rollers.",
+                  "questions": [
+                    "Which condition are you changing?",
+                    "Which conditions must stay the same?",
+                    "Can you claim an exact numerical force without an instrument?",
+                    "By how many newtons did the required pulling force decrease? Show your calculation.",
+                    "By what factor did it decrease? Show your calculation.",
+                    "Which way of moving made the box easier to pull? Explain."
+                  ],
+                  "solution": "12 N - 3 N = 9 N; 12 N / 3 N = 4. The force decreased by 9 N, becoming four times smaller. Sliding the box was replaced with rolling on rollers."
+                },
+                {
+                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-quiz",
+                  "label": "Quiz: Friction. What would happen if it disappeared?",
+                  "type": "interactive_quiz",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "What does friction help us do while walking?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Remove all air resistance",
+                          "Change a person’s mass",
+                          "Push off the ground with our soles",
+                          "Make gravity disappear"
+                        ],
+                        "shortText": "Push off the ground with our soles"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "Why do shoe soles have tread?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "To improve grip on a surface",
+                          "To measure temperature",
+                          "To remove every kind of friction",
+                          "To increase a person’s height"
+                        ],
+                        "shortText": "To improve grip on a surface"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "Where is friction useful?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "In unnecessary mechanism heating",
+                          "In braking",
+                          "In unwanted rubbing of parts",
+                          "In bearing wear"
+                        ],
+                        "shortText": "In braking"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "Why use lubricant between moving parts?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "To reduce unwanted friction",
+                          "To increase wear",
+                          "To replace every fastening",
+                          "To cancel gravity"
+                        ],
+                        "shortText": "To reduce unwanted friction"
+                      }
+                    },
+                    {
+                      "id": "q5",
+                      "question": "What usually makes a box easier to move?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Rollers instead of sliding across a table",
+                          "Pressing down harder without need",
+                          "Increasing the load tenfold",
+                          "Damaging the surface"
+                        ],
+                        "shortText": "Rollers instead of sliding across a table"
+                      }
+                    },
+                    {
+                      "id": "q6",
+                      "question": "What matters in a fair comparison of sliding and rolling?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "The same load",
+                          "Different surfaces in every attempt",
+                          "Different boxes of unknown mass",
+                          "Different distances without records"
+                        ],
+                        "shortText": "The same load"
+                      }
+                    },
+                    {
+                      "id": "q7",
+                      "question": "Why repeat trials several times?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "To avoid recording data",
+                          "To hide the first attempt",
+                          "To change all conditions each time",
+                          "To see whether observations repeat"
+                        ],
+                        "shortText": "To see whether observations repeat"
+                      }
+                    },
+                    {
+                      "id": "q8",
+                      "question": "What would happen if friction between shoes and the floor disappeared?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Every object would rise to the ceiling",
+                          "People would become weightless",
+                          "Air would turn into water",
+                          "Pushing off to walk would be difficult"
+                        ],
+                        "shortText": "Pushing off to walk would be difficult"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-connect",
+                  "label": "Match meanings and sentence halves",
+                  "type": "connect",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Match six terms with their meanings, then six sentence beginnings with their endings. Each item on the left has one match on the right. One item on the right is extra.",
+                  "column1Items": [
+                    "Treaded sole",
+                    "Brake pads",
+                    "Lubricant",
+                    "Wheels",
+                    "Wear",
+                    "Force meter",
+                    "Friction arises when…",
+                    "Static friction holds a box when…",
+                    "Sliding friction acts when…",
+                    "Rolling friction occurs when…",
+                    "Lubricant is applied to moving parts…",
+                    "A person can push off while walking…"
+                  ],
+                  "column2Items": [
+                    "Improves grip between footwear and a surface",
+                    "Use friction to slow motion",
+                    "Reduces friction between parts",
+                    "Replace sliding with rolling",
+                    "Gradual rubbing away of surfaces",
+                    "Measures force",
+                    "…the surfaces of objects touch.",
+                    "…it is pushed but does not yet slide.",
+                    "…sled runners slide over snow.",
+                    "…trolley wheels roll along the floor.",
+                    "…to reduce unwanted friction between them.",
+                    "…because friction gives the shoe grip on the ground.",
+                    "Measures the number of clouds on a map"
+                  ],
+                  "display": "horizontal",
+                  "solution": "Treaded sole Improves grip between footwear and a surface\nBrake pads Use friction to slow motion\nLubricant Reduces friction between parts\nWheels Replace sliding with rolling\nWear Gradual rubbing away of surfaces\nForce meter Measures force\nFriction arises when… …the surfaces of objects touch.\nStatic friction holds a box when… …it is pushed but does not yet slide.\nSliding friction acts when… …sled runners slide over snow.\nRolling friction occurs when… …trolley wheels roll along the floor.\nLubricant is applied to moving parts… …to reduce unwanted friction between them.\nA person can push off while walking… …because friction gives the shoe grip on the ground."
+                },
+                {
+                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-table",
+                  "label": "Fill 12 cells: controlling friction",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "columns": [
+                    "Situation",
+                    "Desired change",
+                    "Method or explanation"
+                  ],
+                  "rows": [
+                    "Shoes slip on a wet path",
+                    "A bicycle chain moves stiffly",
+                    "A wheel needs to stop",
+                    "A box is hard to pull",
+                    "A pencil leaves marks on paper",
+                    "Parts wear down during operation"
+                  ],
+                  "dataToFill": [
+                    "Increase grip",
+                    "Choose suitable treaded soles",
+                    "Reduce friction between parts",
+                    "Use suitable lubricant with an adult",
+                    "Use braking friction",
+                    "Apply correctly working brake pads",
+                    "Replace sliding with rolling",
+                    "Put the box on a trolley",
+                    "Keep the useful interaction",
+                    "Friction removes graphite particles",
+                    "Reduce wear",
+                    "Check the mechanism’s condition and maintenance"
+                  ]
+                },
+                {
+                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-homework",
+                  "label": "Homework",
+                  "type": "homework",
+                  "text": "Homework: give everyday examples where friction helps or hinders."
+                },
+                {
+                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-diagram",
+                  "pdfImageHeight": 400,
+                  "label": "Three types of friction: explore the diagram",
+                  "type": "diagram",
+                  "formats": [
+                    "story",
+                    "competition"
+                  ],
+                  "imageExt": "en.png",
+                  "text": "Explore the diagram of static, sliding and rolling friction. Notice what happens where the surfaces touch. Classify the following situations and explain your choices.",
+                  "imageAlt": "Diagram: static friction — a box is pushed but does not slide; sliding friction — a sled slides over snow; rolling friction — a wheel rolls along a path.",
+                  "questions": [
+                    "You push a wardrobe gently, but it stays in place. Which type of friction prevents sliding from starting?",
+                    "A sled slides over snow and a suitcase travels on wheels. Name the type of friction in each situation.",
+                    "Give your own example of each type of friction. Why do wheels often make a load easier to move?"
+                  ],
+                  "solution": "Wardrobe: static friction with the floor. Sled: sliding friction between runners and snow. Suitcase: rolling friction at the wheels. Static means no relative sliding at the contact, not necessarily that the whole object is motionless. In many everyday situations, rolling resistance is lower than sliding resistance."
+                },
+                {
+                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-rebus",
+                  "pdfImageHeight": 400,
+                  "label": "Rebuses: decode words about friction",
+                  "type": "rebus",
+                  "formats": [
+                    "quiz",
+                    "competition"
+                  ],
+                  "imageExt": "en.png",
+                  "text": "Solve the three picture rebuses. The label below each picture gives its word. A minus sign means remove the specified letters; a plus sign means join the remaining parts in order. Write all three answers.",
+                  "imageAlt": "Three rebuses: 1) FROG - OG + ICE - E + T + LION - L. 2) SLIDE - E + RING - R. 3) ROLL + RING - R.",
+                  "questions": [
+                    "Which answer names the interaction involved in both walking and writing with a pencil?",
+                    "Which two ways of moving are hidden in the other rebuses? Give one example of each."
+                  ],
+                  "solution": "1. FROG - OG = FR; ICE - E = IC; LION - L = ION; FR + IC + T + ION = FRICTION. 2. SLIDE - E = SLID; RING - R = ING; SLID + ING = SLIDING. 3. ROLL + (RING - R) = ROLLING. Examples: a sled slides; a ball rolls."
+                },
+                {
+                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-fill-words",
+                  "label": "Fill in the missing words",
+                  "type": "table",
+                  "formats": [
+                    "story",
+                    "competition"
+                  ],
+                  "text": "Fill in each gap using a word from the list. Use each word once; all words are in the required form.",
+                  "columns": [
+                    "Sentence",
+                    "Missing word"
+                  ],
+                  "rows": [
+                    "The interaction that helps a pencil leave a mark on paper is called ____________.",
+                    "A pushed box that does not slide is held by ____________ friction.",
+                    "Sled runners moving over snow experience ____________ friction.",
+                    "A wheel moving along a path experiences ____________ friction.",
+                    "Force is measured with a ____________.",
+                    "Force measurements are expressed in ____________.",
+                    "Unwanted friction between parts can be reduced using ____________."
+                  ],
+                  "dataToFill": [
+                    "friction",
+                    "static",
+                    "sliding",
+                    "rolling",
+                    "dynamometer",
+                    "newtons",
+                    "lubricant"
+                  ],
+                  "solution": "1. friction; 2. static; 3. sliding; 4. rolling; 5. dynamometer; 6. newtons; 7. lubricant"
+                },
+                {
+                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-crossword",
+                  "label": "Friction lesson crossword",
+                  "type": "diagram",
+                  "formats": [
+                    "quiz",
+                    "competition"
+                  ],
+                  "imageExt": "en.png",
+                  "pdfImageHeight": 230,
+                  "text": "Write one capital letter in each white cell. A number marks the start of a word. Letters at crossings must match. Do not fill grey cells. Zoom in if needed.",
+                  "questions": [
+                    "Down 1. The type of friction that prevents a pushed box from starting to slide. (6 letters).",
+                    "Down 2. The unit of force. (6 letters).",
+                    "Across 3. An instrument used to measure force. (11 letters).",
+                    "Down 4. The type of friction when a wheel rolls along a path. (7 letters).",
+                    "Across 5. A substance applied between moving parts to reduce unwanted friction. (9 letters).",
+                    "Across 6. The interaction between surfaces that helps a pencil leave a mark on paper. (8 letters).",
+                    "Across 7. The type of friction when a sled slides over snow. (7 letters)."
+                  ],
+                  "imageAlt": "Friction lesson crossword 8 × 13. Down 1. The type of friction that prevents a pushed box from starting to slide. (6 letters). Down 2. The unit of force. (6 letters). Across 3. An instrument used to measure force. (11 letters). Down 4. The type of friction when a wheel rolls along a path. (7 letters). Across 5. A substance applied between moving parts to reduce unwanted friction. (9 letters). Across 6. The interaction between surfaces that helps a pencil leave a mark on paper. (8 letters). Across 7. The type of friction when a sled slides over snow. (7 letters).",
+                  "crosswordEntries": [
+                    {
+                      "number": 1,
+                      "word": "STATIC",
+                      "row": 0,
+                      "column": 8,
+                      "dr": 1,
+                      "dc": 0
+                    },
+                    {
+                      "number": 2,
+                      "word": "NEWTON",
+                      "row": 0,
+                      "column": 12,
+                      "dr": 1,
+                      "dc": 0
+                    },
+                    {
+                      "number": 3,
+                      "word": "DYNAMOMETER",
+                      "row": 1,
+                      "column": 0,
+                      "dr": 0,
+                      "dc": 1
+                    },
+                    {
+                      "number": 4,
+                      "word": "ROLLING",
+                      "row": 1,
+                      "column": 10,
+                      "dr": 1,
+                      "dc": 0
+                    },
+                    {
+                      "number": 5,
+                      "word": "LUBRICANT",
+                      "row": 3,
+                      "column": 0,
+                      "dr": 0,
+                      "dc": 1
+                    },
+                    {
+                      "number": 6,
+                      "word": "FRICTION",
+                      "row": 5,
+                      "column": 5,
+                      "dr": 0,
+                      "dc": 1
+                    },
+                    {
+                      "number": 7,
+                      "word": "SLIDING",
+                      "row": 7,
+                      "column": 4,
+                      "dr": 0,
+                      "dc": 1
+                    }
+                  ],
+                  "crosswordSize": [
+                    8,
+                    13
+                  ],
+                  "solution": "↓ 1: STATIC; ↓ 2: NEWTON; → 3: DYNAMOMETER; ↓ 4: ROLLING; → 5: LUBRICANT; → 6: FRICTION; → 7: SLIDING"
+                }
+              ],
+              "number": 12,
+              "planWeek": 12,
+              "semester": 1
+            },
+            {
+              "id": "lesson-13-prosti-mashyny-ta-mekhanizmy",
+              "title": "Lesson 13. Simple machines and mechanisms",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "quiz",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-1",
+                  "label": "Read and explain: six simple machines",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Simple machines are devices that change the size or direction of an applied force. They help us lift, move, split or fasten objects. There are six basic simple machines.\n\n1. A lever is a rigid object that turns around a pivot. Examples include a seesaw and a bottle opener. Applying force farther from the pivot than the load lets us lift the load with less force. The point where we apply force travels farther in return.\n\n2. An inclined plane is a sloping surface used to raise or lower a load. Examples include ramps and gangways. For the same height, a longer, gentler ramp requires less force for steady lifting if friction is ignored, but the load travels farther.\n\n3. A pulley is a grooved wheel with a rope running over it. A fixed pulley stays attached to a support: pulling the rope down raises the load. It changes the force direction but does not reduce its size in an ideal model. A movable pulley travels with the load; when two parallel rope sections support it, the ideal pulling force is halved, but twice as much rope must be pulled.\n\n4. A wedge has a sharp edge and sloping faces. Pushing it into a material makes its faces push the material apart. Examples include an axe blade and a chisel. A wedge moves into the material; an inclined plane usually stays still while a load moves along it.\n\n5. A screw has a thread shaped like an inclined plane wrapped around a cylinder. Turning it relative to a matching thread or the surrounding material produces movement along its length. Examples include a bolt with a nut and the screw in a vice. Each turn moves the screw a short distance, so many turns can produce a large squeezing force.\n\n6. A wheel and axle consists of a large wheel rigidly joined to a thinner axle so they turn together. Examples include a round door knob and a well windlass. When we turn the large wheel, its rim travels farther than the axle surface, giving a gain in force at the axle.\n\nSimple machines do not create energy. In an ideal model, a gain in force requires a longer input distance. In real devices, friction also turns some energy into heat. Compound machines combine simple machines: scissors, for example, have levers and wedge-shaped blades.",
+                  "questions": [
+                    "List all six simple machines and give one example of your own for each.",
+                    "What do an inclined plane, a wedge and a screw have in common? How do they differ?",
+                    "Why do fixed and movable pulleys not always give the same gain in force?",
+                    "Use a ramp to explain why a gain in force comes with a longer distance."
+                  ]
+                },
+                {
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-2",
+                  "label": "Investigate a lever",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Investigate how distance from a pivot affects a lever’s balance. You need a ruler, a stable low support and three identical light erasers.\n1. Put the support under the centre of the ruler and check that the empty ruler balances.\n2. Place one eraser 5 cm from the pivot on each side. Record what happens.\n3. Put two erasers 5 cm from the pivot on one side. Predict where one eraser should go on the other side to balance them. Test your prediction: try 5 cm, then 10 cm.\n4. Draw both arrangements and label the pivot, loads and distances. Complete the conclusion: “To balance a larger load with less force, we need to…”.\nFor forces at right angles to the ruler, the lever arm is the distance from the pivot to where the force acts. In a simplified model, balance occurs when force multiplied by lever arm is equal on both sides. Work on a table without sharp supports or heavy loads.",
+                  "questions": [
+                    "What is the lever arm in this model?",
+                    "Why can one eraser farther from the pivot balance two closer ones?",
+                    "What errors might the ruler’s own weight cause?"
+                  ],
+                  "solution": "Identical erasers balance at equal distances. Two erasers at 5 cm can be balanced by one at 10 cm: 2 × 5 = 1 × 10. This approximation assumes the empty ruler was balanced; inaccurate positioning of the support and loads affects the result."
+                },
+                {
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-quiz",
+                  "label": "Quiz: Simple machines and mechanisms",
+                  "type": "interactive_quiz",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "What does a lever turn around?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "A pivot",
+                          "A light source",
+                          "Any label",
+                          "A random cloud"
+                        ],
+                        "shortText": "A pivot"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "What does an inclined plane allow?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Completely cancelling gravity",
+                          "Lifting with no work in every case",
+                          "Lifting with less force along a longer path",
+                          "Lifting without any movement"
+                        ],
+                        "shortText": "Lifting with less force along a longer path"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "What does one fixed pulley do in an ideal model?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Changes the direction of the applied force",
+                          "Increases the load’s mass",
+                          "Always halves the force",
+                          "Destroys the load’s weight"
+                        ],
+                        "shortText": "Changes the direction of the applied force"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "Which mechanism has a thread?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "A stationary table",
+                          "A screw",
+                          "A smooth ball",
+                          "A sheet of paper"
+                        ],
+                        "shortText": "A screw"
+                      }
+                    },
+                    {
+                      "id": "q5",
+                      "question": "Which simple machine separates material?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "A wedge",
+                          "A thermometer",
+                          "A solar panel",
+                          "A telescope"
+                        ],
+                        "shortText": "A wedge"
+                      }
+                    },
+                    {
+                      "id": "q6",
+                      "question": "What can balance two identical erasers on a 5 cm lever arm?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "One identical eraser on a 2 cm lever arm",
+                          "One identical eraser on a 10 cm lever arm",
+                          "One identical eraser right on the pivot",
+                          "No load at any distance"
+                        ],
+                        "shortText": "One identical eraser on a 10 cm lever arm"
+                      }
+                    },
+                    {
+                      "id": "q7",
+                      "question": "For a force applied at right angles to the ruler, what is the lever arm?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "The distance from the pivot to where the force acts",
+                          "The support’s mass",
+                          "The load’s colour",
+                          "The full length of the classroom"
+                        ],
+                        "shortText": "The distance from the pivot to where the force acts"
+                      }
+                    },
+                    {
+                      "id": "q8",
+                      "question": "Which statement about simple machines is correct?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Every machine creates energy from nothing",
+                          "A gain in force comes with a change in distance",
+                          "Friction is always completely absent",
+                          "All machines need an engine"
+                        ],
+                        "shortText": "A gain in force comes with a change in distance"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-connect",
+                  "label": "Match the values: 6 pairs and one extra option",
+                  "type": "connect",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
+                  "column1Items": [
+                    "Lever",
+                    "Inclined plane",
+                    "Fixed pulley",
+                    "Wedge",
+                    "Screw",
+                    "Wheel and axle"
+                  ],
+                  "column2Items": [
+                    "Turns around a pivot",
+                    "Lifts a load along a sloping surface",
+                    "Changes the direction of a rope’s pull",
+                    "Separates material with a pointed part",
+                    "Uses a thread to produce forward movement",
+                    "Transfers rotation between parts of different radii",
+                    "An optical instrument for observing stars"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-table",
+                  "label": "Fill 12 cells: simple machines in everyday life",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "columns": [
+                    "Example",
+                    "Machine",
+                    "Useful action"
+                  ],
+                  "rows": [
+                    "Seesaw",
+                    "Ramp",
+                    "Flagpole pulley",
+                    "Splitting wedge",
+                    "Threaded fastener",
+                    "Round handle with a central shaft"
+                  ],
+                  "dataToFill": [
+                    "Lever",
+                    "Turning a board around a pivot",
+                    "Inclined plane",
+                    "Raising a trolley along a longer path",
+                    "Fixed pulley",
+                    "Raising a flag by pulling downwards",
+                    "Wedge",
+                    "Separating wood",
+                    "Screw",
+                    "Drawing parts together while turning",
+                    "Wheel and axle",
+                    "Conveniently turning the shaft"
+                  ]
+                },
+                {
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-homework",
+                  "label": "Homework",
+                  "type": "homework",
+                  "text": "Homework: draw a crane and label the mechanisms it uses."
+                },
+                {
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-observe",
+                  "label": "Explore the picture: identify every machine",
+                  "type": "text",
+                  "formats": [
+                    "story",
+                    "competition"
+                  ],
+                  "text": "The picture shows six simple machines. Key: 1 — lever; 2 — inclined plane; 3 — fixed pulley; 4 — wedge; 5 — screw; 6 — wheel and axle. Cover the key first and try to identify the machines yourself. Then check your answers. Red arrows show the direction of force or movement. For each machine, record what a person moves, what moves in response and where the device is used.",
+                  "imageExt": "png",
+                  "imageAlt": "Six simple machines in two rows: 1 — a lever with a pivot between the load and the applied effort; 2 — a crate on an inclined plane; 3 — a fixed pulley attached above, with a load on the left rope end and a free rope end on the right; 4 — a wedge splitting wood; 5 — a threaded screw in a wooden block; 6 — a large wheel rigidly joined to a thinner axle with a rope and load wound around it.",
+                  "questions": [
+                    "In panel 1, find the pivot, load and point where force is applied. Which lever arm is longer?",
+                    "In panel 3, which way should you pull the free rope end to raise the load?",
+                    "Compare panels 2 and 4: where does the load move along a surface, and where does the wedge itself move?",
+                    "Find the rotating parts in panels 5 and 6. How does rotation help perform a useful action?"
+                  ],
+                  "solution": "1: the triangular support is the pivot, the load is on the left and effort is applied on the right; the right arm is longer. 3: pull the free end down to raise the load. 2: the crate moves along the fixed plane; 4: the wedge moves down and splits the wood. 5: turning the screw moves it along its length; 6: the wheel and axle turn together, winding or unwinding the rope."
+                },
+                {
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-ramp",
+                  "label": "Investigation: which ramp is easier?",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "You need two stiff cardboard strips of the same width and surface material but different lengths, a stable low support and a toy trolley. Secure the strips so both reach the same height. Predict which ramp will make lifting the trolley easier. Move it slowly and steadily up each ramp; repeat three times without changing the load. Compare how it feels and how far the trolley travels. If a force meter is available, measure the pull along each ramp. Without one, describe your conclusion about force as a qualitative observation. Keep hold of the trolley and use only light objects on a table.",
+                  "questions": [
+                    "What do we change, and what do we keep the same to make this a fair comparison?",
+                    "Which ramp is gentler? How do the travel distances differ?",
+                    "Did your prediction match the observations? Write a conclusion and explain how friction could affect the result."
+                  ],
+                  "solution": "Change the ramp length and slope; keep the height, trolley, load, surface material and approximate speed the same. The longer ramp is gentler; without friction, it requires less force but a longer travel distance. Friction and uneven surfaces also affect real results, so repeat the investigation."
+                },
+                {
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-correct",
+                  "label": "Find the mistake and explain",
+                  "type": "text",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Work in pairs. Decide which statements are true. Rewrite each false statement to make it correct. Support every answer with an example or sketch. Award 1 point for each correct decision and 1 more for its explanation, up to 12 points.",
+                  "questions": [
+                    "One fixed pulley always halves the required force.",
+                    "A lever can turn around a pivot.",
+                    "A longer ramp reaching the same height shortens the load’s path.",
+                    "A screw thread can be imagined as an inclined plane wrapped around a cylinder.",
+                    "Scissors combine levers and wedges.",
+                    "Simple machines create extra energy at no cost."
+                  ],
+                  "solution": "1 — false: a fixed pulley changes the force direction and gives no gain in force in an ideal model. 2 — true. 3 — false: a longer ramp increases travel distance; without friction it requires less force. 4 — true. 5 — true: the moving parts act as levers and the blades as wedges. 6 — false: machines do not create energy; a gain in force requires a longer input distance, while friction causes losses of mechanical energy."
+                },
+                {
+                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-design",
+                  "label": "Engineering challenge: deliver a load to a platform",
+                  "type": "text",
+                  "formats": [
+                    "story",
+                    "competition"
+                  ],
+                  "text": "Imagine moving a small box from a table onto a low platform. In a team, propose two different ways using simple machines, for example an inclined plane or a pulley. Draw both designs: label the machines, supports, load and movement arrows. Compare the space each needs, where a person applies force and how far the load moves. Choose one design and explain your choice. If materials are available, test it with a model made from cardboard, string and a light empty box; make sure the supports are stable. Present your solution to the class in one minute.",
+                  "questions": [
+                    "What problem does each machine in your device solve?",
+                    "What changes if there is too little space for a long ramp?",
+                    "Does your design reduce the required force or only change the pulling direction? Explain.",
+                    "What would you change after testing the model, and why?"
+                  ],
+                  "solution": "Possible solutions: a gentle ramp requires less force over a longer distance and takes up more space; a fixed pulley above the platform allows a convenient downward pull but gives no ideal gain in force. Assess the suitability of the machines, clarity of the sketch, stability of the model and reasons for the choice; other workable solutions are welcome."
+                }
+              ],
+              "number": 13,
+              "planWeek": 13,
+              "semester": 1
+            },
+            {
+              "id": "lesson-14-kryla-chomu-vony-litayut",
+              "title": "Lesson 14. Wings: building a model",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "quiz",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-1",
+                  "label": "How a wing interacts with air",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "As a wing moves relative to air, the airflow around it changes: air is deflected and pressure above and below the wing may differ. This interaction produces lift. Lift depends on wing shape, area, airflow speed and angle of attack. The chord is an imaginary straight line from the front to the back of a wing section; the angle between it and the airflow is the angle of attack. Air particles do not have to meet again at the same time behind the wing. Draw a wing from the side, label airflow and lift, and explain the role of air in your own words.",
+                  "questions": [
+                    "Why does an aircraft wing need airflow?",
+                    "Which two wing characteristics can affect flight?",
+                    "Why will an unsupported paper glider not remain motionless in the air?"
+                  ]
+                },
+                {
+                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-2",
+                  "label": "A paper wing: observe and explain",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Hold a strip of paper by a short edge in front of you and gently blow over its upper surface, directing the airflow away from your face. Record how the free end moves. This is a simplified observation of paper interacting with airflow; it does not reproduce every condition of aircraft flight. Next compare a paper wing with a bird’s wing: describe their shared function and two differences. Do not draw conclusions about all flight from one experiment.",
+                  "questions": [
+                    "What did you actually observe in the experiment?",
+                    "Which conditions might have affected the strip’s movement?",
+                    "Why should observations and explanations be recorded separately?"
+                  ]
+                },
+                {
+                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-quiz",
+                  "label": "Quiz: Wings. Why do they fly?",
+                  "type": "interactive_quiz",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "When can a wing produce lift in flight?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Only because of writing on its surface",
+                          "Only because of its colour",
+                          "When it interacts with airflow",
+                          "When air is completely absent"
+                        ],
+                        "shortText": "When it interacts with airflow"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "What can affect lift?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "The designer’s name by itself",
+                          "The team’s name",
+                          "The observer’s notebook colour",
+                          "Airflow speed relative to the wing"
+                        ],
+                        "shortText": "Airflow speed relative to the wing"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "Which way does lift act in a simple model of horizontal flight?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Always towards the tail",
+                          "Upwards",
+                          "Only forwards",
+                          "Only downwards"
+                        ],
+                        "shortText": "Upwards"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "What is angle of attack in the introductory model?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "The angle between a desk and the floor",
+                          "The number of notebook folds",
+                          "The distance to the Sun",
+                          "The angle between airflow direction and the wing’s chord"
+                        ],
+                        "shortText": "The angle between airflow direction and the wing’s chord"
+                      }
+                    },
+                    {
+                      "id": "q5",
+                      "question": "Which statement correctly describes a wing’s effect on air?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "A wing completely destroys air",
+                          "A wing does not interact with airflow",
+                          "A wing can deflect airflow",
+                          "A wing changes Earth’s mass"
+                        ],
+                        "shortText": "A wing can deflect airflow"
+                      }
+                    },
+                    {
+                      "id": "q6",
+                      "question": "Which conclusion about the paper strip is cautious?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Airflow affected its position in this experiment",
+                          "Gravity disappeared in the room",
+                          "Paper became permanently weightless",
+                          "One experiment explained every kind of flight"
+                        ],
+                        "shortText": "Airflow affected its position in this experiment"
+                      }
+                    },
+                    {
+                      "id": "q7",
+                      "question": "What do a bird’s wing and an aircraft wing share?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "The same engine",
+                          "The same material",
+                          "Both must have feathers",
+                          "Interaction with air to produce lift"
+                        ],
+                        "shortText": "Interaction with air to produce lift"
+                      }
+                    },
+                    {
+                      "id": "q8",
+                      "question": "What should you change in one comparative experiment?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Only the investigator’s name",
+                          "One chosen factor",
+                          "Every condition at once",
+                          "The recorded result after measuring"
+                        ],
+                        "shortText": "One chosen factor"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-connect",
+                  "label": "Match the values: 6 pairs and one extra option",
+                  "type": "connect",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
+                  "column1Items": [
+                    "Wing profile",
+                    "Wing area",
+                    "Airflow speed",
+                    "Angle of attack",
+                    "Lift",
+                    "Drag"
+                  ],
+                  "column2Items": [
+                    "The shape of a wing’s cross-section",
+                    "The size of the surface interacting with airflow",
+                    "The speed of air relative to the wing",
+                    "The angle between the wing’s chord and airflow",
+                    "The force component perpendicular to airflow",
+                    "The force component opposing motion through air",
+                    "The number of pages in a textbook"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-table",
+                  "label": "Fill 12 cells: investigating a wing",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "columns": [
+                    "Concept or action",
+                    "What to describe",
+                    "How to show or check it"
+                  ],
+                  "rows": [
+                    "Profile",
+                    "Area",
+                    "Angle of attack",
+                    "Airflow",
+                    "Lifting action",
+                    "Drag"
+                  ],
+                  "dataToFill": [
+                    "The wing’s cross-sectional shape",
+                    "Draw a side view",
+                    "The size of the wing surface",
+                    "Compare wings on a grid",
+                    "The chord’s tilt relative to airflow",
+                    "Mark the angle between two lines",
+                    "Air movement direction relative to the wing",
+                    "Draw arrows near the profile",
+                    "Support provided by airflow",
+                    "Mark an upward arrow in the model",
+                    "Resistance to forward movement",
+                    "Mark an arrow against the motion"
+                  ]
+                },
+                {
+                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-homework",
+                  "label": "Homework",
+                  "type": "homework",
+                  "text": "Homework: solve logic problems (a) and (b) in the workbook."
+                },
+                {
+                  "id": "lesson-14-kryla-chomu-vony-litayut-placeholder-7",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-14-kryla-chomu-vony-litayut-placeholder-8",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-14-kryla-chomu-vony-litayut-placeholder-9",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-14-kryla-chomu-vony-litayut-placeholder-10",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                }
+              ],
+              "number": 14,
+              "planWeek": 14,
+              "semester": 1
+            },
+            {
+              "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya",
+              "title": "Lesson 15. Wings: testing and presentation",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "quiz",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-1",
+                  "label": "Build two gliders",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Make two paper gliders from identical sheets. Keep wider wings on the first and narrower wings on the second; make all other features as similar as possible. This is an engineering comparison: if mass or nose shape also changes along with wing width, record that limitation. Before launching, predict which model will fly farther. Agree on a clear launch area, aim away from people and carry out tests with your teacher’s permission.",
+                  "questions": [
+                    "Which parameter do you plan to compare?",
+                    "Which conditions should remain the same?",
+                    "What result might fail to support your prediction?"
+                  ]
+                },
+                {
+                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-2",
+                  "label": "Measure, compare and improve",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Launch each model three times from the same mark, at the same height and with as similar a hand movement as possible. Measure from the starting line to the first point of floor contact. Practice results are: model A — 3, 4 and 5 m; model B — 4, 4 and 4 m. Find each total and mean by dividing the total by three. Also compare the range between the greatest and smallest distances. Suggest one improvement and a plan for testing it.",
+                  "questions": [
+                    "What is the mean distance for each model?",
+                    "Which model has a smaller range in these data?",
+                    "Why are three trials more informative than choosing only the longest flight?"
+                  ]
+                },
+                {
+                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-quiz",
+                  "label": "Quiz: Wings. Why do they fly? Continued",
+                  "type": "interactive_quiz",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "What should you formulate before testing?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Only a classmate’s mark",
+                          "A prediction of the result",
+                          "A new school name",
+                          "A final conclusion without data"
+                        ],
+                        "shortText": "A prediction of the result"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "Which sheets suit a fair comparison of two models?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Sheets of the same material and size",
+                          "Any sheets without describing differences",
+                          "One cardboard sheet and one tissue",
+                          "Random sheets with different mass and shape"
+                        ],
+                        "shortText": "Sheets of the same material and size"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "Where should you aim a paper glider?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "At a classmate’s face",
+                          "At a window",
+                          "Into a clear area away from people",
+                          "At fragile equipment"
+                        ],
+                        "shortText": "Into a clear area away from people"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "Which distance is measured under this lesson’s rule?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "To where someone later pushes the model",
+                          "From the starting line to the first floor contact",
+                          "The total length of all folds",
+                          "The ceiling height"
+                        ],
+                        "shortText": "From the starting line to the first floor contact"
+                      }
+                    },
+                    {
+                      "id": "q5",
+                      "question": "What is the mean of 3, 4 and 5 m?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "3 m",
+                          "12 m",
+                          "5 m",
+                          "4 m"
+                        ],
+                        "shortText": "4 m"
+                      }
+                    },
+                    {
+                      "id": "q6",
+                      "question": "What is the range of 4, 4 and 4 m?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "8 m",
+                          "0 m",
+                          "12 m",
+                          "4 m"
+                        ],
+                        "shortText": "0 m"
+                      }
+                    },
+                    {
+                      "id": "q7",
+                      "question": "Why avoid changing several parameters at once?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "It prevents counting trials",
+                          "Gravity always disappears",
+                          "The model then cannot fly",
+                          "It becomes harder to identify the cause of a changed result"
+                        ],
+                        "shortText": "It becomes harder to identify the cause of a changed result"
+                      }
+                    },
+                    {
+                      "id": "q8",
+                      "question": "What should you do if your prediction is not supported?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Change the measured numbers",
+                          "Record the data and refine the explanation",
+                          "Declare the experiment useless",
+                          "Delete unsuccessful attempts"
+                        ],
+                        "shortText": "Record the data and refine the explanation"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-connect",
+                  "label": "Match the values: 6 pairs and one extra option",
+                  "type": "connect",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
+                  "column1Items": [
+                    "Prediction",
+                    "Prototype",
+                    "Control of conditions",
+                    "Repeated trial",
+                    "Mean",
+                    "Improvement"
+                  ],
+                  "column2Items": [
+                    "An expected result before testing",
+                    "An initial model used for testing",
+                    "Keeping comparison parameters the same",
+                    "Another launch using the same rule",
+                    "The sum of results divided by their number",
+                    "A justified change after analysing data",
+                    "Changing results arbitrarily to match a desired answer"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-table",
+                  "label": "Fill 12 cells: flight means and ranges",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "columns": [
+                    "Distances from three trials",
+                    "Mean distance",
+                    "Range: maximum minus minimum"
+                  ],
+                  "rows": [
+                    "3 m; 4 m; 5 m",
+                    "4 m; 4 m; 4 m",
+                    "2 m; 3 m; 4 m",
+                    "5 m; 6 m; 7 m",
+                    "2 m; 5 m; 5 m",
+                    "1 m; 4 m; 7 m"
+                  ],
+                  "dataToFill": [
+                    "4 m",
+                    "2 m",
+                    "4 m",
+                    "0 m",
+                    "3 m",
+                    "2 m",
+                    "6 m",
+                    "2 m",
+                    "4 m",
+                    "3 m",
+                    "4 m",
+                    "6 m"
+                  ]
+                },
+                {
+                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-homework",
+                  "label": "Homework",
+                  "type": "homework",
+                  "text": "Homework: revise the topic of physical forces in nature."
+                },
+                {
+                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-placeholder-7",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-placeholder-8",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-placeholder-9",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-placeholder-10",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                }
+              ],
+              "number": 15,
+              "planWeek": 15,
+              "semester": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "module-t2",
-      "title": "Module 2. People and nature. Me in the Universe",
+      "title": "Module 3. People and nature. Me in the Universe",
       "themes": [
         {
           "id": "theme-t2",
@@ -2590,7 +4058,7 @@
           "lessons": [
             {
               "id": "lesson-17-ob-yekty-vsesvitu-optychni-prylady-dlya-",
-              "title": "Lesson 11. Objects in the Universe and the Solar System",
+              "title": "Lesson 16. Objects in the Universe and the Solar System",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -2842,13 +4310,13 @@
                 }
               ],
               "number": 17,
-              "planWeek": 11,
+              "planWeek": 16,
               "semester": 1
             },
             {
               "id": "stem-5-night-sky-optics",
               "number": 41,
-              "title": "Lesson 12. The night sky and optical instruments",
+              "title": "Lesson 17. The night sky and optical instruments",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -2970,12 +4438,12 @@
                   "solution": "План має містити об’єкт, умови та спосіб фіксації; фактичне нічне спостереження не є обов’язковим."
                 }
               ],
-              "planWeek": 12,
-              "semester": 1
+              "planWeek": 17,
+              "semester": 2
             },
             {
               "id": "lesson-18-istoriya-osvoyennya-kosmosu-kosmichni-ap",
-              "title": "Lesson 13. From a balloon to a space station",
+              "title": "Lesson 18. From a balloon to a space station",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -3224,12 +4692,12 @@
                 }
               ],
               "number": 18,
-              "planWeek": 13,
-              "semester": 1
+              "planWeek": 18,
+              "semester": 2
             },
             {
               "id": "lesson-19-nebezpechni-faktory-kosmosu-zakhyst-kosm",
-              "title": "Lesson 14. People in outer space",
+              "title": "Lesson 19. People in outer space",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -3478,12 +4946,12 @@
                 }
               ],
               "number": 19,
-              "planWeek": 14,
-              "semester": 1
+              "planWeek": 19,
+              "semester": 2
             },
             {
               "id": "lesson-20-profesiyi-kosmosu-sohodni-i-v-maybutnomu",
-              "title": "Lesson 15. Space careers, Ukraine in space and project presentations",
+              "title": "Lesson 20. Space careers, Ukraine in space and project presentations",
               "topic": "STEM",
               "formats": [
                 "story",
@@ -3901,1598 +5369,8 @@
                 }
               ],
               "number": 20,
-              "planWeek": 15,
-              "semester": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "module-t3",
-      "title": "Module 3. People and technology. The power of forces",
-      "themes": [
-        {
-          "id": "theme-t3",
-          "color": "#0EA5E9",
-          "lessons": [
-            {
-              "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi",
-              "title": "Lesson 16. Forces in nature and the history of flight",
-              "topic": "STEM",
-              "formats": [
-                "story",
-                "quiz",
-                "competition"
-              ],
-              "exercises": [
-                {
-                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-1",
-                  "label": "From balloons to aeroplanes",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "Balloons, gliders and powered aeroplanes use different technical solutions to rise and move. A balloon is supported by the buoyant force of air; in a hot-air balloon, the gas inside is less dense than the surrounding air. A glider’s wing produces lift while moving relative to air. A powered aeroplane has an engine that provides thrust. Make a short timeline of flight ideas: balloon, glider, aeroplane. For each one, write what supports it in the air and whether an engine is needed for thrust.",
-                  "questions": [
-                    "Why does an ordinary heavy cardboard box not rise like a hot-air balloon?",
-                    "How does a glider differ from a powered aeroplane?",
-                    "What shared problem did inventors of different flying machines try to solve?"
-                  ]
-                },
-                {
-                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-2",
-                  "label": "Four forces during flight",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "An aeroplane in flight experiences gravity downwards, lift from its wings, engine thrust and air resistance. In the simple case of straight, level flight at constant speed, lift balances gravity and thrust balances air resistance. Draw an aeroplane from the side and label four force arrows. Then describe what might change if air resistance increases while thrust stays the same. The arrows model interactions; they are not parts of the aeroplane’s structure.",
-                  "questions": [
-                    "Which forces act in opposite directions in this model?",
-                    "Does constant-speed flight mean no forces are acting?",
-                    "Which forces act on a paper glider without an engine?"
-                  ]
-                },
-                {
-                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-quiz",
-                  "label": "Quiz: The history of flight. Forces in nature and technology",
-                  "type": "interactive_quiz",
-                  "formats": [
-                    "quiz"
-                  ],
-                  "questions": [
-                    {
-                      "id": "q1",
-                      "question": "What supports a balloon in the air?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "The buoyant force of air",
-                          "The basket’s weight alone",
-                          "Only friction with the ground",
-                          "The magnetic force of asphalt"
-                        ],
-                        "shortText": "The buoyant force of air"
-                      }
-                    },
-                    {
-                      "id": "q2",
-                      "question": "How does a glider differ from an ordinary powered aeroplane?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "It only flies in a vacuum",
-                          "It has no wings",
-                          "It can fly without thrust from its own engine",
-                          "Gravity does not act on it"
-                        ],
-                        "shortText": "It can fly without thrust from its own engine"
-                      }
-                    },
-                    {
-                      "id": "q3",
-                      "question": "Which way does gravity act near Earth’s surface?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Towards Earth’s centre",
-                          "Always forwards",
-                          "Always downwind",
-                          "Always along the wing"
-                        ],
-                        "shortText": "Towards Earth’s centre"
-                      }
-                    },
-                    {
-                      "id": "q4",
-                      "question": "Which force opposes an aeroplane’s motion through air?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Air resistance",
-                          "Water buoyancy",
-                          "Engine thrust",
-                          "Lift always acting forwards"
-                        ],
-                        "shortText": "Air resistance"
-                      }
-                    },
-                    {
-                      "id": "q5",
-                      "question": "What creates thrust in this aeroplane model?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "The pilot’s seat itself",
-                          "Only the paint on the body",
-                          "Only the altimeter",
-                          "The engine and its propulsive system"
-                        ],
-                        "shortText": "The engine and its propulsive system"
-                      }
-                    },
-                    {
-                      "id": "q6",
-                      "question": "What balances gravity during straight, level flight at constant speed?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Lift",
-                          "Only forward thrust",
-                          "Only air resistance",
-                          "No force"
-                        ],
-                        "shortText": "Lift"
-                      }
-                    },
-                    {
-                      "id": "q7",
-                      "question": "What do arrows on a force diagram show?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "The directions in which forces act",
-                          "Always the passengers’ routes",
-                          "The shape of windows",
-                          "Only the colour of parts"
-                        ],
-                        "shortText": "The directions in which forces act"
-                      }
-                    },
-                    {
-                      "id": "q8",
-                      "question": "What happens to speed if air resistance becomes greater than thrust?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "It starts to decrease",
-                          "It instantly becomes infinite",
-                          "It always stays unchanged",
-                          "It must increase"
-                        ],
-                        "shortText": "It starts to decrease"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-connect",
-                  "label": "Match the values: 6 pairs and one extra option",
-                  "type": "connect",
-                  "formats": [
-                    "competition"
-                  ],
-                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
-                  "column1Items": [
-                    "Gravity",
-                    "Lift",
-                    "Thrust",
-                    "Air resistance",
-                    "Buoyant force",
-                    "Glider"
-                  ],
-                  "column2Items": [
-                    "Pulls the aircraft towards Earth",
-                    "Supports a wing as air flows around it",
-                    "The driving force from an engine",
-                    "Opposes motion through air",
-                    "Supports a balloon",
-                    "An aircraft that flies without thrust from its own engine",
-                    "A device for storing school books"
-                  ],
-                  "display": "horizontal"
-                },
-                {
-                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-table",
-                  "label": "Fill 12 cells: forces and their effects",
-                  "type": "table",
-                  "formats": [
-                    "competition"
-                  ],
-                  "columns": [
-                    "Example",
-                    "Force or effect",
-                    "What we observe"
-                  ],
-                  "rows": [
-                    "A paper ball released from a hand",
-                    "A hot-air balloon",
-                    "An aircraft wing in an airflow",
-                    "A working propeller",
-                    "A wide parachute",
-                    "Straight, level flight at constant speed"
-                  ],
-                  "dataToFill": [
-                    "Earth’s gravity",
-                    "Falling towards the floor",
-                    "Buoyant action of air",
-                    "Support for the balloon in the atmosphere",
-                    "Lift from the wing",
-                    "The ability to sustain flight",
-                    "Production of thrust",
-                    "A driving effect on the aircraft",
-                    "Air resistance",
-                    "A slower fall",
-                    "Balance of the main forces",
-                    "Constant speed and height"
-                  ]
-                },
-                {
-                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-ex-homework",
-                  "label": "Homework",
-                  "type": "homework",
-                  "text": "Homework: write 8–10 sentences answering “Why do hot-air balloons rise?”."
-                },
-                {
-                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-placeholder-7",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-placeholder-8",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-placeholder-9",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-11-istoriya-povitroplavannya-syly-u-pryrodi-placeholder-10",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                }
-              ],
-              "number": 11,
-              "planWeek": 16,
-              "semester": 1
-            },
-            {
-              "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von",
-              "title": "Friction. What would happen if it disappeared?",
-              "topic": "STEM",
-              "formats": [
-                "story",
-                "quiz",
-                "competition"
-              ],
-              "exercises": [
-                {
-                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-1",
-                  "imageExt": "png",
-                  "imageAlt": "A treaded shoe grips a path; a graphite pencil leaves a mark on paper.",
-                  "label": "Friction helps and hinders",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "Friction arises when surfaces interact and opposes their relative sliding or tendency to slide. Friction between shoes and the floor lets us push off while walking, and brakes slow a wheel. However, friction also causes wear and heating. Find six everyday examples: three where friction is useful and three where it is reduced. Explain the desired result for each. Imagine friction disappearing and describe how walking, writing with a pencil and braking would change.",
-                  "questions": [
-                    "Why is it harder to start moving and stop on smooth ice?",
-                    "Why do shoe soles have tread?",
-                    "Why is lubricant useful for some parts but undesirable on braking surfaces?"
-                  ]
-                },
-                {
-                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-2",
-                  "imageExt": "png",
-                  "imageAlt": "The same box is pulled across a tabletop directly and on round pencil rollers.",
-                  "label": "Compare sliding and rolling",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "Place a light box on a table and pull it gently. Then place several identical round pencils underneath as rollers and repeat the movement. Do not use heavy objects or put your hands in front of the table edge. Compare the effort and describe what you notice: in many everyday situations, replacing sliding with rolling makes movement easier. For a fair comparison, keep the box, load, surface and distance the same. Repeat each version three times and do not treat guesses as measurements.",
-                  "questions": [
-                    "Which condition are you changing?",
-                    "Which conditions must stay the same?",
-                    "Can you claim an exact numerical force without an instrument?"
-                  ]
-                },
-                {
-                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-quiz",
-                  "label": "Quiz: Friction. What would happen if it disappeared?",
-                  "type": "interactive_quiz",
-                  "formats": [
-                    "quiz"
-                  ],
-                  "questions": [
-                    {
-                      "id": "q1",
-                      "question": "What does friction help us do while walking?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Remove all air resistance",
-                          "Change a person’s mass",
-                          "Push off the ground with our soles",
-                          "Make gravity disappear"
-                        ],
-                        "shortText": "Push off the ground with our soles"
-                      }
-                    },
-                    {
-                      "id": "q2",
-                      "question": "Why do shoe soles have tread?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "To improve grip on a surface",
-                          "To measure temperature",
-                          "To remove every kind of friction",
-                          "To increase a person’s height"
-                        ],
-                        "shortText": "To improve grip on a surface"
-                      }
-                    },
-                    {
-                      "id": "q3",
-                      "question": "Where is friction useful?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "In unnecessary mechanism heating",
-                          "In braking",
-                          "In unwanted rubbing of parts",
-                          "In bearing wear"
-                        ],
-                        "shortText": "In braking"
-                      }
-                    },
-                    {
-                      "id": "q4",
-                      "question": "Why use lubricant between moving parts?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "To reduce unwanted friction",
-                          "To increase wear",
-                          "To replace every fastening",
-                          "To cancel gravity"
-                        ],
-                        "shortText": "To reduce unwanted friction"
-                      }
-                    },
-                    {
-                      "id": "q5",
-                      "question": "What usually makes a box easier to move?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Rollers instead of sliding across a table",
-                          "Pressing down harder without need",
-                          "Increasing the load tenfold",
-                          "Damaging the surface"
-                        ],
-                        "shortText": "Rollers instead of sliding across a table"
-                      }
-                    },
-                    {
-                      "id": "q6",
-                      "question": "What matters in a fair comparison of sliding and rolling?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "The same load",
-                          "Different surfaces in every attempt",
-                          "Different boxes of unknown mass",
-                          "Different distances without records"
-                        ],
-                        "shortText": "The same load"
-                      }
-                    },
-                    {
-                      "id": "q7",
-                      "question": "Why repeat trials several times?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "To avoid recording data",
-                          "To hide the first attempt",
-                          "To change all conditions each time",
-                          "To see whether observations repeat"
-                        ],
-                        "shortText": "To see whether observations repeat"
-                      }
-                    },
-                    {
-                      "id": "q8",
-                      "question": "What would happen if friction between shoes and the floor disappeared?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Every object would rise to the ceiling",
-                          "People would become weightless",
-                          "Air would turn into water",
-                          "Pushing off to walk would be difficult"
-                        ],
-                        "shortText": "Pushing off to walk would be difficult"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-connect",
-                  "label": "Match the values: 6 pairs and one extra option",
-                  "type": "connect",
-                  "formats": [
-                    "competition"
-                  ],
-                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
-                  "column1Items": [
-                    "Treaded sole",
-                    "Brake pads",
-                    "Lubricant",
-                    "Wheels",
-                    "Wear",
-                    "Force meter"
-                  ],
-                  "column2Items": [
-                    "Improves grip between footwear and a surface",
-                    "Use friction to slow motion",
-                    "Reduces friction between parts",
-                    "Replace sliding with rolling",
-                    "Gradual rubbing away of surfaces",
-                    "Measures force",
-                    "Measures the number of clouds on a map"
-                  ],
-                  "display": "horizontal"
-                },
-                {
-                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-table",
-                  "label": "Fill 12 cells: controlling friction",
-                  "type": "table",
-                  "formats": [
-                    "competition"
-                  ],
-                  "columns": [
-                    "Situation",
-                    "Desired change",
-                    "Method or explanation"
-                  ],
-                  "rows": [
-                    "Shoes slip on a wet path",
-                    "A bicycle chain moves stiffly",
-                    "A wheel needs to stop",
-                    "A box is hard to pull",
-                    "A pencil leaves marks on paper",
-                    "Parts wear down during operation"
-                  ],
-                  "dataToFill": [
-                    "Increase grip",
-                    "Choose suitable treaded soles",
-                    "Reduce friction between parts",
-                    "Use suitable lubricant with an adult",
-                    "Use braking friction",
-                    "Apply correctly working brake pads",
-                    "Replace sliding with rolling",
-                    "Put the box on a trolley",
-                    "Keep the useful interaction",
-                    "Friction removes graphite particles",
-                    "Reduce wear",
-                    "Check the mechanism’s condition and maintenance"
-                  ]
-                },
-                {
-                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-homework",
-                  "label": "Homework",
-                  "type": "homework",
-                  "text": "Homework: give everyday examples where friction helps or hinders."
-                },
-                {
-                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-diagram",
-                  "pdfImageHeight": 400,
-                  "label": "Three types of friction: explore the diagram",
-                  "type": "diagram",
-                  "formats": [
-                    "story",
-                    "competition"
-                  ],
-                  "imageExt": "en.png",
-                  "text": "Explore the diagram of static, sliding and rolling friction. Notice what happens where the surfaces touch. Classify the following situations and explain your choices.",
-                  "imageAlt": "Diagram: static friction — a box is pushed but does not slide; sliding friction — a sled slides over snow; rolling friction — a wheel rolls along a path.",
-                  "questions": [
-                    "You push a wardrobe gently, but it stays in place. Which type of friction prevents sliding from starting?",
-                    "A sled slides over snow and a suitcase travels on wheels. Name the type of friction in each situation.",
-                    "Give your own example of each type of friction. Why do wheels often make a load easier to move?"
-                  ],
-                  "solution": "Wardrobe: static friction with the floor. Sled: sliding friction between runners and snow. Suitcase: rolling friction at the wheels. Static means no relative sliding at the contact, not necessarily that the whole object is motionless. In many everyday situations, rolling resistance is lower than sliding resistance."
-                },
-                {
-                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-ex-rebus",
-                  "pdfImageHeight": 400,
-                  "label": "Rebuses: decode words about friction",
-                  "type": "rebus",
-                  "formats": [
-                    "quiz",
-                    "competition"
-                  ],
-                  "imageExt": "en.png",
-                  "text": "Solve the three picture rebuses. The label below each picture gives its word. A minus sign means remove the specified letters; a plus sign means join the remaining parts in order. Write all three answers.",
-                  "imageAlt": "Three rebuses: 1) FROG - OG + ICE - E + T + LION - L. 2) SLIDE - E + RING - R. 3) ROLL + RING - R.",
-                  "questions": [
-                    "Which answer names the interaction involved in both walking and writing with a pencil?",
-                    "Which two ways of moving are hidden in the other rebuses? Give one example of each."
-                  ],
-                  "solution": "1. FROG - OG = FR; ICE - E = IC; LION - L = ION; FR + IC + T + ION = FRICTION. 2. SLIDE - E = SLID; RING - R = ING; SLID + ING = SLIDING. 3. ROLL + (RING - R) = ROLLING. Examples: a sled slides; a ball rolls."
-                },
-                {
-                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-placeholder-9",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von-placeholder-10",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                }
-              ],
-              "number": 12
-            },
-            {
-              "id": "lesson-13-prosti-mashyny-ta-mekhanizmy",
-              "title": "Simple machines and mechanisms",
-              "topic": "STEM",
-              "formats": [
-                "story",
-                "quiz",
-                "competition"
-              ],
-              "exercises": [
-                {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-1",
-                  "label": "Read and explain: six simple machines",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "Simple machines are devices that change the size or direction of an applied force. They help us lift, move, split or fasten objects. There are six basic simple machines.\n\n1. A lever is a rigid object that turns around a pivot. Examples include a seesaw and a bottle opener. Applying force farther from the pivot than the load lets us lift the load with less force. The point where we apply force travels farther in return.\n\n2. An inclined plane is a sloping surface used to raise or lower a load. Examples include ramps and gangways. For the same height, a longer, gentler ramp requires less force for steady lifting if friction is ignored, but the load travels farther.\n\n3. A pulley is a grooved wheel with a rope running over it. A fixed pulley stays attached to a support: pulling the rope down raises the load. It changes the force direction but does not reduce its size in an ideal model. A movable pulley travels with the load; when two parallel rope sections support it, the ideal pulling force is halved, but twice as much rope must be pulled.\n\n4. A wedge has a sharp edge and sloping faces. Pushing it into a material makes its faces push the material apart. Examples include an axe blade and a chisel. A wedge moves into the material; an inclined plane usually stays still while a load moves along it.\n\n5. A screw has a thread shaped like an inclined plane wrapped around a cylinder. Turning it relative to a matching thread or the surrounding material produces movement along its length. Examples include a bolt with a nut and the screw in a vice. Each turn moves the screw a short distance, so many turns can produce a large squeezing force.\n\n6. A wheel and axle consists of a large wheel rigidly joined to a thinner axle so they turn together. Examples include a round door knob and a well windlass. When we turn the large wheel, its rim travels farther than the axle surface, giving a gain in force at the axle.\n\nSimple machines do not create energy. In an ideal model, a gain in force requires a longer input distance. In real devices, friction also turns some energy into heat. Compound machines combine simple machines: scissors, for example, have levers and wedge-shaped blades.",
-                  "questions": [
-                    "List all six simple machines and give one example of your own for each.",
-                    "What do an inclined plane, a wedge and a screw have in common? How do they differ?",
-                    "Why do fixed and movable pulleys not always give the same gain in force?",
-                    "Use a ramp to explain why a gain in force comes with a longer distance."
-                  ]
-                },
-                {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-2",
-                  "label": "Investigate a lever",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "Investigate how distance from a pivot affects a lever’s balance. You need a ruler, a stable low support and three identical light erasers.\n1. Put the support under the centre of the ruler and check that the empty ruler balances.\n2. Place one eraser 5 cm from the pivot on each side. Record what happens.\n3. Put two erasers 5 cm from the pivot on one side. Predict where one eraser should go on the other side to balance them. Test your prediction: try 5 cm, then 10 cm.\n4. Draw both arrangements and label the pivot, loads and distances. Complete the conclusion: “To balance a larger load with less force, we need to…”.\nFor forces at right angles to the ruler, the lever arm is the distance from the pivot to where the force acts. In a simplified model, balance occurs when force multiplied by lever arm is equal on both sides. Work on a table without sharp supports or heavy loads.",
-                  "questions": [
-                    "What is the lever arm in this model?",
-                    "Why can one eraser farther from the pivot balance two closer ones?",
-                    "What errors might the ruler’s own weight cause?"
-                  ],
-                  "solution": "Identical erasers balance at equal distances. Two erasers at 5 cm can be balanced by one at 10 cm: 2 × 5 = 1 × 10. This approximation assumes the empty ruler was balanced; inaccurate positioning of the support and loads affects the result."
-                },
-                {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-quiz",
-                  "label": "Quiz: Simple machines and mechanisms",
-                  "type": "interactive_quiz",
-                  "formats": [
-                    "quiz"
-                  ],
-                  "questions": [
-                    {
-                      "id": "q1",
-                      "question": "What does a lever turn around?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "A pivot",
-                          "A light source",
-                          "Any label",
-                          "A random cloud"
-                        ],
-                        "shortText": "A pivot"
-                      }
-                    },
-                    {
-                      "id": "q2",
-                      "question": "What does an inclined plane allow?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Completely cancelling gravity",
-                          "Lifting with no work in every case",
-                          "Lifting with less force along a longer path",
-                          "Lifting without any movement"
-                        ],
-                        "shortText": "Lifting with less force along a longer path"
-                      }
-                    },
-                    {
-                      "id": "q3",
-                      "question": "What does one fixed pulley do in an ideal model?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Changes the direction of the applied force",
-                          "Increases the load’s mass",
-                          "Always halves the force",
-                          "Destroys the load’s weight"
-                        ],
-                        "shortText": "Changes the direction of the applied force"
-                      }
-                    },
-                    {
-                      "id": "q4",
-                      "question": "Which mechanism has a thread?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "A stationary table",
-                          "A screw",
-                          "A smooth ball",
-                          "A sheet of paper"
-                        ],
-                        "shortText": "A screw"
-                      }
-                    },
-                    {
-                      "id": "q5",
-                      "question": "Which simple machine separates material?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "A wedge",
-                          "A thermometer",
-                          "A solar panel",
-                          "A telescope"
-                        ],
-                        "shortText": "A wedge"
-                      }
-                    },
-                    {
-                      "id": "q6",
-                      "question": "What can balance two identical erasers on a 5 cm lever arm?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "One identical eraser on a 2 cm lever arm",
-                          "One identical eraser on a 10 cm lever arm",
-                          "One identical eraser right on the pivot",
-                          "No load at any distance"
-                        ],
-                        "shortText": "One identical eraser on a 10 cm lever arm"
-                      }
-                    },
-                    {
-                      "id": "q7",
-                      "question": "For a force applied at right angles to the ruler, what is the lever arm?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "The distance from the pivot to where the force acts",
-                          "The support’s mass",
-                          "The load’s colour",
-                          "The full length of the classroom"
-                        ],
-                        "shortText": "The distance from the pivot to where the force acts"
-                      }
-                    },
-                    {
-                      "id": "q8",
-                      "question": "Which statement about simple machines is correct?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Every machine creates energy from nothing",
-                          "A gain in force comes with a change in distance",
-                          "Friction is always completely absent",
-                          "All machines need an engine"
-                        ],
-                        "shortText": "A gain in force comes with a change in distance"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-connect",
-                  "label": "Match the values: 6 pairs and one extra option",
-                  "type": "connect",
-                  "formats": [
-                    "competition"
-                  ],
-                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
-                  "column1Items": [
-                    "Lever",
-                    "Inclined plane",
-                    "Fixed pulley",
-                    "Wedge",
-                    "Screw",
-                    "Wheel and axle"
-                  ],
-                  "column2Items": [
-                    "Turns around a pivot",
-                    "Lifts a load along a sloping surface",
-                    "Changes the direction of a rope’s pull",
-                    "Separates material with a pointed part",
-                    "Uses a thread to produce forward movement",
-                    "Transfers rotation between parts of different radii",
-                    "An optical instrument for observing stars"
-                  ],
-                  "display": "horizontal"
-                },
-                {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-table",
-                  "label": "Fill 12 cells: simple machines in everyday life",
-                  "type": "table",
-                  "formats": [
-                    "competition"
-                  ],
-                  "columns": [
-                    "Example",
-                    "Machine",
-                    "Useful action"
-                  ],
-                  "rows": [
-                    "Seesaw",
-                    "Ramp",
-                    "Flagpole pulley",
-                    "Splitting wedge",
-                    "Threaded fastener",
-                    "Round handle with a central shaft"
-                  ],
-                  "dataToFill": [
-                    "Lever",
-                    "Turning a board around a pivot",
-                    "Inclined plane",
-                    "Raising a trolley along a longer path",
-                    "Fixed pulley",
-                    "Raising a flag by pulling downwards",
-                    "Wedge",
-                    "Separating wood",
-                    "Screw",
-                    "Drawing parts together while turning",
-                    "Wheel and axle",
-                    "Conveniently turning the shaft"
-                  ]
-                },
-                {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-homework",
-                  "label": "Homework",
-                  "type": "homework",
-                  "text": "Homework: draw a crane and label the mechanisms it uses."
-                },
-                {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-observe",
-                  "label": "Explore the picture: identify every machine",
-                  "type": "text",
-                  "formats": [
-                    "story",
-                    "competition"
-                  ],
-                  "text": "The picture shows six simple machines. Key: 1 — lever; 2 — inclined plane; 3 — fixed pulley; 4 — wedge; 5 — screw; 6 — wheel and axle. Cover the key first and try to identify the machines yourself. Then check your answers. Red arrows show the direction of force or movement. For each machine, record what a person moves, what moves in response and where the device is used.",
-                  "imageExt": "png",
-                  "imageAlt": "Six simple machines in two rows: 1 — a lever with a pivot between the load and the applied effort; 2 — a crate on an inclined plane; 3 — a fixed pulley attached above, with a load on the left rope end and a free rope end on the right; 4 — a wedge splitting wood; 5 — a threaded screw in a wooden block; 6 — a large wheel rigidly joined to a thinner axle with a rope and load wound around it.",
-                  "questions": [
-                    "In panel 1, find the pivot, load and point where force is applied. Which lever arm is longer?",
-                    "In panel 3, which way should you pull the free rope end to raise the load?",
-                    "Compare panels 2 and 4: where does the load move along a surface, and where does the wedge itself move?",
-                    "Find the rotating parts in panels 5 and 6. How does rotation help perform a useful action?"
-                  ],
-                  "solution": "1: the triangular support is the pivot, the load is on the left and effort is applied on the right; the right arm is longer. 3: pull the free end down to raise the load. 2: the crate moves along the fixed plane; 4: the wedge moves down and splits the wood. 5: turning the screw moves it along its length; 6: the wheel and axle turn together, winding or unwinding the rope."
-                },
-                {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-ramp",
-                  "label": "Investigation: which ramp is easier?",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "You need two stiff cardboard strips of the same width and surface material but different lengths, a stable low support and a toy trolley. Secure the strips so both reach the same height. Predict which ramp will make lifting the trolley easier. Move it slowly and steadily up each ramp; repeat three times without changing the load. Compare how it feels and how far the trolley travels. If a force meter is available, measure the pull along each ramp. Without one, describe your conclusion about force as a qualitative observation. Keep hold of the trolley and use only light objects on a table.",
-                  "questions": [
-                    "What do we change, and what do we keep the same to make this a fair comparison?",
-                    "Which ramp is gentler? How do the travel distances differ?",
-                    "Did your prediction match the observations? Write a conclusion and explain how friction could affect the result."
-                  ],
-                  "solution": "Change the ramp length and slope; keep the height, trolley, load, surface material and approximate speed the same. The longer ramp is gentler; without friction, it requires less force but a longer travel distance. Friction and uneven surfaces also affect real results, so repeat the investigation."
-                },
-                {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-correct",
-                  "label": "Find the mistake and explain",
-                  "type": "text",
-                  "formats": [
-                    "competition"
-                  ],
-                  "text": "Work in pairs. Decide which statements are true. Rewrite each false statement to make it correct. Support every answer with an example or sketch. Award 1 point for each correct decision and 1 more for its explanation, up to 12 points.",
-                  "questions": [
-                    "One fixed pulley always halves the required force.",
-                    "A lever can turn around a pivot.",
-                    "A longer ramp reaching the same height shortens the load’s path.",
-                    "A screw thread can be imagined as an inclined plane wrapped around a cylinder.",
-                    "Scissors combine levers and wedges.",
-                    "Simple machines create extra energy at no cost."
-                  ],
-                  "solution": "1 — false: a fixed pulley changes the force direction and gives no gain in force in an ideal model. 2 — true. 3 — false: a longer ramp increases travel distance; without friction it requires less force. 4 — true. 5 — true: the moving parts act as levers and the blades as wedges. 6 — false: machines do not create energy; a gain in force requires a longer input distance, while friction causes losses of mechanical energy."
-                },
-                {
-                  "id": "lesson-13-prosti-mashyny-ta-mekhanizmy-ex-design",
-                  "label": "Engineering challenge: deliver a load to a platform",
-                  "type": "text",
-                  "formats": [
-                    "story",
-                    "competition"
-                  ],
-                  "text": "Imagine moving a small box from a table onto a low platform. In a team, propose two different ways using simple machines, for example an inclined plane or a pulley. Draw both designs: label the machines, supports, load and movement arrows. Compare the space each needs, where a person applies force and how far the load moves. Choose one design and explain your choice. If materials are available, test it with a model made from cardboard, string and a light empty box; make sure the supports are stable. Present your solution to the class in one minute.",
-                  "questions": [
-                    "What problem does each machine in your device solve?",
-                    "What changes if there is too little space for a long ramp?",
-                    "Does your design reduce the required force or only change the pulling direction? Explain.",
-                    "What would you change after testing the model, and why?"
-                  ],
-                  "solution": "Possible solutions: a gentle ramp requires less force over a longer distance and takes up more space; a fixed pulley above the platform allows a convenient downward pull but gives no ideal gain in force. Assess the suitability of the machines, clarity of the sketch, stability of the model and reasons for the choice; other workable solutions are welcome."
-                }
-              ],
-              "number": 13
-            },
-            {
-              "id": "lesson-14-kryla-chomu-vony-litayut",
-              "title": "Wings. Why do they fly?",
-              "topic": "STEM",
-              "formats": [
-                "story",
-                "quiz",
-                "competition"
-              ],
-              "exercises": [
-                {
-                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-1",
-                  "label": "How a wing interacts with air",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "As a wing moves relative to air, the airflow around it changes: air is deflected and pressure above and below the wing may differ. This interaction produces lift. Lift depends on wing shape, area, airflow speed and angle of attack. The chord is an imaginary straight line from the front to the back of a wing section; the angle between it and the airflow is the angle of attack. Air particles do not have to meet again at the same time behind the wing. Draw a wing from the side, label airflow and lift, and explain the role of air in your own words.",
-                  "questions": [
-                    "Why does an aircraft wing need airflow?",
-                    "Which two wing characteristics can affect flight?",
-                    "Why will an unsupported paper glider not remain motionless in the air?"
-                  ]
-                },
-                {
-                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-2",
-                  "label": "A paper wing: observe and explain",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "Hold a strip of paper by a short edge in front of you and gently blow over its upper surface, directing the airflow away from your face. Record how the free end moves. This is a simplified observation of paper interacting with airflow; it does not reproduce every condition of aircraft flight. Next compare a paper wing with a bird’s wing: describe their shared function and two differences. Do not draw conclusions about all flight from one experiment.",
-                  "questions": [
-                    "What did you actually observe in the experiment?",
-                    "Which conditions might have affected the strip’s movement?",
-                    "Why should observations and explanations be recorded separately?"
-                  ]
-                },
-                {
-                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-quiz",
-                  "label": "Quiz: Wings. Why do they fly?",
-                  "type": "interactive_quiz",
-                  "formats": [
-                    "quiz"
-                  ],
-                  "questions": [
-                    {
-                      "id": "q1",
-                      "question": "When can a wing produce lift in flight?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Only because of writing on its surface",
-                          "Only because of its colour",
-                          "When it interacts with airflow",
-                          "When air is completely absent"
-                        ],
-                        "shortText": "When it interacts with airflow"
-                      }
-                    },
-                    {
-                      "id": "q2",
-                      "question": "What can affect lift?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "The designer’s name by itself",
-                          "The team’s name",
-                          "The observer’s notebook colour",
-                          "Airflow speed relative to the wing"
-                        ],
-                        "shortText": "Airflow speed relative to the wing"
-                      }
-                    },
-                    {
-                      "id": "q3",
-                      "question": "Which way does lift act in a simple model of horizontal flight?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Always towards the tail",
-                          "Upwards",
-                          "Only forwards",
-                          "Only downwards"
-                        ],
-                        "shortText": "Upwards"
-                      }
-                    },
-                    {
-                      "id": "q4",
-                      "question": "What is angle of attack in the introductory model?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "The angle between a desk and the floor",
-                          "The number of notebook folds",
-                          "The distance to the Sun",
-                          "The angle between airflow direction and the wing’s chord"
-                        ],
-                        "shortText": "The angle between airflow direction and the wing’s chord"
-                      }
-                    },
-                    {
-                      "id": "q5",
-                      "question": "Which statement correctly describes a wing’s effect on air?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "A wing completely destroys air",
-                          "A wing does not interact with airflow",
-                          "A wing can deflect airflow",
-                          "A wing changes Earth’s mass"
-                        ],
-                        "shortText": "A wing can deflect airflow"
-                      }
-                    },
-                    {
-                      "id": "q6",
-                      "question": "Which conclusion about the paper strip is cautious?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Airflow affected its position in this experiment",
-                          "Gravity disappeared in the room",
-                          "Paper became permanently weightless",
-                          "One experiment explained every kind of flight"
-                        ],
-                        "shortText": "Airflow affected its position in this experiment"
-                      }
-                    },
-                    {
-                      "id": "q7",
-                      "question": "What do a bird’s wing and an aircraft wing share?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "The same engine",
-                          "The same material",
-                          "Both must have feathers",
-                          "Interaction with air to produce lift"
-                        ],
-                        "shortText": "Interaction with air to produce lift"
-                      }
-                    },
-                    {
-                      "id": "q8",
-                      "question": "What should you change in one comparative experiment?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Only the investigator’s name",
-                          "One chosen factor",
-                          "Every condition at once",
-                          "The recorded result after measuring"
-                        ],
-                        "shortText": "One chosen factor"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-connect",
-                  "label": "Match the values: 6 pairs and one extra option",
-                  "type": "connect",
-                  "formats": [
-                    "competition"
-                  ],
-                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
-                  "column1Items": [
-                    "Wing profile",
-                    "Wing area",
-                    "Airflow speed",
-                    "Angle of attack",
-                    "Lift",
-                    "Drag"
-                  ],
-                  "column2Items": [
-                    "The shape of a wing’s cross-section",
-                    "The size of the surface interacting with airflow",
-                    "The speed of air relative to the wing",
-                    "The angle between the wing’s chord and airflow",
-                    "The force component perpendicular to airflow",
-                    "The force component opposing motion through air",
-                    "The number of pages in a textbook"
-                  ],
-                  "display": "horizontal"
-                },
-                {
-                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-table",
-                  "label": "Fill 12 cells: investigating a wing",
-                  "type": "table",
-                  "formats": [
-                    "competition"
-                  ],
-                  "columns": [
-                    "Concept or action",
-                    "What to describe",
-                    "How to show or check it"
-                  ],
-                  "rows": [
-                    "Profile",
-                    "Area",
-                    "Angle of attack",
-                    "Airflow",
-                    "Lifting action",
-                    "Drag"
-                  ],
-                  "dataToFill": [
-                    "The wing’s cross-sectional shape",
-                    "Draw a side view",
-                    "The size of the wing surface",
-                    "Compare wings on a grid",
-                    "The chord’s tilt relative to airflow",
-                    "Mark the angle between two lines",
-                    "Air movement direction relative to the wing",
-                    "Draw arrows near the profile",
-                    "Support provided by airflow",
-                    "Mark an upward arrow in the model",
-                    "Resistance to forward movement",
-                    "Mark an arrow against the motion"
-                  ]
-                },
-                {
-                  "id": "lesson-14-kryla-chomu-vony-litayut-ex-homework",
-                  "label": "Homework",
-                  "type": "homework",
-                  "text": "Homework: solve logic problems (a) and (b) in the workbook."
-                },
-                {
-                  "id": "lesson-14-kryla-chomu-vony-litayut-placeholder-7",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-14-kryla-chomu-vony-litayut-placeholder-8",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-14-kryla-chomu-vony-litayut-placeholder-9",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-14-kryla-chomu-vony-litayut-placeholder-10",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                }
-              ],
-              "number": 14
-            },
-            {
-              "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya",
-              "title": "Wings. Why do they fly? Continued",
-              "topic": "STEM",
-              "formats": [
-                "story",
-                "quiz",
-                "competition"
-              ],
-              "exercises": [
-                {
-                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-1",
-                  "label": "Build two gliders",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "Make two paper gliders from identical sheets. Keep wider wings on the first and narrower wings on the second; make all other features as similar as possible. This is an engineering comparison: if mass or nose shape also changes along with wing width, record that limitation. Before launching, predict which model will fly farther. Agree on a clear launch area, aim away from people and carry out tests with your teacher’s permission.",
-                  "questions": [
-                    "Which parameter do you plan to compare?",
-                    "Which conditions should remain the same?",
-                    "What result might fail to support your prediction?"
-                  ]
-                },
-                {
-                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-2",
-                  "label": "Measure, compare and improve",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "Launch each model three times from the same mark, at the same height and with as similar a hand movement as possible. Measure from the starting line to the first point of floor contact. Practice results are: model A — 3, 4 and 5 m; model B — 4, 4 and 4 m. Find each total and mean by dividing the total by three. Also compare the range between the greatest and smallest distances. Suggest one improvement and a plan for testing it.",
-                  "questions": [
-                    "What is the mean distance for each model?",
-                    "Which model has a smaller range in these data?",
-                    "Why are three trials more informative than choosing only the longest flight?"
-                  ]
-                },
-                {
-                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-quiz",
-                  "label": "Quiz: Wings. Why do they fly? Continued",
-                  "type": "interactive_quiz",
-                  "formats": [
-                    "quiz"
-                  ],
-                  "questions": [
-                    {
-                      "id": "q1",
-                      "question": "What should you formulate before testing?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Only a classmate’s mark",
-                          "A prediction of the result",
-                          "A new school name",
-                          "A final conclusion without data"
-                        ],
-                        "shortText": "A prediction of the result"
-                      }
-                    },
-                    {
-                      "id": "q2",
-                      "question": "Which sheets suit a fair comparison of two models?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Sheets of the same material and size",
-                          "Any sheets without describing differences",
-                          "One cardboard sheet and one tissue",
-                          "Random sheets with different mass and shape"
-                        ],
-                        "shortText": "Sheets of the same material and size"
-                      }
-                    },
-                    {
-                      "id": "q3",
-                      "question": "Where should you aim a paper glider?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "At a classmate’s face",
-                          "At a window",
-                          "Into a clear area away from people",
-                          "At fragile equipment"
-                        ],
-                        "shortText": "Into a clear area away from people"
-                      }
-                    },
-                    {
-                      "id": "q4",
-                      "question": "Which distance is measured under this lesson’s rule?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "To where someone later pushes the model",
-                          "From the starting line to the first floor contact",
-                          "The total length of all folds",
-                          "The ceiling height"
-                        ],
-                        "shortText": "From the starting line to the first floor contact"
-                      }
-                    },
-                    {
-                      "id": "q5",
-                      "question": "What is the mean of 3, 4 and 5 m?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "3 m",
-                          "12 m",
-                          "5 m",
-                          "4 m"
-                        ],
-                        "shortText": "4 m"
-                      }
-                    },
-                    {
-                      "id": "q6",
-                      "question": "What is the range of 4, 4 and 4 m?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "8 m",
-                          "0 m",
-                          "12 m",
-                          "4 m"
-                        ],
-                        "shortText": "0 m"
-                      }
-                    },
-                    {
-                      "id": "q7",
-                      "question": "Why avoid changing several parameters at once?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "It prevents counting trials",
-                          "Gravity always disappears",
-                          "The model then cannot fly",
-                          "It becomes harder to identify the cause of a changed result"
-                        ],
-                        "shortText": "It becomes harder to identify the cause of a changed result"
-                      }
-                    },
-                    {
-                      "id": "q8",
-                      "question": "What should you do if your prediction is not supported?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Change the measured numbers",
-                          "Record the data and refine the explanation",
-                          "Declare the experiment useless",
-                          "Delete unsuccessful attempts"
-                        ],
-                        "shortText": "Record the data and refine the explanation"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-connect",
-                  "label": "Match the values: 6 pairs and one extra option",
-                  "type": "connect",
-                  "formats": [
-                    "competition"
-                  ],
-                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
-                  "column1Items": [
-                    "Prediction",
-                    "Prototype",
-                    "Control of conditions",
-                    "Repeated trial",
-                    "Mean",
-                    "Improvement"
-                  ],
-                  "column2Items": [
-                    "An expected result before testing",
-                    "An initial model used for testing",
-                    "Keeping comparison parameters the same",
-                    "Another launch using the same rule",
-                    "The sum of results divided by their number",
-                    "A justified change after analysing data",
-                    "Changing results arbitrarily to match a desired answer"
-                  ],
-                  "display": "horizontal"
-                },
-                {
-                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-table",
-                  "label": "Fill 12 cells: flight means and ranges",
-                  "type": "table",
-                  "formats": [
-                    "competition"
-                  ],
-                  "columns": [
-                    "Distances from three trials",
-                    "Mean distance",
-                    "Range: maximum minus minimum"
-                  ],
-                  "rows": [
-                    "3 m; 4 m; 5 m",
-                    "4 m; 4 m; 4 m",
-                    "2 m; 3 m; 4 m",
-                    "5 m; 6 m; 7 m",
-                    "2 m; 5 m; 5 m",
-                    "1 m; 4 m; 7 m"
-                  ],
-                  "dataToFill": [
-                    "4 m",
-                    "2 m",
-                    "4 m",
-                    "0 m",
-                    "3 m",
-                    "2 m",
-                    "6 m",
-                    "2 m",
-                    "4 m",
-                    "3 m",
-                    "4 m",
-                    "6 m"
-                  ]
-                },
-                {
-                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-ex-homework",
-                  "label": "Homework",
-                  "type": "homework",
-                  "text": "Homework: revise the topic of physical forces in nature."
-                },
-                {
-                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-placeholder-7",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-placeholder-8",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-placeholder-9",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-15-kryla-chomu-vony-litayut-prodovzhennya-placeholder-10",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                }
-              ],
-              "number": 15
-            },
-            {
-              "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro",
-              "title": "Review: forces in nature",
-              "topic": "STEM",
-              "formats": [
-                "story",
-                "quiz",
-                "competition"
-              ],
-              "exercises": [
-                {
-                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-1",
-                  "label": "Explain an event using forces",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "Review gravity, friction, air resistance, lift and buoyancy. Choose three situations: a person walking along a path, a parachute descending, an aeroplane flying level, a hot-air balloon rising or a box being moved on a trolley. Draw each situation, mark the main forces and describe their roles. Remember that several forces can act on one object at the same time, and motion at constant speed does not mean interactions are absent.",
-                  "questions": [
-                    "Which force is shared by all your chosen situations near Earth?",
-                    "When does friction help, and when do people try to reduce it?",
-                    "How will you show balanced forces on a simple diagram?"
-                  ]
-                },
-                {
-                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-2",
-                  "label": "Engineering challenge: deliver a load",
-                  "type": "text",
-                  "formats": [
-                    "story"
-                  ],
-                  "text": "Your team needs to move a light box onto a low platform. Compare three practice solutions: lift it directly, move it up an inclined plane or use a model lever. Sketch the ideas and choose an option using safety, effort and available materials as criteria. Test only with a light box and a stable model under the teacher’s supervision. Explain where a gain in force is possible, how the distance changes and which friction will hinder motion.",
-                  "questions": [
-                    "What advantages and limitations does each option have?",
-                    "Why does needing less force not mean obtaining energy from nothing?",
-                    "Which data will you collect to test your solution?"
-                  ]
-                },
-                {
-                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-quiz",
-                  "label": "Quiz: Review: forces in nature",
-                  "type": "interactive_quiz",
-                  "formats": [
-                    "quiz"
-                  ],
-                  "questions": [
-                    {
-                      "id": "q1",
-                      "question": "Which force makes a released object fall?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Gravity",
-                          "Only engine thrust",
-                          "Only friction",
-                          "Only lift"
-                        ],
-                        "shortText": "Gravity"
-                      }
-                    },
-                    {
-                      "id": "q2",
-                      "question": "What slows the fall of an open parachute?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Air resistance",
-                          "Wheels operating",
-                          "Disappearance of mass",
-                          "Complete absence of gravity"
-                        ],
-                        "shortText": "Air resistance"
-                      }
-                    },
-                    {
-                      "id": "q3",
-                      "question": "Which machine raises a load along a longer sloping path?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "An electronic clock",
-                          "A thermometer",
-                          "A telescope",
-                          "An inclined plane"
-                        ],
-                        "shortText": "An inclined plane"
-                      }
-                    },
-                    {
-                      "id": "q4",
-                      "question": "What usually reduces unwanted friction between parts?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Increasing pressure without need",
-                          "Deliberately damaging surfaces",
-                          "Adding sand to the mechanism",
-                          "Suitable lubricant"
-                        ],
-                        "shortText": "Suitable lubricant"
-                      }
-                    },
-                    {
-                      "id": "q5",
-                      "question": "What can be said about straight-line motion at constant speed?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Gravity must have disappeared",
-                          "The object’s mass is zero",
-                          "Forces may act and balance one another",
-                          "No force can ever act on the object"
-                        ],
-                        "shortText": "Forces may act and balance one another"
-                      }
-                    },
-                    {
-                      "id": "q6",
-                      "question": "Why does a trolley make a box easier to move?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Wheels destroy mass",
-                          "The box stops interacting with Earth",
-                          "Rolling replaces sliding across the floor",
-                          "The trolley creates energy without a source"
-                        ],
-                        "shortText": "Rolling replaces sliding across the floor"
-                      }
-                    },
-                    {
-                      "id": "q7",
-                      "question": "How can the same force have a greater effect in a simplified lever model?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "Reduce the lever arm to zero",
-                          "Apply it right at the pivot",
-                          "Change only the lever’s colour",
-                          "Apply it farther from the pivot"
-                        ],
-                        "shortText": "Apply it farther from the pivot"
-                      }
-                    },
-                    {
-                      "id": "q8",
-                      "question": "Which conclusion is best justified?",
-                      "answerTypes": {
-                        "singleChoice": [
-                          "One supported by recorded trials",
-                          "One containing no data",
-                          "One liked only by its author",
-                          "The longest one"
-                        ],
-                        "shortText": "One supported by recorded trials"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-connect",
-                  "label": "Match the values: 6 pairs and one extra option",
-                  "type": "connect",
-                  "formats": [
-                    "competition"
-                  ],
-                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
-                  "column1Items": [
-                    "Gravity",
-                    "Friction",
-                    "Air resistance",
-                    "Lift",
-                    "Lever",
-                    "Inclined plane"
-                  ],
-                  "column2Items": [
-                    "Explains objects falling towards Earth",
-                    "Helps footwear avoid slipping",
-                    "Slows a parachute’s fall",
-                    "Supports a wing in airflow",
-                    "Can provide a force advantage through its lever arm",
-                    "Reduces lifting force at the cost of a longer path",
-                    "Constant-speed motion proves that no forces act"
-                  ],
-                  "display": "horizontal"
-                },
-                {
-                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-table",
-                  "label": "Fill 12 cells: applying knowledge about forces",
-                  "type": "table",
-                  "formats": [
-                    "competition"
-                  ],
-                  "columns": [
-                    "Task",
-                    "Solution",
-                    "Physical explanation"
-                  ],
-                  "rows": [
-                    "Slow a model’s fall",
-                    "Raise a box onto a platform",
-                    "Move a box across the floor",
-                    "Avoid slipping while walking",
-                    "Balance a larger load",
-                    "Support an aeroplane in flight"
-                  ],
-                  "dataToFill": [
-                    "Open a wide parachute",
-                    "Air resistance increases",
-                    "Use a long ramp",
-                    "A longer path provides a force advantage",
-                    "Put the load on a trolley",
-                    "Rolling replaces sliding",
-                    "Use suitable footwear",
-                    "Friction provides grip",
-                    "Increase the lever arm of the smaller effort",
-                    "Balance depends on force and lever arm",
-                    "Provide airflow around the wing",
-                    "Interaction with air produces lift"
-                  ]
-                },
-                {
-                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-homework",
-                  "label": "Homework",
-                  "type": "homework",
-                  "text": "Homework: review the material on “Forces in nature”."
-                },
-                {
-                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-placeholder-7",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-placeholder-8",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-placeholder-9",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                },
-                {
-                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-placeholder-10",
-                  "label": "",
-                  "type": "text",
-                  "formats": [],
-                  "isPlaceholder": true
-                }
-              ],
-              "number": 16
+              "planWeek": 20,
+              "semester": 2
             }
           ]
         }
@@ -6205,7 +6083,7 @@
                   "formats": [
                     "story"
                   ],
-                  "text": "Grade 5. Extended plan: 35 weeks × 1.5 h = 52.5 hours. Semesters: 24 and 28.5 hours. Each row is a weekly thematic block. Adjust semester dates to the school calendar. Read the Ukrainian plan below or download the PDF.",
+                  "text": "Grade 5. Extended plan: 35 main topics of 1 hour and 35 additional topics of 0.5 hour, totalling 52.5 hours. Each additional topic has its own title, activity and outcome. Semesters: 24 and 28.5 hours. Dates follow the school calendar.",
                   "attachments": [
                     {
                       "path": "src/data/5_diagnostic/stem_5_plan_52_5_hours.pdf",
@@ -6781,6 +6659,257 @@
                 }
               ],
               "number": 21
+            },
+            {
+              "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro",
+              "title": "Supplementary material: reviewing forces",
+              "topic": "STEM",
+              "formats": [
+                "story",
+                "quiz",
+                "competition"
+              ],
+              "exercises": [
+                {
+                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-1",
+                  "label": "Explain an event using forces",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Review gravity, friction, air resistance, lift and buoyancy. Choose three situations: a person walking along a path, a parachute descending, an aeroplane flying level, a hot-air balloon rising or a box being moved on a trolley. Draw each situation, mark the main forces and describe their roles. Remember that several forces can act on one object at the same time, and motion at constant speed does not mean interactions are absent.",
+                  "questions": [
+                    "Which force is shared by all your chosen situations near Earth?",
+                    "When does friction help, and when do people try to reduce it?",
+                    "How will you show balanced forces on a simple diagram?"
+                  ]
+                },
+                {
+                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-2",
+                  "label": "Engineering challenge: deliver a load",
+                  "type": "text",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "Your team needs to move a light box onto a low platform. Compare three practice solutions: lift it directly, move it up an inclined plane or use a model lever. Sketch the ideas and choose an option using safety, effort and available materials as criteria. Test only with a light box and a stable model under the teacher’s supervision. Explain where a gain in force is possible, how the distance changes and which friction will hinder motion.",
+                  "questions": [
+                    "What advantages and limitations does each option have?",
+                    "Why does needing less force not mean obtaining energy from nothing?",
+                    "Which data will you collect to test your solution?"
+                  ]
+                },
+                {
+                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-quiz",
+                  "label": "Quiz: Review: forces in nature",
+                  "type": "interactive_quiz",
+                  "formats": [
+                    "quiz"
+                  ],
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "question": "Which force makes a released object fall?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Gravity",
+                          "Only engine thrust",
+                          "Only friction",
+                          "Only lift"
+                        ],
+                        "shortText": "Gravity"
+                      }
+                    },
+                    {
+                      "id": "q2",
+                      "question": "What slows the fall of an open parachute?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Air resistance",
+                          "Wheels operating",
+                          "Disappearance of mass",
+                          "Complete absence of gravity"
+                        ],
+                        "shortText": "Air resistance"
+                      }
+                    },
+                    {
+                      "id": "q3",
+                      "question": "Which machine raises a load along a longer sloping path?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "An electronic clock",
+                          "A thermometer",
+                          "A telescope",
+                          "An inclined plane"
+                        ],
+                        "shortText": "An inclined plane"
+                      }
+                    },
+                    {
+                      "id": "q4",
+                      "question": "What usually reduces unwanted friction between parts?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Increasing pressure without need",
+                          "Deliberately damaging surfaces",
+                          "Adding sand to the mechanism",
+                          "Suitable lubricant"
+                        ],
+                        "shortText": "Suitable lubricant"
+                      }
+                    },
+                    {
+                      "id": "q5",
+                      "question": "What can be said about straight-line motion at constant speed?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Gravity must have disappeared",
+                          "The object’s mass is zero",
+                          "Forces may act and balance one another",
+                          "No force can ever act on the object"
+                        ],
+                        "shortText": "Forces may act and balance one another"
+                      }
+                    },
+                    {
+                      "id": "q6",
+                      "question": "Why does a trolley make a box easier to move?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Wheels destroy mass",
+                          "The box stops interacting with Earth",
+                          "Rolling replaces sliding across the floor",
+                          "The trolley creates energy without a source"
+                        ],
+                        "shortText": "Rolling replaces sliding across the floor"
+                      }
+                    },
+                    {
+                      "id": "q7",
+                      "question": "How can the same force have a greater effect in a simplified lever model?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "Reduce the lever arm to zero",
+                          "Apply it right at the pivot",
+                          "Change only the lever’s colour",
+                          "Apply it farther from the pivot"
+                        ],
+                        "shortText": "Apply it farther from the pivot"
+                      }
+                    },
+                    {
+                      "id": "q8",
+                      "question": "Which conclusion is best justified?",
+                      "answerTypes": {
+                        "singleChoice": [
+                          "One supported by recorded trials",
+                          "One containing no data",
+                          "One liked only by its author",
+                          "The longest one"
+                        ],
+                        "shortText": "One supported by recorded trials"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-connect",
+                  "label": "Match the values: 6 pairs and one extra option",
+                  "type": "connect",
+                  "formats": [
+                    "competition"
+                  ],
+                  "text": "Match each of the six entries in the left column with the corresponding entry in the right column. There is one extra option on the right that must be left unmatched.",
+                  "column1Items": [
+                    "Gravity",
+                    "Friction",
+                    "Air resistance",
+                    "Lift",
+                    "Lever",
+                    "Inclined plane"
+                  ],
+                  "column2Items": [
+                    "Explains objects falling towards Earth",
+                    "Helps footwear avoid slipping",
+                    "Slows a parachute’s fall",
+                    "Supports a wing in airflow",
+                    "Can provide a force advantage through its lever arm",
+                    "Reduces lifting force at the cost of a longer path",
+                    "Constant-speed motion proves that no forces act"
+                  ],
+                  "display": "horizontal"
+                },
+                {
+                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-table",
+                  "label": "Fill 12 cells: applying knowledge about forces",
+                  "type": "table",
+                  "formats": [
+                    "competition"
+                  ],
+                  "columns": [
+                    "Task",
+                    "Solution",
+                    "Physical explanation"
+                  ],
+                  "rows": [
+                    "Slow a model’s fall",
+                    "Raise a box onto a platform",
+                    "Move a box across the floor",
+                    "Avoid slipping while walking",
+                    "Balance a larger load",
+                    "Support an aeroplane in flight"
+                  ],
+                  "dataToFill": [
+                    "Open a wide parachute",
+                    "Air resistance increases",
+                    "Use a long ramp",
+                    "A longer path provides a force advantage",
+                    "Put the load on a trolley",
+                    "Rolling replaces sliding",
+                    "Use suitable footwear",
+                    "Friction provides grip",
+                    "Increase the lever arm of the smaller effort",
+                    "Balance depends on force and lever arm",
+                    "Provide airflow around the wing",
+                    "Interaction with air produces lift"
+                  ]
+                },
+                {
+                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-ex-homework",
+                  "label": "Homework",
+                  "type": "homework",
+                  "text": "Homework: review the material on “Forces in nature”."
+                },
+                {
+                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-placeholder-7",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-placeholder-8",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-placeholder-9",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "lesson-16-uzahalnennya-znan-za-temoyu-syly-v-pryro-placeholder-10",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                }
+              ],
+              "number": 16
             }
           ]
         }

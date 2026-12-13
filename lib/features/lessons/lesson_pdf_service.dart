@@ -79,6 +79,9 @@ class LessonPdfService {
         ]);
         children.addAll(_list(exercise.stringList('questions')));
       case ExerciseType.table:
+        if (exercise.text('text').isNotEmpty) {
+          children.add(pw.Text(exercise.text('text')));
+        }
         final columns = exercise.stringList('columns');
         final rows = exercise.stringList('rows');
         if (columns.isNotEmpty) {

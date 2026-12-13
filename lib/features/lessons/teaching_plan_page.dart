@@ -195,7 +195,7 @@ class _TeachingPlanPageState extends State<TeachingPlanPage> {
               for (final entry in schedule) ...[
                 Text(
                   '${entry['lesson'] == null ? '' : 'Урок ${entry['lesson']} • '}'
-                  'Тиждень ${entry['week']} • ${entry['hours']} год • '
+                  'Тиждень ${entry['week']} • ${entry['baseHours'] ?? entry['hours']} год • '
                   '${entry['referenceLabel'] ?? 'Зошит'}: с. ${entry['pages']}',
                   style: Theme.of(context).textTheme.labelLarge,
                 ),
@@ -209,6 +209,21 @@ class _TeachingPlanPageState extends State<TeachingPlanPage> {
                 const SizedBox(height: 8),
                 Text('Очікуваний результат: ${entry['outcome']}',
                     style: const TextStyle(height: 1.5)),
+                if (entry['additional']
+                    case final Map<String, dynamic> extra) ...[
+                  const SizedBox(height: 12),
+                  Text(
+                      '${AppStrings.get('additionalTopic')} • ${extra['hours']} год',
+                      style: Theme.of(context).textTheme.labelLarge),
+                  Text(extra['topic'] as String,
+                      style: const TextStyle(fontWeight: FontWeight.w700)),
+                  const SizedBox(height: 8),
+                  Text(extra['activity'] as String,
+                      style: const TextStyle(height: 1.5)),
+                  const SizedBox(height: 8),
+                  Text('Очікуваний результат: ${extra['outcome']}',
+                      style: const TextStyle(height: 1.5)),
+                ],
                 if (entry != schedule.last) const Divider(height: 32),
               ],
           ],

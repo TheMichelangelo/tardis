@@ -29,10 +29,31 @@ void main() {
       final lesson = frictionLesson(language);
       expect(lesson.number, 12);
       expect(lesson.exercises, hasLength(10));
-      expect(lesson.visibleExercises, hasLength(8));
+      expect(lesson.visibleExercises, hasLength(10));
       expect(lesson.exercises[5].type, ExerciseType.homework);
       expect(lesson.exercises[6].type, ExerciseType.diagram);
       expect(lesson.exercises[7].type, ExerciseType.rebus);
+      expect(lesson.exercises[8].type, ExerciseType.table);
+      expect(lesson.exercises[8].stringList('rows'), hasLength(7));
+      expect(lesson.exercises[8].stringList('dataToFill'), hasLength(7));
+      expect(lesson.exercises[3].stringList('column1Items'), hasLength(12));
+      expect(lesson.exercises[3].stringList('column2Items'), hasLength(13));
+      expect(lesson.exercises[1].text('text'), contains('12'));
+      expect(lesson.exercises[1].solution, contains('9'));
+      final crossword = lesson.exercises[9];
+      expect(crossword.type, ExerciseType.diagram);
+      final letters = <String, String>{};
+      for (final entry in crossword.objectList('crosswordEntries')) {
+        final word = entry['word'] as String;
+        for (var i = 0; i < word.length; i++) {
+          final row = (entry['row'] as int) + i * (entry['dr'] as int);
+          final col = (entry['column'] as int) + i * (entry['dc'] as int);
+          final key = '$row/$col';
+          if (letters.containsKey(key)) expect(letters[key], word[i]);
+          letters[key] = word[i];
+        }
+      }
+      expect(crossword.objectList('crosswordEntries'), hasLength(7));
       for (final exercise in lesson.visibleExercises
           .where((exercise) => exercise.data.containsKey('imageExt'))) {
         final path = AppAssets.exerciseImage(
@@ -54,7 +75,7 @@ void main() {
     });
   }
 
-  for (final slot in [0, 1, 6, 7]) {
+  for (final slot in [0, 1, 6, 7, 9]) {
     testWidgets('friction slot $slot shows image and questions on a phone',
         (tester) async {
       tester.view.physicalSize = const Size(320, 740);

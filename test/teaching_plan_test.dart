@@ -51,6 +51,30 @@ void main() {
           final total = schedule.fold<double>(0,
               (sum, e) => sum + double.parse(e['hours'].replaceAll(',', '.')));
           expect(total, extended ? 52.5 : 35);
+          if (extended) {
+            final extras = schedule.map((e) => e['additional'] as Map).toList();
+            expect(extras, hasLength(35));
+            expect(extras.map((e) => e['topic']).toSet(), hasLength(35));
+            expect(extras.map((e) => e['activity']).toSet(), hasLength(35));
+            var additionalHours = 0.0;
+            for (var i = 0; i < schedule.length; i++) {
+              final main = schedule[i];
+              final extra = extras[i];
+              expect(main['baseHours'], '1');
+              expect(extra['hours'], '0,5');
+              expect(extra['module'], main['module']);
+              expect(extra['topic'], isNot(main['topic']));
+              expect(extra['activity'], isNotEmpty);
+              expect(extra['outcome'], isNotEmpty);
+              expect(extra['activity'],
+                  isNot(contains('Поглибити дослідження за темою')));
+              additionalHours +=
+                  double.parse(extra['hours'].replaceAll(',', '.'));
+            }
+            expect(additionalHours, 17.5);
+          } else {
+            expect(schedule.every((e) => e['additional'] == null), isTrue);
+          }
           final moduleHours = <String, double>{};
           for (final entry in schedule) {
             moduleHours.update(entry['module'],
@@ -113,6 +137,8 @@ void main() {
             find.text('STEM-фестиваль. Підсумкова рефлексія'), findsOneWidget);
         const expectedLessons = 35;
         expect(find.textContaining('Тиждень '), findsNWidgets(expectedLessons));
+        expect(find.textContaining('Додаткова тема • 0,5 год'),
+            plan.id.contains('48-hours') ? findsNWidgets(35) : findsNothing);
         expect(find.textContaining('Урок '), findsNothing);
         expect(find.textContaining(grade == 6 ? 'Програма: с.' : 'Зошит: с.'),
             findsNWidgets(expectedLessons));

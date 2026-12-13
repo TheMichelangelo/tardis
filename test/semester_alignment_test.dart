@@ -84,6 +84,33 @@ void main() {
     }
   });
 
+  test(
+      'grade 5 teaches forces before the Universe and preserves code identities',
+      () async {
+    for (final language in AppLanguage.values) {
+      final data = await LessonRepository().load(5, language: language);
+      final ids = data.modules.map((m) => m.id).toList();
+      expect(ids.indexOf('module-t3'), lessThan(ids.indexOf('module-t2')));
+      final force = data.modules.singleWhere((m) => m.id == 'module-t3');
+      final nature = data.modules.singleWhere((m) => m.id == 'module-t2');
+      expect(force.themes.expand((t) => t.lessons).map((l) => l.planWeek),
+          [11, 12, 13, 14, 15]);
+      expect(nature.themes.expand((t) => t.lessons).map((l) => l.planWeek),
+          [16, 17, 18, 19, 20]);
+      expect(
+          nature.themes.expand((t) => t.lessons).where((l) => l.semester == 1),
+          hasLength(1));
+      final friction = await LessonRepository()
+          .loadShared(LessonCode.tryParse('5120001')!, language: language);
+      expect(friction.lesson.id,
+          'lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von');
+      expect(friction.lesson.planWeek, 12);
+      final summary = await LessonRepository()
+          .loadShared(LessonCode.tryParse('5160001')!, language: language);
+      expect(summary.module.id, 'module-diagnostic');
+    }
+  });
+
   test('new lessons contain ten usable slots and worked solutions', () async {
     for (final grade in [5, 6]) {
       final data = await LessonRepository().load(grade);
