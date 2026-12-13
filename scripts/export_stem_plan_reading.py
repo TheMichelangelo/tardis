@@ -1,6 +1,6 @@
 """Export website reading data from grade 5 and 6 LaTeX teaching plans.
 
-Plans contain 35 or 53 numbered one-hour lessons, including optional topics.
+Plans contain 35 or 53 lessons, or 35 half-hour individual-learning sessions.
 Run after editing a plan, then compile its PDF twice with XeLaTeX.
 """
 import json
@@ -23,7 +23,9 @@ def plain(value):
 
 def export(total, grade=5):
     directory = ROOT / f'{grade}_diagnostic'
-    stem = f'stem_{grade}_plan_{total}_hours'
+    individual = total == 17.5
+    suffix = '17_5' if individual else str(total)
+    stem = f'stem_{grade}_plan_{suffix}_hours'
     source = (directory / f'{stem}.tex').read_text()
     parts = re.split(r'\\section\*\{([^}]+)\}', source)
     sections, schedule = [], []
@@ -62,12 +64,14 @@ def export(total, grade=5):
             sections.append(dict(title=title, rows=rows))
         else:
             sections.append(dict(title=title, text=plain(body)))
-    assert [e['lesson'] for e in schedule] == list(range(1, total + 1))
-    assert all(e['hours'] == '1' for e in schedule)
+    count = 35 if individual else total
+    assert [e['lesson'] for e in schedule] == list(range(1, count + 1))
+    assert all(e['hours'] == ('0,5' if individual else '1') for e in schedule)
+    assert sum(float(e['hours'].replace(',', '.')) for e in schedule) == total
     assert [e['baseWeek'] for e in schedule if not e['optional']] == list(range(1, 36))
-    assert sum(e['optional'] for e in schedule) == total - 35
+    assert sum(e['optional'] for e in schedule) == (0 if individual else total - 35)
     semesters = [s['lessons'] for s in sections if 'lessons' in s]
-    assert [len(s) for s in semesters] == ([16, 19] if total == 35 else [24, 29])
+    assert [len(s) for s in semesters] == ([16, 19] if total in (35, 17.5) else [24, 29])
     if total == 53:
         modules = list(dict.fromkeys(e['module'] for e in schedule))
         assert [sum(e['module'] == m for e in schedule) for m in modules] == [4,11,8,8,7,7,8]
@@ -78,5 +82,5 @@ def export(total, grade=5):
 
 if __name__ == '__main__':
     for grade in (5, 6):
-        for total in (35, 53):
+        for total in (35, 53, 17.5):
             export(total, grade)

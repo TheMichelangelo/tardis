@@ -31,7 +31,7 @@ void main() {
     for (final language in AppLanguage.values) {
       for (final grade in [5, 6]) {
         final gradePlans = await plans(language, grade);
-        expect(gradePlans.length, 2);
+        expect(gradePlans.length, 3);
         for (final plan in gradePlans) {
           final exercise = plan.visibleExercises.single;
           final attachment = exercise.objectList('attachments').single;
@@ -43,7 +43,9 @@ void main() {
           );
           final sections = document['sections'] as List;
           final extended = exercise.text('planAsset').contains('_53_');
-          final expectedTotal = extended ? 53 : 35;
+          final individual = exercise.text('planAsset').contains('_17_5_');
+          final expectedTotal = individual ? 17.5 : (extended ? 53 : 35);
+          final expectedLessons = extended ? 53 : 35;
           final semesters =
               sections.where((s) => s['lessons'] != null).toList();
           final schedule =
@@ -51,8 +53,27 @@ void main() {
           expect(semesters.map((s) => (s['lessons'] as List).length),
               extended ? [24, 29] : [16, 19]);
           expect(schedule.map((e) => e['lesson']),
-              List.generate(expectedTotal, (i) => i + 1));
-          expect(schedule.every((e) => e['hours'] == '1'), isTrue);
+              List.generate(expectedLessons, (i) => i + 1));
+          expect(
+              schedule.every((e) => e['hours'] == (individual ? '0,5' : '1')),
+              isTrue);
+          expect(
+              schedule.fold<double>(
+                  0,
+                  (sum, entry) =>
+                      sum + double.parse(entry['hours'].replaceAll(',', '.'))),
+              expectedTotal);
+          if (individual) {
+            final introduction = sections.first['text'] as String;
+            expect(introduction, contains('індивідуального навчання'));
+            expect(introduction, contains('17,5'));
+            expect(
+                semesters.map((s) => (s['lessons'] as List).fold<double>(
+                    0,
+                    (sum, e) =>
+                        sum + double.parse(e['hours'].replaceAll(',', '.')))),
+                [8, 9.5]);
+          }
           expect(schedule.where((e) => e['optional'] == true),
               hasLength(extended ? 18 : 0));
           expect(
@@ -76,7 +97,8 @@ void main() {
           final expected = extended
               ? [4, 11, 8, 8, 7, 7, 8]
               : (grade == 5 ? [3, 7, 5, 5, 5, 5, 5] : [3, 7, 5, 6, 5, 5, 4]);
-          expect(moduleHours.values, expected);
+          expect(moduleHours.values,
+              expected.map((hours) => individual ? hours / 2 : hours));
           final rows =
               sections.singleWhere((s) => s['rows'] != null)['rows'] as List;
           expect(
@@ -133,6 +155,9 @@ void main() {
         expect(find.text('Опціональна тема'),
             extended ? findsNWidgets(18) : findsNothing);
         final expectedLessons = extended ? 53 : 35;
+        if (plan.exercises.first.text('planAsset').contains('_17_5_')) {
+          expect(find.textContaining('• 0,5 год'), findsNWidgets(35));
+        }
         expect(find.textContaining('Зошит: с.'), findsNothing);
         expect(find.textContaining('Програма: с.'),
             grade == 6 ? findsNWidgets(expectedLessons) : findsNothing);

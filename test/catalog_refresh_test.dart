@@ -80,7 +80,9 @@ void main() {
         .toList();
     expect(course, hasLength(16));
     for (final lesson in course) {
-      expect(lesson.visibleExercises, hasLength(10), reason: lesson.title);
+      expect(lesson.visibleExercises,
+          hasLength(lesson.id == 'automatic-watering' ? 4 : 10),
+          reason: lesson.title);
       expect(lesson.topic, 'STEM');
     }
     expect(data.generatedLessons, legacy['lessons']);

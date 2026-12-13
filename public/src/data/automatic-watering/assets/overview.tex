@@ -1,0 +1,36 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{Arial}
+\usepackage{graphicx}
+\usetikzlibrary{arrows.meta}
+\definecolor{leaf}{HTML}{26715B}
+\definecolor{water}{HTML}{2781B5}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\path[use as bounding box] (0,0) rectangle (17.1,4.7);
+\node[anchor=south west,inner sep=0] at (0,0.5) {\includegraphics[width=6.7cm,height=4.05cm]{greenhouse.jpg}};
+\node[anchor=west,font=\small\bfseries] at (0,0.15) {Теплиця з рослинами};
+% Original educational illustrations of two sensor types.
+\fill[leaf!5,rounded corners=5pt] (7.0,0.5) rectangle (17.1,4.55);
+\node[font=\small\bfseries] at (9.5,4.2) {Датчик вологості ґрунту};
+\draw[fill=black!80,draw=black!80,rounded corners=2pt] (8.8,3.7)--(10.2,3.7)--(10.2,1.55)--(9.5,0.95)--(8.8,1.55)--cycle;
+\draw[water!70,line width=1pt] (9.0,2.75)--(9.0,1.7)--(9.5,1.27)--(10,1.7)--(10,2.75);
+\draw[water!70,line width=1pt] (9.25,2.75)--(9.25,1.85)--(9.5,1.6)--(9.75,1.85)--(9.75,2.75);
+\fill[white] (9.05,3.43) rectangle (9.95,3.63);
+\foreach \x in {9.2,9.5,9.8}{\draw[water,thick] (\x,3.63)--(\x,3.85);}
+\fill[gray!40] (9.05,3.0) rectangle (9.35,3.2);
+\fill[gray!40] (9.6,3.0) rectangle (9.9,3.2);
+\draw[orange,dashed,thick] (8.45,2.85)--(10.55,2.85);
+\node[anchor=west,font=\scriptsize,align=left] at (10.55,2.8) {верхівку\\не мочити};
+\node[font=\scriptsize] at (9.5,0.7) {ємнісний зонд};
+\node[font=\small\bfseries,align=center] at (14.45,4.2) {Датчик рівня води};
+\draw[water!70,thick] (12.8,3.4)--(12.8,1.0)--(16.0,1.0)--(16.0,3.4);
+\fill[water!16] (12.83,1.03) rectangle (15.97,2.45);
+\draw[water] (12.83,2.45)--(15.97,2.45);
+\draw[gray!70,line width=5pt] (14.4,1.6)--(14.4,3.4);
+\draw[fill=white,gray,thick] (13.65,2.17) rectangle (15.15,2.65);
+\draw[gray,thick] (14.4,3.4)--(14.4,3.65)--(15.4,3.65);
+\draw[-{Stealth},water,thick] (15.55,2.2)--(15.55,2.9);
+\node[font=\scriptsize] at (14.45,0.7) {поплавковий вимикач};
+\end{tikzpicture}
+\end{document}

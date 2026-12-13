@@ -44,10 +44,15 @@ flutter:
     - src/data/users.json
     - src/data/lesson-12-syla-tertya-shcho-stanetsya-yakshcho-von/
     - src/data/lesson-13-prosti-mashyny-ta-mekhanizmy/
+    - src/data/automatic-watering/automatic-watering-ex-1.png
+    - src/data/automatic-watering/automatic-watering-ex-2.png
+    - src/data/automatic-watering/automatic-watering-ex-3.png
     - src/data/5_diagnostic/stem_5_plan_35_hours.json
     - src/data/5_diagnostic/stem_5_plan_53_hours.json
+    - src/data/5_diagnostic/stem_5_plan_17_5_hours.json
     - src/data/5_diagnostic/semestrova-kontrolna-stem-5-klas.pdf
     - src/data/5_diagnostic/kontrolna-stem-2-varianty-bez-vidpovidey.pdf
     - src/data/5_diagnostic/semestrova-kontrolna-stem-5-klas_answers.pdf
     - src/data/6_diagnostic/stem_6_plan_35_hours.json
     - src/data/6_diagnostic/stem_6_plan_53_hours.json
+    - src/data/6_diagnostic/stem_6_plan_17_5_hours.json

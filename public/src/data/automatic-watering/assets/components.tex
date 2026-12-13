@@ -1,0 +1,15 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{fontspec,graphicx}
+\setmainfont{Arial}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\path[use as bounding box] (0,0) rectangle (17.2,4.0);
+\foreach \x in {0,5.8,11.6}{\fill[black!3,rounded corners=3pt] (\x,0) rectangle (\x+5.6,4);}
+\node at (2.8,2.35) {\includegraphics[width=5.2cm,height=2.8cm,keepaspectratio]{uno.jpg}};
+\node at (8.6,2.35) {\includegraphics[width=5.2cm,height=2.8cm,keepaspectratio]{breadboard.jpg}};
+\node at (14.4,2.35) {\includegraphics[width=5.2cm,height=2.8cm,keepaspectratio]{wires.jpg}};
+\node[font=\small\bfseries] at (2.8,0.55) {Arduino Uno};
+\node[font=\small\bfseries] at (8.6,0.55) {Макетна плата};
+\node[font=\small\bfseries] at (14.4,0.55) {З’єднувальні дроти};
+\end{tikzpicture}
+\end{document}

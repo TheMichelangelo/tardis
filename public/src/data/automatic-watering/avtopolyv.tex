@@ -1,0 +1,65 @@
+% !TeX program = xelatex
+% Compile from this folder: xelatex avtopolyv.tex
+% The illustrations are authored in assets/*.tex with TikZ and PGFPlots.
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=17mm,right=17mm,top=14mm,bottom=15mm]{geometry}
+\usepackage{fontspec,polyglossia}
+\setmainfont{Arial}
+\setmonofont{Courier New}
+\newfontfamily\cyrillicfonttt{Courier New}
+\setdefaultlanguage{ukrainian}
+\usepackage{graphicx,xcolor,tabularx,array,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\definecolor{leaf}{HTML}{26715B}
+\definecolor{pale}{HTML}{EFF6F2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize STEM • Проєктуємо систему автополиву}
+\fancyfoot[R]{\footnotesize\thepage\ / 2}
+\newcommand{\LessonTitle}[1]{{\fontsize{25}{28}\selectfont\bfseries #1}\par}
+\newcommand{\LessonSubtitle}[1]{{\fontsize{15}{18}\selectfont #1}\par}
+\newcommand{\LessonMeta}[1]{{\small #1}\par\vspace{2pt}}
+\newcommand{\LessonSection}[1]{\vspace{4pt}{\large\bfseries #1}\par\vspace{1pt}}
+\newcommand{\LessonText}[1]{#1\par}
+\newcommand{\LessonImage}[3]{\begin{center}\includegraphics[width=\linewidth,height=#3,keepaspectratio]{#1}\par\vspace{1pt}{\footnotesize #2}\end{center}\vspace{-4pt}}
+\newcommand{\LessonStep}[2]{\textbf{#1} #2\par}
+\newcommand{\LessonSmall}[1]{{\fontsize{8}{9.5}\selectfont #1\par}}
+\newcommand{\LessonBreak}{\newpage}
+\newcommand{\LessonRow}[3]{#1 & #2 & #3\\\hline}
+\begin{document}
+\LessonTitle{Автополив}
+\LessonSubtitle{Задум, схема, матеріали}
+\LessonMeta{STEM • 6 клас • 45 хвилин • робота в командах по 3–4 учні}
+\LessonText{Як допомогти рослинам у теплиці отримувати воду, коли нас немає поруч? Спроєктуємо автополив: датчик перевіряє ґрунт, контролер ухвалює рішення, а помпа подає воду до коренів. Результат уроку — ескіз системи, перелік матеріалів і пояснення алгоритму.}
+\LessonSection{1 Задум і датчики}
+\LessonText{Вода потрібна тоді, коли ґрунт підсихає. Ємнісний датчик оцінює його вологість, а поплавковий датчик перевіряє наявність води в баку. Так система може уникати зайвого поливу та роботи помпи без води.}
+\LessonImage{assets/overview.pdf}{Фото теплиці та навчальні ілюстрації двох датчиків. Вигляд модулів може відрізнятися.}{46mm}
+\LessonSection{2 Приклад схеми системи}
+\LessonImage{assets/system.pdf}{Діаграма 1. Зелені стрілки — сигнали керування; сині — шлях води. Це функціональна схема.}{33mm}
+\LessonText{Датчик вологості передає покази на A0, поплавок — на D2. Вихід D6 керує модулем MOSFET, який вмикає помпу. Помпа має окреме живлення 5 В; GND контролера й модуля спільні. Помпу не під’єднують безпосередньо до контакту Arduino.}
+\LessonText{Приклад алгоритму: якщо води достатньо, а умовна вологість нижча за 35\%, помпа працює 2 с. Далі — пауза 20 с і повторне вимірювання. Подачі повторюються до 55\%, але не більш ніж тричі. Якщо води немає або після трьох подач вологість не досягла порога, полив блокується до перевірки вчителем.}
+\LessonImage{assets/chart.pdf}{Діаграма 2. Вигадані дані: під час поливу вологість зростає із затримкою.}{36mm}
+\LessonBreak
+\LessonSection{3 Матеріали для одного макета}
+\LessonImage{assets/components.pdf}{Фото прикладів компонентів. Типи роз’ємів дротів добирають під конкретні плати.}{39mm}
+\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}p{59mm}|>{\centering\arraybackslash}p{18mm}|X|}\hline
+\LessonRow{Матеріал}{Кількість}{Для чого потрібен}
+\LessonRow{Arduino Uno та USB-кабель}{1 набір}{Зчитувати датчики й керувати поливом}
+\LessonRow{Ємнісний датчик і поплавок}{по 1}{Вимірювати стан ґрунту та рівень води}
+\LessonRow{Помпа 5 В, MOSFET-модуль і діод}{по 1}{Подавати воду й захищати ключ від викидів напруги}
+\LessonRow{Бак, трубка, крапельниця}{1 набір}{Зберігати й подавати воду до коренів}
+\LessonRow{Макетна плата, дроти, джерело 5 В}{1 набір}{З’єднати й живити вузли; струм — за помпою}
+\LessonRow{Горщик із ґрунтом, рослина, піддон}{по 1}{Перевірити задум і зібрати зайву воду}
+\end{tabularx}
+\LessonText{Шкалу 0–100\% задають після порівняння сухого та зволоженого ґрунту. Це умовний показник, а не точний відсоток води. Пороги, час подачі й паузи добирають під рослину, ґрунт і помпу. Перед кожною подачею контролер перевіряє воду в баку.}
+\LessonText{Працюйте з 5 В під наглядом учителя. Вимикайте живлення перед зміною з’єднань, тримайте електроніку сухою. У ґрунт занурюйте лише дозволену частину зонда. Першу пробу проводьте в піддоні, бак розташуйте нижче виходу трубки.}
+\LessonSection{4 Чотири завдання}
+\LessonStep{1 Поясніть задум • 10 хв.}{Розгляньте теплицю та датчики. Сформулюйте потребу рослини й поясніть, як датчик вологості та поплавок допомагають керувати поливом.}
+\LessonStep{2 Прочитайте схему • 10 хв.}{Покажіть шлях сигналу та шлях води. За графіком визначте, коли почався й завершився цикл. Поясніть, навіщо робити паузи між подачами.}
+\LessonStep{3 Спроєктуйте макет • 15 хв.}{Намалюйте теплицю з баком, помпою, трубкою, контролером і двома датчиками. Позначте напрямок руху води та сухе місце для електроніки. Складіть перелік матеріалів із кількістю.}
+\LessonStep{4 Перевірте й представте • 10 хв.}{Програйте три ситуації: сухий ґрунт і повний бак; вологий ґрунт; порожній бак. Запишіть дію помпи в кожній. Представте ескіз і одне вдосконалення, яке допоможе економити воду.}
+\LessonSmall{Довідка: \url{https://wiki.dfrobot.com/sen0193}. Схеми й навчальні дані створено для уроку. Фото без змін, Wikimedia Commons: \href{https://commons.wikimedia.org/wiki/File:Greenhouse_indoor_view_20170826.jpg}{теплиця — Santeri Viinamäki}, \href{https://creativecommons.org/licenses/by-sa/4.0/}{CC BY-SA 4.0}; \href{https://commons.wikimedia.org/wiki/File:Arduino_Uno.jpg}{Arduino — kurainichi}, \href{https://creativecommons.org/licenses/by/2.0/}{CC BY 2.0}; \href{https://commons.wikimedia.org/wiki/File:Breadboard.jpg}{плата — Toluaj}, \href{https://creativecommons.org/licenses/by-sa/3.0/}{CC BY-SA 3.0}; \href{https://commons.wikimedia.org/wiki/File:FF_Jumper_Wires.jpg}{дроти — oomlout}, \href{https://creativecommons.org/licenses/by-sa/2.0/}{CC BY-SA 2.0}.}
+\end{document}

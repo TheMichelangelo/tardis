@@ -6752,6 +6752,96 @@
               "number": 35
             },
             {
+              "id": "stem-5-plan-17-5-hours",
+              "number": 42,
+              "title": "Навчальний план STEM: 0,5 год/тиждень — індивідуальне навчання (17,5 год)",
+              "topic": "Календарно-тематичне планування",
+              "formats": [
+                "story"
+              ],
+              "exercises": [
+                {
+                  "id": "stem-5-plan-17-5-download",
+                  "planAsset": "src/data/5_diagnostic/stem_5_plan_17_5_hours.json",
+                  "label": "Навчальний план STEM: 0,5 год/тиждень — індивідуальне навчання (17,5 год)",
+                  "type": "homework",
+                  "formats": [
+                    "story"
+                  ],
+                  "text": "5 клас. Спрощений план для індивідуального навчання: 35 занять по 0,5 години — 17,5 години на рік. І семестр — 8 год, ІІ — 9,5 год. Короткі індивідуальні завдання, допомога за потреби, усні та графічні відповіді.",
+                  "attachments": [
+                    {
+                      "path": "src/data/5_diagnostic/stem_5_plan_17_5_hours.pdf",
+                      "label": "Завантажити"
+                    }
+                  ]
+                },
+                {
+                  "id": "stem-5-plan-17-5-hours-placeholder-2",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "stem-5-plan-17-5-hours-placeholder-3",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "stem-5-plan-17-5-hours-placeholder-4",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "stem-5-plan-17-5-hours-placeholder-5",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "stem-5-plan-17-5-hours-placeholder-6",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "stem-5-plan-17-5-hours-placeholder-7",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "stem-5-plan-17-5-hours-placeholder-8",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "stem-5-plan-17-5-hours-placeholder-9",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                },
+                {
+                  "id": "stem-5-plan-17-5-hours-placeholder-10",
+                  "label": "",
+                  "type": "text",
+                  "formats": [],
+                  "isPlaceholder": true
+                }
+              ]
+            },
+            {
               "id": "lesson-7-doslidzhennya-umov-ta-zasobiv-navchannya",
               "title": "Додаткові матеріали: Дослідження умов та засобів навчання",
               "topic": "STEM",

@@ -40,7 +40,12 @@ void main() {
             if (language == AppLanguage.ukrainian) {
               expect(lesson.title, 'Урок ${i + 1}. ${weeks[i]['topic']}');
             }
-            expect(lesson.visibleExercises.length, greaterThanOrEqualTo(5));
+            if (lesson.id == 'automatic-watering') {
+              expect(lesson.visibleExercises, hasLength(4));
+              expect(LessonCode.availableMask(lesson), 15);
+            } else {
+              expect(lesson.visibleExercises.length, greaterThanOrEqualTo(5));
+            }
             final shared = await LessonRepository().loadShared(
                 LessonCode(
                     classNumber: grade,
