@@ -3237,7 +3237,7 @@
                   "formats": [
                     "story"
                   ],
-                  "text": "Grade 6. Base model-programme plan: 35 weeks × 1 h = 35 hours. Semesters: 16 and 19 hours. Adjust semester dates to the school calendar. Read the Ukrainian plan below or download the PDF.",
+                  "text": "Grade 6. 35 numbered one-hour lessons. Semesters: 16 and 19 lessons.",
                   "attachments": [
                     {
                       "path": "src/data/6_diagnostic/stem_6_plan_35_hours.pdf",
@@ -3313,7 +3313,7 @@
             },
             {
               "id": "stem-6-plan-48-hours",
-              "title": "STEM teaching plan: 1.5 h/week (52.5 hours)",
+              "title": "STEM teaching plan: 53 lessons (53 hours)",
               "topic": "Teaching plans",
               "formats": [
                 "story"
@@ -3321,16 +3321,16 @@
               "exercises": [
                 {
                   "id": "stem-6-plan-48-download",
-                  "planAsset": "src/data/6_diagnostic/stem_6_plan_52_5_hours.json",
-                  "label": "STEM teaching plan: 1.5 h/week (52.5 hours)",
+                  "planAsset": "src/data/6_diagnostic/stem_6_plan_53_hours.json",
+                  "label": "STEM teaching plan: 53 lessons (53 hours)",
                   "type": "homework",
                   "formats": [
                     "story"
                   ],
-                  "text": "Grade 6. Extended plan: 35 main topics of 1 hour and 35 additional topics of 0.5 hour, totalling 52.5 hours. Each additional topic has its own title, activity and outcome. Semesters: 24 and 28.5 hours. Dates follow the school calendar.",
+                  "text": "Grade 6. 53 numbered one-hour lessons. Semesters: 24 and 29 lessons. Includes 18 optional topics and module-specific alternatives.",
                   "attachments": [
                     {
-                      "path": "src/data/6_diagnostic/stem_6_plan_52_5_hours.pdf",
+                      "path": "src/data/6_diagnostic/stem_6_plan_53_hours.pdf",
                       "label": "Download"
                     }
                   ]

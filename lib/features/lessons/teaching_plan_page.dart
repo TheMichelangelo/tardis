@@ -194,13 +194,15 @@ class _TeachingPlanPageState extends State<TeachingPlanPage> {
             if (schedule != null)
               for (final entry in schedule) ...[
                 Text(
-                  '${entry['lesson'] == null ? '' : 'Урок ${entry['lesson']} • '}'
-                  'Тиждень ${entry['week']} • ${entry['baseHours'] ?? entry['hours']} год'
+                  'Урок ${entry['lesson']} • ${entry['hours']} год'
                   '${entry['pages'] == null ? '' : ' • ${entry['referenceLabel']}: с. ${entry['pages']}'}',
                   style: Theme.of(context).textTheme.labelLarge,
                 ),
                 const SizedBox(height: 6),
                 Text(entry['module'] as String),
+                if (entry['optional'] == true)
+                  Text(AppStrings.get('optionalTopic'),
+                      style: Theme.of(context).textTheme.labelLarge),
                 Text(entry['topic'] as String,
                     style: const TextStyle(fontWeight: FontWeight.w700)),
                 const SizedBox(height: 8),
@@ -209,21 +211,6 @@ class _TeachingPlanPageState extends State<TeachingPlanPage> {
                 const SizedBox(height: 8),
                 Text('Очікуваний результат: ${entry['outcome']}',
                     style: const TextStyle(height: 1.5)),
-                if (entry['additional']
-                    case final Map<String, dynamic> extra) ...[
-                  const SizedBox(height: 12),
-                  Text(
-                      '${AppStrings.get('additionalTopic')} • ${extra['hours']} год',
-                      style: Theme.of(context).textTheme.labelLarge),
-                  Text(extra['topic'] as String,
-                      style: const TextStyle(fontWeight: FontWeight.w700)),
-                  const SizedBox(height: 8),
-                  Text(extra['activity'] as String,
-                      style: const TextStyle(height: 1.5)),
-                  const SizedBox(height: 8),
-                  Text('Очікуваний результат: ${extra['outcome']}',
-                      style: const TextStyle(height: 1.5)),
-                ],
                 if (entry != schedule.last) const Divider(height: 32),
               ],
           ],

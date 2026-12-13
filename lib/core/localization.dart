@@ -7,6 +7,7 @@ abstract final class AppStrings {
   static void setLanguage(AppLanguage value) => _language = value;
 
   static const _uk = <String, String>{
+    'optionalTopic': 'Опціональна тема',
     'additionalTopic': 'Додаткова тема',
     'firstSemester': 'І семестр',
     'openByCode': 'Відкрити урок за кодом',
@@ -139,6 +140,7 @@ abstract final class AppStrings {
   };
 
   static const _en = <String, String>{
+    'optionalTopic': 'Optional topic',
     'additionalTopic': 'Additional topic',
     'firstSemester': 'Semester 1',
     'openByCode': 'Open a lesson by code',

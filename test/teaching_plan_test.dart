@@ -42,38 +42,29 @@ void main() {
             await rootBundle.loadString(exercise.text('planAsset')),
           );
           final sections = document['sections'] as List;
-          final extended = exercise.text('planAsset').contains('52_5');
-          final semesters = sections.where((s) => s['weeks'] != null).toList();
-          final schedule = semesters.expand((s) => s['weeks'] as List).toList();
-          expect(semesters.map((s) => (s['weeks'] as List).length), [16, 19]);
+          final extended = exercise.text('planAsset').contains('_53_');
+          final expectedTotal = extended ? 53 : 35;
+          final semesters =
+              sections.where((s) => s['lessons'] != null).toList();
+          final schedule =
+              semesters.expand((s) => s['lessons'] as List).toList();
+          expect(semesters.map((s) => (s['lessons'] as List).length),
+              extended ? [24, 29] : [16, 19]);
+          expect(schedule.map((e) => e['lesson']),
+              List.generate(expectedTotal, (i) => i + 1));
+          expect(schedule.every((e) => e['hours'] == '1'), isTrue);
+          expect(schedule.where((e) => e['optional'] == true),
+              hasLength(extended ? 18 : 0));
           expect(
-              schedule.map((e) => e['week']), List.generate(35, (i) => i + 1));
-          final total = schedule.fold<double>(0,
-              (sum, e) => sum + double.parse(e['hours'].replaceAll(',', '.')));
-          expect(total, extended ? 52.5 : 35);
+              schedule
+                  .where((e) => e['optional'] != true)
+                  .map((e) => e['baseWeek']),
+              List.generate(35, (i) => i + 1));
           if (extended) {
-            final extras = schedule.map((e) => e['additional'] as Map).toList();
-            expect(extras, hasLength(35));
-            expect(extras.map((e) => e['topic']).toSet(), hasLength(35));
-            expect(extras.map((e) => e['activity']).toSet(), hasLength(35));
-            var additionalHours = 0.0;
-            for (var i = 0; i < schedule.length; i++) {
-              final main = schedule[i];
-              final extra = extras[i];
-              expect(main['baseHours'], '1');
-              expect(extra['hours'], '0,5');
-              expect(extra['module'], main['module']);
-              expect(extra['topic'], isNot(main['topic']));
-              expect(extra['activity'], isNotEmpty);
-              expect(extra['outcome'], isNotEmpty);
-              expect(extra['activity'],
-                  isNot(contains('Поглибити дослідження за темою')));
-              additionalHours +=
-                  double.parse(extra['hours'].replaceAll(',', '.'));
-            }
-            expect(additionalHours, 17.5);
-          } else {
-            expect(schedule.every((e) => e['additional'] == null), isTrue);
+            final options = sections.singleWhere(
+                    (s) => s['title'] == 'Опціональні теми за модулями')['text']
+                as String;
+            expect('Можливі заміни'.allMatches(options).length, 7);
           }
           final moduleHours = <String, double>{};
           for (final entry in schedule) {
@@ -82,10 +73,10 @@ void main() {
                 ifAbsent: () =>
                     double.parse(entry['hours'].replaceAll(',', '.')));
           }
-          final expected =
-              grade == 5 ? [3, 7, 5, 5, 5, 5, 5] : [3, 7, 5, 6, 5, 5, 4];
-          expect(moduleHours.values,
-              expected.map((v) => v * (extended ? 1.5 : 1)));
+          final expected = extended
+              ? [4, 11, 8, 8, 7, 7, 8]
+              : (grade == 5 ? [3, 7, 5, 5, 5, 5, 5] : [3, 7, 5, 6, 5, 5, 4]);
+          expect(moduleHours.values, expected);
           final rows =
               sections.singleWhere((s) => s['rows'] != null)['rows'] as List;
           expect(
@@ -135,11 +126,13 @@ void main() {
             findsOneWidget);
         expect(
             find.text('STEM-фестиваль. Підсумкова рефлексія'), findsOneWidget);
-        const expectedLessons = 35;
-        expect(find.textContaining('Тиждень '), findsNWidgets(expectedLessons));
-        expect(find.textContaining('Додаткова тема • 0,5 год'),
-            plan.id.contains('48-hours') ? findsNWidgets(35) : findsNothing);
-        expect(find.textContaining('Урок '), findsNothing);
+        final extended =
+            plan.exercises.first.text('planAsset').contains('_53_');
+        expect(find.textContaining('Урок '), findsNWidgets(extended ? 53 : 35));
+        expect(find.textContaining('Тиждень '), findsNothing);
+        expect(find.text('Опціональна тема'),
+            extended ? findsNWidgets(18) : findsNothing);
+        final expectedLessons = extended ? 53 : 35;
         expect(find.textContaining('Зошит: с.'), findsNothing);
         expect(find.textContaining('Програма: с.'),
             grade == 6 ? findsNWidgets(expectedLessons) : findsNothing);

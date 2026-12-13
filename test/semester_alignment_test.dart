@@ -24,17 +24,19 @@ void main() {
         expect(semester, hasLength(16));
         expect(
             semester.map((l) => l.planWeek), List.generate(16, (i) => i + 1));
-        for (final suffix in ['35', '52_5']) {
+        for (final suffix in ['35', '53']) {
           final raw = await rootBundle.loadString(
               'src/data/${grade}_diagnostic/stem_${grade}_plan_${suffix}_hours.json');
           final plan = jsonDecode(raw) as Map<String, dynamic>;
           final weeks = (plan['sections'] as List)
-              .where((s) => s['weeks'] != null)
-              .first['weeks'] as List;
+              .where((s) => s['lessons'] != null)
+              .expand((s) => s['lessons'] as List)
+              .where((e) => e['optional'] != true && e['baseWeek'] <= 16)
+              .toList();
           expect(weeks, hasLength(16));
           for (var i = 0; i < 16; i++) {
             final lesson = semester[i];
-            expect(lesson.planWeek, weeks[i]['week']);
+            expect(lesson.planWeek, weeks[i]['baseWeek']);
             if (language == AppLanguage.ukrainian) {
               expect(lesson.title, 'Урок ${i + 1}. ${weeks[i]['topic']}');
             }
