@@ -17,6 +17,9 @@ cp build/app/outputs/flutter-apk/app-release.apk \
   web/downloads/stem-laboratory.apk
 
 flutter build web --release --base-href /tardis/
+mkdir -p build/web/src
+cp -R public/src/. build/web/src/
+find build/web/src -type f \( -name '*.tex' -o -name '.DS_Store' \) -delete
 cp build/web/index.html build/web/404.html
 touch build/web/.nojekyll
 

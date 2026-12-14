@@ -1,10 +1,16 @@
 import 'dart:convert';
 
 import 'package:flutter/services.dart';
+import 'package:flutter_web_plugins/flutter_web_plugins.dart';
 import 'package:http/http.dart' as http;
 
 class MaterialCache {
-  static Uri remoteUri(String path) => Uri.base.resolve(path);
+  static Uri remoteUri(String path) {
+    // Lesson routes change Uri.base. Public materials stay beside index.html,
+    // relative to the document's <base href>, just like Flutter's bundled assets.
+    final baseHref = BrowserPlatformLocation().getBaseHref() ?? '/';
+    return Uri.base.resolve(baseHref).resolve(path);
+  }
 
   static Future<Uint8List> readBytes(String path) async {
     try {

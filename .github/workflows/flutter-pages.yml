@@ -28,6 +28,7 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter test
+      - run: flutter test --platform chrome test/material_cache_web_test.dart
       - run: flutter build web --release --base-href /tardis/
       - run: |
           mkdir -p build/web/src
